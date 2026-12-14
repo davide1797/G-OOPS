@@ -29,7 +29,7 @@ The repository comprises the following resources:
 - [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/schema) of the ontology schema (available in RDF and TTL),
 - [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/graph) of the whole KG (available in RDF and TTL),
 - [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/evaluation) results,
-- [documentation](https://davide1797.github.io/G-OOPS/) of the resource.
+- [documentation](https://davide1797.github.io/G-OOPS/) of the resource,
 - [src](https://github.com/davide1797/G-OOPS/tree/main/src) used in the experiments for G-OOPS creation and evaluation for pitfall correction.
 
 ## Publications
