@@ -83,7 +83,7 @@ This ratio indicates the balance between conceptual entities (classes) and their
 |   PKO<sup>4</sup>   |    <b>0.810811</b> |             0.324324 |       <b>0.851852</b> |             0.456790 |
 |   COVIDO<sup>5</sup>|           0.587156 |      <b>0.834862</b> |              0.340580 |             0.789855 |
 | OntoPFAS<sup>6</sup>|          *0.738095 |             0.714286 |              0.677419 |             0.451613 |
-|       <b>G-OOPS</b> |                0.4 |                 *0.8 |              *0.83333 |           <b>1.5</b> |
+|       <b>G-OOPS</b> |                0.31 |                 *0.78 |              *0.54 |           <b>1.10</b> |
 
 **Note:** In bold, the best score; with * the second best one. For *ChEBI*, Inheritance Richness is reported as *NA* because the computation required much computational power.
 
