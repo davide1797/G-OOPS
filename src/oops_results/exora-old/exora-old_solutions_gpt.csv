@@ -1,0 +1,10 @@
+﻿Pitfall;Axioms;Correct
+04;+ exora:ImagingProcedure rdfs:subClassOf BFO_0000003; 
+07;+ exora:TobaccoExposure rdfs:subClassOf exora:Exposure . + exora:SubstanceExposure rdfs:subClassOf exora:Exposure . + exora:TobaccoAndSubstanceExposure owl:equivalentClass [ a owl:Class ; owl:unionOf ( exora:TobaccoExposure exora:SubstanceExposure ) ]; 
+08;+ SIO_000062 rdfs:label "Has latitude" . + SIO_000355 rdfs:label "Has longitude" . + IAO_0000004 rdfs:label "Definition" . + wgs84_pos#lat rdfs:label "Latitude" . + wgs84_pos#long rdfs:label "Longitude" ; 
+11;+ exora:Pattern a owl:Class . + exora:hasSubPattern rdfs:domain exora:Pattern . + exora:hasSubPattern rdfs:range exora:Pattern ; 
+13;+ exora:hasEnd owl:inverseOf exora:end . + exora:end a owl:ObjectProperty ; 
+20;+ conditionDueToRiskOf rdfs:label "Condition due to risk of" . + conditionDueToRiskOf rdfs:comment "A condition that arises due to a risk factor." ; 
+21;+ OtherAssay rdfs:comment "This class exists only as a placeholder and is no longer needed." ; 
+30;+ Climate owl:equivalentClass Mood ; 
+32;+ VisitW104 rdfs:label "Visit week 104" . + VisitW52 rdfs:label "Visit week 52" . + VisitW26 rdfs:label "Visit week 26" ;

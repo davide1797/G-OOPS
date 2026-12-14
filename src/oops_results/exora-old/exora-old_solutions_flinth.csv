@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+07;+ :TobaccoExposure rdfs:subClassOf exora:Exposure . + exora:SubstanceExposure rdfs:subClassOf exora:Exposure . + exora:TobaccoAndSubstanceExposure owl:equivalentClass [ a owl:Class ; owl:unionOf ( exora:TobaccoExposure exora:SubstanceExposure ) ]; 
+08;:SIO_000062 rdfs:label "SIO_000062"@en .;
+13;:isEndOf a owl:ObjectProperty . :hasEnd owl:inverseOf :isEndOf .;
+30;exora:Climate owl:equivalentClass <http://purl.obolibrary.org/obo/ENVO_01000000> .;

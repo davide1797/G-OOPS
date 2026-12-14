@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+08;:Interpretation rdfs:label "State of observed behavior" ;+
+13;:hasPreviousStep owl:inverseOf :hasNextStep ;+
+24;-:Behavior rdfs:subClassOf [ a owl:Restriction owl:allValuesFrom :Behavior owl:onProperty :informs ] ;+

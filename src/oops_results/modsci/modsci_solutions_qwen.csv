@@ -1,0 +1,14 @@
+﻿Pitfall;Axioms;Correct
+02;-:LaboratoryInstrument a owl:Class ;-
+04;-:obo:BFO_0000016 a owl:Class ;+
+05;-:suppliesSubstancesTo a owl:ObjectProperty ;-
+07;:CodingAndInformationTheory a owl:Class . :CodingAndInformationTheory rdfs:label "Coding and Information Theory"@en ;-
+08;-Electrochemistry a owl:Class ;-
+11;:has_scientist a owl:ObjectProperty . :has_scientist rdfs:domain :ModernScience . :has_scientist rdfs:range :Scientist ;+
+13;-requiresKnowledgeFrom a owl:ObjectProperty;+
+24;-helpInDiscoveryOfPhenomenon a owl:FunctionalProperty ;-
+30;-Biotechnology a owl:Class ;-
+31;-OpticalPhysics a owl:Class ;-
+22;-ComputerHumanInteraction a owl:Class;-
+34;-swrl:Variable a owl:Class ;-
+11;helpInDiscoveryOfPhenomenon a owl:FunctionalProperty ;-

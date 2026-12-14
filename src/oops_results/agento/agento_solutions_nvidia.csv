@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:Instance rdfs:subClassOf :Instance;-
+08;prov:Agent rdfs:label "Agent" ; rdfs:comment "An agent as defined in PROV." ;+
+10;:LLMAgent owl:disjointWith :HumanAgent;+
+11;:hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern ;+
+13;:inverseRelatedStep a owl:ObjectProperty . :inverseRelatedStep owl:inverseOf :relatedStep;+

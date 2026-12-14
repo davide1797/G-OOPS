@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+04;obo:ExO_0000003 obo:BFO_0000051 obo:ExO_0000077 ;+ 
+11;obo:SCDO_1000202 rdfs:domain obo:ExO_0000077 . obo:SCDO_1000202 rdfs:range obo:ExO_0000022 ;+ 
+22;-obo:ExO_0000022 rdfs:label "Exposure stimulus" . obo:ExO_0000022 rdfs:label "ExposureStimulus" ;-

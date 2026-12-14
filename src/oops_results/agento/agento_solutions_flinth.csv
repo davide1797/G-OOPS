@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:Instance rdfs:subClassOf :Resource;+
+08;prov:Agent rdfs:label "Agent";+
+10;:Task owl:disjointWith :Tool;+
+11;:hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern;+
+13;:relatedStep a owl:SymmetricProperty;-

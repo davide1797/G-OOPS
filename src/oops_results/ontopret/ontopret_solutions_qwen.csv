@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+04;:Task rdfs:subClassOf :Behavior ;+
+08;:Interpretation rdfs:label "Interpretation"@en ;+
+11;:hasGoal owl:range :Goal ;-
+13;:hasPreviousStep owl:inverseOf :hasNextStep ;+
+22;:Task-Oriented owl:equivalentClass :TaskOriented ;-
+24;-[] a owl:Restriction . [] rdfs:subClassOf :Behavior . [] owl:onProperty :informs . [] owl:someValuesFrom :Behavior ;-

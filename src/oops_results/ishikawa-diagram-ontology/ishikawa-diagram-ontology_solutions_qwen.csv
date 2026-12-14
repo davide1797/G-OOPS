@@ -1,0 +1,3 @@
+﻿Pitfall;Axioms;Correct
+11;prov:agent a owl:ObjectProperty . prov:agent rdfs:domain prov:Entity . prov:agent rdfs:range prov:Agent;+
+13;:designPattern a owl:ObjectProperty . :designPattern owl:inverseOf isDesignPatternOf;+

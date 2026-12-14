@@ -1,0 +1,10 @@
+﻿Pitfall;Axioms;Correct
+04;exora:MicrobialTaxon rdfs:subClassOf skos:Concept. exora:MicrobialSequenceFeature rdfs:subClassOf <http://semanticscience.org/resource/SIO_000069>. exora:MicrobiomeAbundanceResult rdfs:subClassOf obo:IAO_0000109;
+07;exora:TobaccoAndSubstanceExposure owl:equivalentClass obo:ExO_0000002;
+08;w3.org/2003/01/geo/wgs84_pos#lat rdfs:comment "Latitude in WGS84 coordinate system";
+11;exora:hasTime owl:inverseOf :hasBeginning;
+13;exora:hasTime owl:inverseOf exora:hasEnd;
+20;exora:conditionDueToRiskOf rdfs:comment "The condition (which is a ClinicalCondition) results from the risk factor (which is a RiskFactor).";
+21;OtherAssay owl:equivalentClass obo:OBI_0000070;
+22;exora:AlanineAminotransferaseActivityResult a owl:Class;
+30;exora:Climate rdfs:subClassOf obo:ExO_0000000;

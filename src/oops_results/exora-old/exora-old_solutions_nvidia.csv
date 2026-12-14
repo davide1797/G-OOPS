@@ -1,0 +1,9 @@
+﻿04;obo:BFO_0000003 exora:module 6 .;
+07;exora:TobaccoAndSubstanceExposure obo:IAO_0000116 "This class combines tobacco exposure and substance exposure, consider splitting into separate classes."@en .;
+08;<http://semanticscience.org/resource/SIO_000062> rdfs:label "SIO_000062"@en .;
+11;obo:IAO_0000136 rdfs:domain owl:Thing . obo:IAO_0000136 rdfs:range owl:Thing .;
+13;exora:isEndOf a owl:ObjectProperty . exora:isEndOf rdfs:label "is end of"@en . time:hasEnd owl:inverseOf exora:isEndOf .;
+20;:conditionDueToRiskOf rdfs:comment "Relates a clinical condition to a risk factor that increases the risk of that condition."@en .;
+21;exora:OtherAssay obo:IAO_0000116 "This class is a catch-all for assays not otherwise classified, consider creating specific subclasses."@en .;
+30;exora:Climate owl:equivalentClass <http://purl.obolibrary.org/obo/ENVO_01000000> .;
+32;exora:VisitW104 rdfs:label "Visit W104 (Week 104)"@en . exora:VisitW104 skos:altLabel "Visit W104"@en .;

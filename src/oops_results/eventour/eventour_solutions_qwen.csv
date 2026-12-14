@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+04;geo:Feature rdfs:subClassOf owl:Thing;-
+08;skos:ConceptScheme rdfs:label "Concept scheme"@en;+
+13;evt:secondaryFamily a owl:ObjectProperty . evt:hasSecondaryFamily rdfs:inverseOf evt:secondaryFamily;+

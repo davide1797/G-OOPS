@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+08;:ProfessionalNetworks rdfs:label "Professional Networks"@en-gb ;+
+11;skos:inScheme rdfs:domain skos:ConceptScheme . skos:inScheme rdfs:range skos:Concept ;+
+13;:belongsTo owl:inverseOf :hasLegislativeClause ;+
+22;-:Zoomflashing a owl:Class ;-

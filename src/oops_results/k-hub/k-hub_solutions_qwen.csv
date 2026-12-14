@@ -1,0 +1,3 @@
+﻿Pitfalls;Axioms;Correct
+08;:Tool a owl:Class . :Tool rdfs:label "Tool" . :Tool rdfs:comment "A tool used in manufacturing activities";+
+13;:startsWith a owl:ObjectProperty . :startsWith rdfs:domain :Plan . :startsWith rdfs:range :Step . :startsWith owl:inverseOf :hasStartWithStep;+

@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;:System rdfs:subClassOf :Context.;+
+04;:System :hasPlan :Plan ;+
+08;:Config rdfs:comment "Configuration settings for various components"@en;+
+08;:Config rdfs:label "Configuration Setting";+
+10;:Objective owl:disjointWith :Goal;+
+11;:hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern;+
+13;:relatedStep owl:inverseOf :relatedStep;+

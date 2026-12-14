@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:Step rdfs:subClassOf :WorkflowStep;+
+08;:Agent rdfs:label "Agent";+
+10;:HumanAgent owl:disjointWith :LLMAgent;+
+11;:hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern;+
+13;:relatedStep owl:inverseOf :relatedStep;+

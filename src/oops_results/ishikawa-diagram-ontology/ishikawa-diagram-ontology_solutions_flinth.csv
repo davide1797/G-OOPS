@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:ProcedureExecution rdfs:subClassOf prov:Activity;+
+08;prov:qualifiedAttributionOf rdfs:label "qualifiedAttributionOf"@en ;+
+10;:Cause owl:disjointWith :Effect ;+
+11;:hasTarget rdfs:domain :Annotation . :hasTarget rdfs:range :Target ;+
+13;:hadRole owl:inverseOf prov:wasRoleIn ;+

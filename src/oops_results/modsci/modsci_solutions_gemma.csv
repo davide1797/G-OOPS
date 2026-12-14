@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+02;obo:BFO_0000179 a owl:Class ;-
+04;obo:BFO_0000017 a owl:Class ;-
+05;-:suppliesSubstancesTo a owl:ObjectProperty . :suppliesSubstancesTo a owl:ReflexiveProperty ;-
+08;:Electrochemistry rdfs:label "Electrochemistry"@en . Electrochemistry rdfs:comment "The study of chemical reactions involving electrical energy."@en ;+
+13;:isRequiredBy a owl:ObjectProperty . :isRequiredBy rdfs:subPropertyOf :requiresKnowledgeFrom ;-

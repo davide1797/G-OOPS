@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;:Agent rdfs:subClassOf _:b1 . _:b1 a owl:Restriction . _:b1 owl:onProperty :performsRole . _:b1 owl:someValuesFrom :Role ;-
+08;:Interpretation rdfs:label "Interpretation" . :Interpretation rdfs:comment "An interpretation of behavior." ;+
+10;:Human owl:disjointWith :Machine ;+
+11;:hasGoal rdfs:domain :Scenario . :hasGoal rdfs:range :Goal ;+
+13;:hasPreviousStep owl:inverseOf :hasNextStep ;+
+22;:TaskOriented a owl:Class . :TaskOriented opla-sd:entityPosition _:b0 ;-
+24;-:Behavior rdfs:subClassOf [ a owl:Restriction owl:onProperty :informs owl:allValuesFrom :Behavior ] ;+

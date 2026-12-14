@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+04;obo:ExO_0000003 rdfs:subClassOf owl:Thing ;-
+11;obo:SCDO_1000202 rdfs:domain owl:Thing . obo:SCDO_1000202 rdfs:range owl:Thing ;-
+22;obo:ExO_0000022 rdfs:label "ExposureStimulus" . :UltraShortChainPfas rdfs:label "UltraShortChainPfas" ;-

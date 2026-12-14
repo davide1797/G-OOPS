@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:ishikawa-diagram-ontology owl:imports :pko ;-
+08;prov:qualifiedAttributionOf rdfs:comment "Inverse of qualifiedAttribution" ;+
+10;:CertaintyScale owl:disjointWith :ImpactScale ;+
+11;:hasTarget rdfs:domain :Annotation . :hasTarget rdfs:range owl:Thing ;-
+13;:hadRole owl:inverseOf prov:wasRoleIn ;+

@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+08;:DesignedSubstance rdfs:label "Designed Substance"@en . :DesignedSubstance rdfs:comment "A substance that is designed, ie a FunctionalSubstance that is also a DesignedArtifact."@en ;+
+11;:realizesSelfInformation rdfs:domain :InformationRealization . :realizesSelfInformation rdfs:range :InformationRealization .;+
+13;:hasInScope owl:inverseOf :isInScopeOf . :isInScopeOf a owl:ObjectProperty ;+
+20;:isAgentInvolvedIn rdfs:comment "Agent participation."@en ;-
+24;-:Region rdfs:subClassOf [ a owl:Restriction  owl:onProperty :overlaps  owl:allValuesFrom :Region ] ;+
+25;-:farFrom owl:inverseOf :farFrom . :farFrom a owl:SymmetricProperty ;+
+26;-:nearTo owl:inverseOf :nearTo ;+

@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+04;evt:GeometrySample rdfs:subClassOf evt:UrbanEntity;+
+08;skos:ConceptScheme rdfs:label "Concept scheme"@en;+
+10;evt:Place owl:disjointWith evt:PhysicalAsset;+
+13;evt:hasSecondaryFamily owl:inverseOf evt:secondaryFamilyOf;+

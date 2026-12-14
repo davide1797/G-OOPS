@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+04;evt:UrbanEntity rdfs:subClassOf geo:Feature;+
+08;skos:ConceptScheme rdfs:label "Concept Scheme"@en . skos:ConceptScheme rdfs:comment "A SKOS concept scheme used to organize Eventour categories, roles, and curation labels"@en;+
+10;evt:Project owl:disjointWith evt:PhysicalAsset;+
+13;evt:isSecondaryFamilyOf a owl:ObjectProperty . evt:isSecondaryFamilyOf owl:inverseOf evt:hasSecondaryFamily;+

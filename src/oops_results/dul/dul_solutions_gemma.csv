@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+08;InformationEntity rdfs:label "Information object";+
+11;:realizesSelfInformation rdfs:domain :InformationRealization. :realizesSelfInformation rdfs:range :InformationObject;+
+20;-is_agent_involved_in owl:inverseOf isAgentInvolvedIn;-
+24;-Region rdfs:subClassOf [ a owl:Restriction owl:onProperty :precedes owl:allValuesFrom :Region ] ;+
+25;-farFrom owl:inverseOf farFrom;+
+26;-nearTo owl:inverseOf nearTo;+
+30;Pattern owl:equivalentClass :Theory;+

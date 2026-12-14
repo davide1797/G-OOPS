@@ -1,0 +1,4 @@
+﻿Pitfalls;Axioms;Correct
+08;:Tool rdfs:comment "Represents an object or piece of equipment required for procedures" ;+
+10; :Action owl:disjointWith :Component ;+
+13; :startsWith owl:inverseOf :isStartedBy ;+

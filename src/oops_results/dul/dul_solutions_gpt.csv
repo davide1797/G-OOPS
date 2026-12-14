@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+08;:DesignedSubstance rdfs:label "DesignedSubstance"@en;+
+11;:realizesSelfInformation a owl:ObjectProperty . :realizesSelfInformation rdfs:domain :InformationRealization . :realizesSelfInformation rdfs:range :InformationRealization;+
+13;:hasInScope owl:inverseOf :isInScopeOf . :isInScopeOf a owl:ObjectProperty;+
+20;:isAgentInvolvedIn a owl:ObjectProperty . :isAgentInvolvedIn rdfs:label "is agent involved in"@en . :isAgentInvolvedIn rdfs:comment "A relation between an Agent and an Event, indicating that the Agent is involved in the Event"@en . :isAgentInvolvedIn rdfs:domain :Agent . :isAgentInvolvedIn rdfs:range :Event ;-

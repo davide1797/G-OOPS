@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;evt:hasGeometrySample rdfs:range evt:GeometrySample;+
+08;evt:StreetFurniture rdfs:comment "Tangible objects located in an urban environment, such as benches or picnic tables";+
+10;evt:Facility owl:disjointWith evt:Service.;+
+13;evt:hasEntitiesInFamily a owl:ObjectProperty . evt:hasEntitiesInFamily rdfs:label "has entities in family"@en;-
+13;evt:hasEntitiesInFamily owl:inverseOf evt:hasPrimaryFamily;+

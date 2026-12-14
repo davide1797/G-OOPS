@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+04;:hasExposureOutcome a owl:ObjectProperty . :hasExposureOutcome rdfs:domain :Pfas . :hasExposureOutcome rdfs:range obo:ExO_0000003 . :hasExposureOutcome rdfs:label "has exposure outcome" . :hasExposureOutcome skos:definition "Relates a PFAS to its exposure outcome" ;+
+11;obo:SCDO_1000202 rdfs:domain obo:ExO_0000077 . obo:SCDO_1000202 rdfs:range obo:ExO_0000022 ;+
+22;-obo:ExO_0000022 rdfs:label "Exposure stimulus" . obo:ExO_0000022 rdfs:label "ExposureStimulus" ;-

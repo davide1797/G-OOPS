@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+02;:AtomicMolecularOpticalPhysics owl:equivalentClass :OpticalPhysics ;+
+04;:Instrument rdfs:subClassOf:ScientificInstrument ;+
+05;-:suppliesSubstancesTo owl:inverseOf:takeSunstancesFrom ;+
+07;:CodingAndInformationTheory rdfs:label "Coding and Information Theory" ;-
+08;:Electrochemistry rdfs:label "Electrochemistry" ;+
+11;skos:exactMatch rdfs:domain rdfs:Resource . :ComputerHumanInteraction rdfs:range rdfs:Resource ;+
+13;:requiresKnowledgeFrom owl:inverseOf :isRequiredBy ;+
+22;:ComputerHumanInteraction owl:equivalentClass :Computer-HumanInteraction ;-
+24;-:helpInDiscoveryOfPhenomenon a owl:FunctionalProperty . :helpInDiscoveryOfPhenomenon a owl:ObjectProperty ;-
+30;:Biotechnology owl:equivalentClass :BiologicalEngineering ;+
+31;-:LaboratoryInstrument owl:equivalentClass :ScientificInstrument ;-
+34;:ClassAtom a owl:Class ;-

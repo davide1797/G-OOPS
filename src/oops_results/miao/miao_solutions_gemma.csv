@@ -1,0 +1,3 @@
+﻿Pitfall;Axioms;Correct
+08;:Data rdfs:label "Input Data";:Data rdfs:comment "Represents the raw data input used for Mental Illnesses Detection";+
+04;rdfs:subClassOf owl:Restriction;rdfs:subClassOf [ a owl:Restriction owl:onClass :MentalIllnessesDetection> owl:onProperty :usedMentalIllnessesSchema owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ];+

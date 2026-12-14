@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+04;oa:FragmentSelector rdfs:subClassOf prov:Entity ;+
+08;qualifiedAttributionOf owl:inverseOf prov:qualifiedAttribution ;-
+11;prov:agent rdfs:domain prov:Activity . prov:agent rdfs:range prov:Entity ;+
+13;:designPattern owl:inverseOf :isDesignPattern ;+

@@ -1,0 +1,3 @@
+﻿Pitfall;Axioms;Correct
+04;prov:Entity rdfs:subClassOf owl:Thing;-
+08;Run rdfs:label "Run"@en . Run rdfs:comment "A run represents an execution of a machine learning workflow"@en;+

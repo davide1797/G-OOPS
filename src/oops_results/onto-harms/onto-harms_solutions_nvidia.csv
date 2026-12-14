@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+08;:ProfessionalNetworks rdfs:label "Professional Networks"@en-gb . :ProfessionalNetworks rdfs:comment "A professional networking platform."@en-gb ;+
+11;skos:inScheme rdfs:domain skos:Concept . skos:inScheme rdfs:range skos:ConceptScheme ;+
+13;:belongsTo owl:inverseOf :hasLegislativeClause ;+
+22;:Zoom-flashing skos:prefLabel "ZoomFlashing"@en-gb ;-

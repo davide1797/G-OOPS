@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+08; :Tool rdfs:comment "Tool used in manufacturing process"; +
+10; :Tool owl:disjointWith :Component ; +
+13; :startsWith owl:inverseOf :isStartedBy;+

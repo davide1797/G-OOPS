@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+08;:ProfessionalNetworks a owl:Class . :ProfessionalNetworks rdfs:label "Professional Networks"@en-gb . :ProfessionalNetworks rdfs:comment "A group of users"@en-gb ;+
+11;skos:inScheme a owl:ObjectProperty . skos:inScheme rdfs:domain skos:Concept . skos:inScheme rdfs:range skos:ConceptScheme ;+
+13;:belongsTo a owl:ObjectProperty . :belongsTo owl:inverseOf :hasLegislativeClause ;+
+22;:Zoom-flashing a owl:Class . :Zoom-flashing rdfs:label "ZoomFlashing"@en-gb . :Zoom-flashing rdfs:subClassOf :ImagedBasedSexualAbuseAct ;-

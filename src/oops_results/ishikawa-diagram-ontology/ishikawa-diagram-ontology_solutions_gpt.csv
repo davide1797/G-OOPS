@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+04;:ProcedureExecution rdfs:subClassOf prov:Activity ;+
+08;prov:qualifiedAttributionOf rdfs:comment "Inverse relationship for qualifiedAttribution" ;+
+11;:hasTarget rdfs:domain :Annotation . :hasTarget rdfs:range prov:Entity ;+
+13;prov:hadRole owl:inverseOf prov:wasRoleIn .;+

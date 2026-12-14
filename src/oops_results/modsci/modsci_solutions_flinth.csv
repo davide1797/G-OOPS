@@ -1,0 +1,12 @@
+﻿02;-:LaboratoryInstrument owl:equivalentClass :ScientificInstrument ;+
+04;obo:BFO_0000016 rdfs:subClassOf obo:BFO_0000017 ;+
+05;-:suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom ;+
+07;-:CodingAndInformationTheory a owl:Class ;+
+08;:Electrochemistry rdfs:label "Electrochemistry" ;+
+11;-:exactMatch a owl:ObjectProperty ;-
+13;:requiresKnowledgeFrom owl:inverseOf :requiresKnowledgeFrom ;+
+22;-:ComputerHumanInteraction a owl:Class . :ComputerHumanInteraction a owl:Class ;+
+24;-:helpInDiscoveryOfPhenomenon owl:inverseOf :helpInDiscoveryOfPhenomenon ;-
+30;:Biotechnology owl:equivalentClass :BiologicalEngineering ;+
+31;-:OpticalPhysics owl:equivalentClass :Optics ;-
+34;swrl:ClassAtom a owl:Class ;-

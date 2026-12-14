@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+02;-:LaboratoryInstrument owl:equivalentClass :ScientificInstrument ;+
+04;:usesInstrument rdfs:domain :ModernScience . :usesInstrument rdfs:range :Instrument ;+
+05;-:suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom ;+
+07;:CodingTheory a owl:Class . :CodingTheory rdfs:label "Coding Theory" . :CodingTheory rdfs:subClassOf :DataFormat ;-
+08;:Electrochemistry rdfs:label "Electrochemistry" . :Electrochemistry rdfs:comment "Electrochemistry is the branch of physical chemistry concerned with the relation between electrical potential and chemical change" ;+
+11;skos:exactMatch rdfs:domain owl:Thing . skos:exactMatch rdfs:range owl:Thing ;+
+13;:isRequiredKnowledgeFor a owl:ObjectProperty . :requiresKnowledgeFrom owl:inverseOf :isRequiredKnowledgeFor ;+
+22;:ComputerHumanInteraction a owl:Class . :ComputerHumanInteraction rdfs:label "Computer Human Interaction" . :ComputerHumanInteraction rdfs:subClassOf :InformationSystems . :Computer-HumanInteraction owl:deprecated true . :ComputerHumanInteraction owl:equivalentClass :ComputerHumanInteraction ;-
+24;-:helpInDiscoveryOfPhenomenon rdfs:range [ a owl:Restriction  owl:onProperty :helpInDiscoveryOfPhenomenon  owl:allValuesFrom :Phenomenon ] . :helpInDiscoveryOfPhenomenon rdfs:range :Phenomenon ;-
+30;:Biotechnology owl:equivalentClass :Bioengineering ;+
+31;-:OpticalPhysics owl:equivalentClass :Optics ;+
+34;swrl:ClassAtom a owl:Class ;-
