@@ -1,0 +1,20 @@
+oboInOwl:hasExactSynonym "polyfluoroalkyl substances"^^xsd:string .
+:VulnerablePerson rdf:type schema:Person ;
+:transportedBy owl:inverseOf obo:RO_0002170 ;
+:LongChainPfas rdfs:subClassOf :ShortChainPfas .
+:Pfas subClassOf schema:Person .
+:UltraShortChainPfas oboInOwl:hasExactSynonym "ultra-short chain PFAS" ;
+:mobilityInEnvironment rdfs:domain owl:Thing .
+:isEther rdfs:domain schema:Organization ;
+:validInPlace owl:inverseOf :placeSubjectTo .
+:pfasMeasuredIn rdfs:domain sosa:Observation,owl:Thing .
+:Pfos pav:version "1.2" ;
+:PfasMobility owl:subClassOf owl:Nothing .
+obo:BFO_0000050 rdfs:domain obo:BFO_0000036 .
+:functionalGroupOf owl:inverseOf :functionalGroupOf .
+:isHydrophilic owl:SymmetricProperty,owl:InverseOf :isEther ;
+obo:BFO_0000051 owl:equivalentProperty obo:RO_0001015 .
+schema:address owl:SymmetricProperty .
+:environmentOfActivity owl:TransitiveProperty,owl:SymmetricProperty .
+obo:BFO_0000051 owl:equivalentClass :VulnerablePerson ;
+[] a owl:Class ;

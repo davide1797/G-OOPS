@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;skos:definition "Polyfluoroalkyl"^^xsd:string .;-
+P03;:VulnerablePerson rdf:type schema:Person .;-
+P05;:transportedBy owl:inverseOf obo:RO_0002170 .;+
+P06;:LongChainPfas rdfs:subClassOf :ShortChainPfas .;-
+P07;:Pfas rdfs:subClassOf schema:Person .;-
+P08;:UltraShortChainPfas oboInOwl:hasExactSynonym "ultra-short chain PFAS" .;-
+P10;:mobilityInEnvironment rdfs:domain owl:Thing .;-
+P12;:handicap rdfs:range xsd:string . :isEther rdfs:domain schema:Organization .;-
+P13;:validInPlace owl:inverseOf :placeSubjectTo .;-
+P19;:pfasMeasuredIn rdfs:domain sosa:Observation . :pfasMeasuredIn rdfs:domain owl:Thing .;+
+P20;:Pfos pav:version "1:2" .;-
+P21;:PfasMobility owl:subClassOf owl:Nothing .;-
+P24;obo:BFO_0000050 rdfs:domain obo:BFO_0000036 .;+
+P25;:functionalGroupOf owl:inverseOf :functionalGroupOf .;+
+P26;:isHydrophilic a owl:SymmetricProperty . :isHydrophilic a owl:InverseOf . :isHydrophilic :isEther .;+
+P27;obo:BFO_0000051 owl:equivalentProperty obo:RO_0001015 .;-
+P28;schema:address a owl:SymmetricProperty .;+
+P29;:environmentOfActivity a owl:TransitiveProperty . :environmentOfActivity a owl:SymmetricProperty .;+
+P34;_:b0 a owl:Class .;-

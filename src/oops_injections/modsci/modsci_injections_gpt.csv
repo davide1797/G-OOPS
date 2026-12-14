@@ -1,0 +1,12 @@
+﻿Pitfall;Axioms;Correct
+P03;:is a owl:ObjectProperty .;+
+P06;:Mathematics rdfs:subClassOf :AppliedMathematics .;+
+P10;:lacksDomain a owl:ObjectProperty . :lacksDomain rdfs:range :ModernScience .;-
+P12;:hasUnknownRange a owl:ObjectProperty . :hasUnknownRange rdfs:domain :ModernScience .;-
+P19;:multiDomainProperty a owl:ObjectProperty . :multiDomainProperty rdfs:domain :ModernScience . :multiDomainProperty rdfs:domain :AppliedSciences .;-
+P21;:MiscClass a owl:Class .;-
+P25;:inverseSelf a owl:ObjectProperty . :inverseSelf owl:inverseOf :inverseSelf .;-
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp a owl:SymmetricProperty . :inverseProp a owl:ObjectProperty . :symmetricProp owl:inverseOf :inverseProp .;-
+P27;:hasScientist owl:equivalentObjectProperty :hasScientificInstrumentManufacturer .;-
+P28;:hasScientist a owl:SymmetricProperty .;-
+P29;:hasScientist a owl:TransitiveProperty .;-

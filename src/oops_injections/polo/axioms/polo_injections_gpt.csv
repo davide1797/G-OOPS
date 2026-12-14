@@ -1,0 +1,18 @@
+:SolidPhaseSynonym a owl:Class ; rdfs:label "Solid Phase Synonym" ; rdfs:comment "Synonym for SolidPhase" .
+:is a rdf:Property . , :GasPhase :is :Phases .
+:UnconnectedClass a owl:Class .
+:hasExperimentType owl:inverseOf :hasPhase .
+:ExperimentType rdfs:subClassOf :Batch .
+:LiquidPhase owl:equivalentClass :SolidPhase .
+:untypedProperty a rdf:Property .
+:hasExperimentType rdfs:domain :ExperimentType .
+:misuseAnnotation a rdf:Property . , :LiquidPhase :misuseAnnotation "Wrong annotation" .
+:Miscellaneous a owl:Class ; rdfs:label "Miscellaneous" ; rdfs:comment "Miscellaneous class" .
+:has_phase a owl:ObjectProperty ; rdfs:label "has phase" .
+:Batch rdfs:subClassOf :Batch .
+:hasPhase owl:inverseOf :hasPhase .
+:symmetricProp a owl:ObjectProperty ; owl:SymmetricProperty true . , :symmetricProp owl:inverseOf :symmetricProp .
+:hasPhase owl:equivalentProperty :hasExperimentType .
+:hasPhase owl:SymmetricProperty true .
+:hasPhase owl:TransitiveProperty true .
+:Batch owl:equivalentClass :GasPhase .

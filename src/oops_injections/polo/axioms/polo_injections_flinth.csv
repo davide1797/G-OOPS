@@ -1,0 +1,18 @@
+:GasPhase owl:equivalentClass :GasPhaseSynonym
+:hasPhase rdfs:subPropertyOf :is
+:NewClass a owl:Class
+:hasPhase owl:inverseOf :hasPhase
+:GasPhase rdfs:subClassOf :GasPhase
+:GasPhase owl:equivalentClass :LiquidPhase
+:hasPhase rdfs:domain :Experiment
+:hasPhase rdfs:domain :Experiment , :Batch
+rdfs:label "NewLabel" :GasPhase
+:NewClass rdfs:subClassOf :GasPhase
+:NewClass a owl:Class
+:hasPhase rdfs:domain :Phases
+:hasPhase owl:inverseOf :hasPhase
+:hasPhase owl:inverseOf :hasPhase
+:hasPhase owl:equivalentProperty :hasPhase
+:hasPhase owl:SymmetricProperty
+:hasPhase owl:TransitiveProperty
+:GasPhase owl:equivalentClass :LiquidPhase

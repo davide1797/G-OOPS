@@ -1,0 +1,16 @@
+:ProcedureState owl:equivalentClass :Status .
+:is a owl:ObjectProperty ; rdfs:domain pplan:Step ; rdfs:range :Procedure .
+dcterms:title owl:inverseOf dcterms:description ., :hasInputVar owl:inverseOf :hasOutputVar .
+:Status rdfs:subClassOf :ProcedureStatus .
+:newProp a owl:ObjectProperty .
+rdfs:label a owl:AnnotationProperty ; rdfs:domain pplan:Step ., dcterms:title a owl:AnnotationProperty .
+:GenericClass a owl:Class ; rdfs:label "Generic Class" .
+:HasProcedureType a owl:Class ; rdfs:label "Has Procedure Type" .
+:recursiveProp a owl:ObjectProperty ; rdfs:domain pplan:Step ; rdfs:range pplan:Step ; rdfs:subPropertyOf :recursiveProp .
+:inverseSelf a owl:ObjectProperty ; rdfs:domain dcterms:Resource ; rdfs:range dcterms:Resource ; owl:inverseOf :inverseSelf .
+:SymmetricInverse a owl:ObjectProperty ; rdfs:domain pplan:Step ; rdfs:range pplan:Step ; rdfs:Symmetric ; owl:inverseOf :SymmetricInverse .
+dcterms:title owl:equivalentProperty dcterms:description ., :hasStep owl:equivalentProperty pplan:correspondsToVariable .
+dcterms:creator rdfs:Symmetric .
+dcterms:title rdfs:Transitive ., :nextStep rdfs:Transitive .
+:Step owl:equivalentClass :Procedure .
+:OrphanedClass a owl:Class .

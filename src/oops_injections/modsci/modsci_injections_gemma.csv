@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+P03;:A a owl:Class . :A rdfs:subClassOf :B . :B a owl:Class . :B rdfs:label "SuperClass" . :C a owl:Class . :C rdfs:label "SubClass" . :B rdfs:subClassOf :C .;-
+P06;:CycleA a owl:Class . :CycleA rdfs:subClassOf :CycleB . :CycleB a owl:Class . :CycleB rdfs:subClassOf :CycleA .;+
+P10;:NewPropertyNoDomain a owl:ObjectProperty . :NewPropertyNoDomain rdfs:label "test" .;-
+P12;:NewPropertyNoRange a owl:ObjectProperty . :NewPropertyNoRange rdfs:label "test2" .;-
+P19;:DuplicateRole a owl:ObjectProperty . :DuplicateRole rdfs:domain :ClassA . :DuplicateRole rdfs:range :ClassB . :DuplicateRole2 a owl:ObjectProperty . :DuplicateRole2 rdfs:domain :ClassC . :DuplicateRole2 rdfs:range :ClassD .;-
+P20;:RedundantAnnotation a owl:Class . :RedundantAnnotation rdfs:label "Ann" . :RedundantAnnotation rdfs:comment "A meaningless class"@en . :RedundantAnnotation a owl:AnnotationProperty .;-
+P21;:MiscelaClass a owl:Class . :MiscelaClass rdfs:label "Junk" . :MiscelaClass rdfs:comment "This class is not used anywhere"@en .;-
+P25;:SelfInverseProp a owl:ObjectProperty . :SelfInverseProp owl:inverseOf :SelfInverseProp .;-
+P26;:AntiSymmetricProp a owl:ObjectProperty . :AntiSymmetricProp owl:inverseOf :AntiSymmetricProp .;-
+P27;:ClassX a owl:Class . :ClassX owl:equivalentClass :ClassY .;-
+P28;:NonSymmetricProp a owl:ObjectProperty . :NonSymmetricProp owl:inverseOf :NonSymmetricProp .;-
+P29;:NonTransitiveProp a owl:ObjectProperty . :NonTransitiveProp owl:transitiveProperty .;-

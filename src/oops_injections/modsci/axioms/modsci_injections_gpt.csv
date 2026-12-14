@@ -1,0 +1,12 @@
+:is a owl:ObjectProperty 
+:Mathematics rdfs:subClassOf :AppliedMathematics 
+:lacksDomain a owl:ObjectProperty , :lacksDomain rdfs:range :ModernScience 
+:hasUnknownRange a owl:ObjectProperty , :hasUnknownRange rdfs:domain :ModernScience 
+:multiDomainProperty a owl:ObjectProperty , :multiDomainProperty rdfs:domain :ModernScience , :multiDomainProperty rdfs:domain :AppliedSciences 
+:dcterms:creator a owl:ObjectProperty 
+:MiscClass a owl:Class 
+:inverseSelf a owl:ObjectProperty , :inverseSelf owl:inverseOf :inverseSelf 
+:symmetricProp a owl:ObjectProperty , :symmetricProp owl:SymmetricProperty , :inverseProp a owl:ObjectProperty , :symmetricProp owl:inverseOf :inverseProp 
+:hasScientist owl:equivalentObjectProperty :hasScientificInstrumentManufacturer 
+:hasScientist owl:SymmetricProperty 
+:hasScientist owl:TransitiveProperty

@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:GasPhase owl:equivalentClass :GasPhaseSynonym .;+
+P03;:hasPhase rdfs:subPropertyOf :is .;-
+P04;:NewClass a owl:Class .;-
+P05;:hasPhase owl:inverseOf :hasPhase .;+
+P06;:GasPhase rdfs:subClassOf :GasPhase .;-
+P07;:GasPhase owl:equivalentClass :LiquidPhase .;-
+P12;:hasPhase rdfs:domain :Experiment .;-
+P19;:hasPhase rdfs:domain :Experiment . :hasPhase rdfs:domain :Batch .;+
+P20;rdfs:label "NewLabel" :GasPhase .;-
+P21;:NewClass rdfs:subClassOf :GasPhase .;-
+P22;:NewClass a owl:Class .;-
+P24;:hasPhase rdfs:domain :Phases .;+
+P25;:hasPhase owl:inverseOf :hasPhase .;+
+P26;:hasPhase owl:inverseOf :hasPhase .;+
+P27;:hasPhase owl:equivalentProperty :hasPhase .;+
+P28;:hasPhase owl:SymmetricProperty .;+
+P29;:hasPhase owl:TransitiveProperty .;+
+P31;:GasPhase owl:equivalentClass :LiquidPhase .;-

@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:SynonymPfsa a owl:Class . :SynonymPfsa rdfs:label 'Pfsa' . :SynonymPfsa rdfs:comment 'Synonym represented as class' .;+
+P03;:is a owl:ObjectProperty . :is rdfs:label 'is' . :Pfas :is :Pfaa .;+
+P05;:hasMeasurement a owl:ObjectProperty . :hasMeasurement owl:inverseOf :containsMeasurement .;-
+P06;:Pfas rdfs:subClassOf :PolymerPfas .;+
+P07;:EnvironmentalExposure a owl:Class . :EnvironmentalExposure rdfs:subClassOf _:b0 . _:b0 a owl:Class . _:b0 owl:unionOf ( :ExO_0000022 :Pfas ) .;-
+P08;:MissingAnnotationClass a owl:Class . :MissingAnnotationClass rdfs:subClassOf :Pfas .;+
+P10;:noDomainProperty a owl:ObjectProperty . :noDomainProperty rdfs:range :Pfas .;-
+P12;:badProp a owl:ObjectProperty .;-
+P13;:propA a owl:ObjectProperty . :propA rdfs:label 'propA' . :propB a owl:ObjectProperty . :propB rdfs:label 'propB' .;+
+P19;:multiDomainProp a owl:ObjectProperty . :multiDomainProp rdfs:domain :Pfas . :multiDomainProp rdfs:domain :ExO_0000022 . :multiDomainProp rdfs:range :PfasMobility .;+
+P20;:dcterms:creator a owl:ObjectProperty .;-
+P21;:MiscPfas a owl:Class . :MiscPfas rdfs:subClassOf owl:Thing .;+
+P24;:RecursivePfas a owl:Class . :RecursivePfas owl:equivalentClass _:b1 . _:b1 a owl:Class . _:b1 owl:intersectionOf ( :Pfas _:b2 ) . _:b2 a owl:Restriction . _:b2 owl:onProperty obo:BFO_0000050 . _:b2 owl:someValuesFrom :RecursivePfas .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;+
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp a owl:SymmetricProperty . :symmetricProp owl:inverseOf :otherSymmetric . :otherSymmetric a owl:ObjectProperty .;+
+P27;:propX a owl:ObjectProperty . :propX rdfs:label 'propX' . :propZ a owl:ObjectProperty . :propZ rdfs:label 'propZ' . :propX owl:equivalentProperty :propZ .;-
+P28;:asymmetricSym a owl:ObjectProperty . :asymmetricSym a owl:SymmetricProperty .;-
+P29;:transitiveProp a owl:ObjectProperty . :transitiveProp a owl:TransitiveProperty .;-
+P31;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassA owl:equivalentClass :ClassB .;-
+P34;:UntypedClass a owl:Class .;-

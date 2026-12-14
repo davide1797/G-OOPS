@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;ohh:BroadcastingOfSexualViolence rdfs:subClassOf ohh:DocumentationOfSexualViolence .;+
+P03;:is a owl:ObjectProperty . :Act :is :AlgorithmicBias .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:hasActImpactRelationship owl:inverseOf :hasImpact .;+
+P06;:Act rdfs:subClassOf ohh:AlgorithmicBias .;-
+P07;:Act owl:equivalentClass ohh:AlgorithmicBias .;-
+P10;:newProperty a owl:ObjectProperty .;-
+P12;:newProperty2 a owl:DatatypeProperty .;-
+P19;:newProperty rdfs:domain :Act . :newProperty rdfs:domain :Agent .;-
+P20;:Act dcterms:language "en" .;-
+P21;:MiscellaneousClass a owl:Class .;+
+P24;:Act rdfs:subClassOf :Act .;+
+P25;:hasActImpactRelationship owl:inverseOf :hasActImpactRelationship .;+
+P26;:involves a owl:SymmetricProperty . :involves owl:inverseOf :hasActImpactRelationship .;+
+P27;:hasActImpactRelationship owl:equivalentProperty :hasImpact .;+
+P28;:hasActImpactRelationship a owl:SymmetricProperty .;+
+P29;:hasActImpactRelationship a owl:TransitiveProperty .;+
+P31;:Act owl:equivalentClass :Agent .;-
+P34;:SomeClass rdfs:subClassOf :Act .;-

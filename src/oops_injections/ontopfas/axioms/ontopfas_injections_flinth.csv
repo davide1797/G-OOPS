@@ -1,0 +1,19 @@
+:PFAS rdfs:subClassOf :Pfas .
+:Pfas :is :Pfas .
+:affects owl:inverseOf :stimulates .
+:Pfas rdfs:subClassOf :Pfoa . , :Pfoa rdfs:subClassOf :Pfas .
+:Pfas rdfs:subClassOf :Pfaa .
+:prov:used rdfs:domain schema:Organization .
+:prov:used rdfs:range schema:Organization .
+:affects owl:equivalentProperty :stimulatedBy .
+:casId rdfs:domain obo:CHEBI_24431 .
+:Pfas skos:domain :Pfas .
+:Misc rdfs:subClassOf :Pfas .
+:contains rdfs:subPropertyOf :contains .
+:contains owl:inverseOf :contains .
+:RO_0002170 owl:inverseOf :RO_0001025 .
+:contains owl:equivalentProperty :containedIn .
+:contains owl:SymmetricProperty .
+:contains owl:TransitiveProperty .
+:Pfas owl:equivalentClass :Pfaa .
+:SomeClass rdfs:subClassOf :Pfas .

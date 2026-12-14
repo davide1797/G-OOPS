@@ -1,0 +1,15 @@
+:Person a owl:Class .,  :Person rdfs:subClassOf :Human .,  :Human rdfs:subClassOf :Person .
+:is a owl:ObjectProperty .,  :Human :is :Actor .
+:hasNextStep owl:inverseOf :hasGoal .
+:Agent rdfs:subClassOf :Actor .
+:BehaviorGoal a owl:Class .,  :BehaviorGoal rdfs:subClassOf :Behavior .,  :BehaviorGoal rdfs:subClassOf :Goal .
+:hasName a owl:ObjectProperty .
+:performsRole rdfs:domain :Actor .,  :performsRole rdfs:domain :Agent .
+:Human rdfs:label :Actor .
+:Miscellaneous a owl:Class .,  :Task rdfs:subClassOf :Miscellaneous .
+:hasNextStep owl:inverseOf :hasNextStep .
+:informs a owl:SymmetricProperty .,  :informs owl:inverseOf :informs .
+:hasGoal owl:equivalentProperty :hasSubGoal .
+:hasNextStep a owl:SymmetricProperty .
+:hasNextStep a owl:TransitiveProperty .
+:Human owl:equivalentClass :Machine .

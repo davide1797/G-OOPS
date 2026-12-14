@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;ohh:AIChildSexualAbuseMaterialSyn a owl:Class . ohh:AIChildSexualAbuseMaterialSyn rdfs:label "AI child sexual abuse material"@en-gb .;+
+P03;:is a owl:ObjectProperty . :is rdfs:label "is" .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:isImpactOf a owl:ObjectProperty . :isImpactOf rdfs:label "is Impact of"@en-gb . :isImpactOf owl:inverseOf :hasImpact .;-
+P06;:AIChildSexualAbuseMaterial rdfs:subClassOf :CreatingDeepfakes . :CreatingDeepfakes rdfs:subClassOf :AIChildSexualAbuseMaterial .;+
+P07;:MixedConcept a owl:Class . :MixedConcept rdfs:subClassOf :ImagedBasedSexualAbuseAct . :MixedConcept rdfs:subClassOf :SocioeconomicContext .;-
+P10;:someProp a owl:ObjectProperty . :someProp rdfs:label "some property" .;-
+P12;:noRangeProp a owl:ObjectProperty . :noRangeProp rdfs:label "no range property" . :noRangeProp rdfs:domain :Act .;-
+P19;:multiDomainProp a owl:ObjectProperty . :multiDomainProp rdfs:label "multi domain" . :multiDomainProp rdfs:domain :Act . :multiDomainProp rdfs:domain :Agent .;+
+P20;ohh:ImagedBasedSexualAbuseAct dc:creator "John Doe" .;-
+P21;:MiscellaneousClass a owl:Class . :MiscellaneousClass rdfs:label "Miscellaneous Class" .;+
+P24;:RecursiveClass rdfs:subClassOf :RecursiveClass .;+
+P25;:inverseSelf a owl:ObjectProperty . :inverseSelf rdfs:label "inverse self" . :inverseSelf owl:inverseOf :inverseSelf .;+
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp owl:symmetricProperty :symmetricProp . :symmetricProp owl:inverseOf :otherSym . :otherSym a owl:ObjectProperty . :otherSym rdfs:label "other symmetric" .;+
+P27;:objProp a owl:ObjectProperty . :objProp rdfs:label "objProp" . :dataProp a owl:DatatypeProperty . :dataProp rdfs:label "dataProp" . :objProp owl:equivalentProperty :dataProp .;-
+P28;:dataPropWrong a owl:DatatypeProperty . :dataPropWrong rdfs:label "dataPropWrong" . :symmetricPropWrong a owl:ObjectProperty . :symmetricPropWrong owl:symmetricProperty :dataPropWrong .;-
+P29;:transProp a owl:ObjectProperty . :transProp rdfs:label "transProp" . :otherTrans a owl:ObjectProperty . :otherTrans rdfs:label "otherTrans" . :transProp owl:transitiveProperty :otherTrans .;-
+P31;:ClassA a owl:Class . :ClassA rdfs:label "ClassA" . :objProp3 a owl:ObjectProperty . :objProp3 rdfs:label "objProp3" . :ClassA owl:equivalentClass :objProp3 .;-
+P34;:UntypedClass rdfs:label "Untyped Class" .;-

@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+P03;:isRelationship a owl:ObjectProperty . :isRelationship rdfs:label is@en . :isRelationship rdfs:domain :ModernScience . :isRelationship rdfs:range :FormalScience .;-
+P06;:CycleA a owl:Class . :CycleA rdfs:subClassOf :CycleB . :CycleB a owl:Class . :CycleB rdfs:subClassOf :CycleA .;+
+P10;:missingDomainProp a owl:ObjectProperty . :missingDomainProp rdfs:label relation@en .;-
+P12;:missingRangeProp a owl:ObjectProperty . :missingRangeProp rdfs:domain :ModernScience .;-
+P19;:multiDomainProp a owl:ObjectProperty . :multiDomainProp rdfs:domain :ModernScience . :multiDomainProp rdfs:domain :FormalScience .;-
+P20;:misuseAnnotation a owl:AnnotationProperty . :misuseAnnotation rdfs:domain :ModernScience .;-
+P21;:miscClass a owl:Class .;-
+P25;:selfInverseProp a owl:ObjectProperty . :selfInverseProp owl:inverseOf :selfInverseProp .;-
+P26;:symmetricRel a owl:ObjectProperty . :symmetricRel a owl:SymmetricProperty . :inverseSymRel a owl:ObjectProperty . :inverseSymRel owl:inverseOf :symmetricRel .;-
+P27;:equivProp1 a owl:ObjectProperty . :equivProp2 a owl:ObjectProperty . :equivProp1 owl:equivalentProperty :equivProp2 .;-
+P28;:wrongSymProp a owl:ObjectProperty . :wrongSymProp rdfs:label parentOf@en . :wrongSymProp a owl:SymmetricProperty .;-
+P29;:wrongTransProp a owl:ObjectProperty . :wrongTransProp rdfs:label partOf@en . :wrongTransProp a owl:TransitiveProperty .;-

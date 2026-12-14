@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:Task-Oriented rdfs:subClassOf :Behavior . :Task-Orient rdfs:subClassOf :Behavior .;+
+P03;:Context owl:sameAs :Scenario .;-
+P05;:determines owl:inverseOf :hasSubGoal .;-
+P06;:Behavior rdfs:subClassOf :Interpretation . :Interpretation rdfs:subClassOf :Behavior .;+
+P07;:Domain rdfs:subClassOf :Actor .;-
+P12;:scopedBy a owl:ObjectProperty . :hasPreviousStep a owl:ObjectProperty .;-
+P19;:hasGoal owl:allValuesFrom :Interpretation . :hasGoal owl:someValuesFrom :Goal .;-
+P20;:opla-sd:entityPosition owl:allValuesFrom :Goal .;-
+P21;owl:Thing rdfs:subClassOf :Human .;-
+P25;:interprets owl:inverseOf :interprets .;+
+P26;:informs owl:inverseOf :informs .;-
+P27;:contextualizes owl:equivalentProperty :encapsulates .;-
+P28;:hasPreviousStep owl:symmetric .;-
+P29;:determines owl:transitive .;-
+P31;:Contradiction rdfs:subClassOf :Confirmation . :Deception owl:equivalentClass :Deviation .;-

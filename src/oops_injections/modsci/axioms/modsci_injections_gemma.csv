@@ -1,0 +1,12 @@
+:A a owl:Class ; rdfs:subClassOf :B . ; :B a owl:Class ; rdfs:label "SuperClass" ; :C a owl:Class ; rdfs:label "SubClass" ; :B rdfs:subClassOf :C .
+:CycleA a owl:Class ; rdfs:subClassOf :CycleB . ; :CycleB a owl:Class ; rdfs:subClassOf :CycleA .
+:NewPropertyNoDomain a owl:ObjectProperty ; rdfs:label "test" .
+:NewPropertyNoRange a owl:ObjectProperty ; rdfs:label "test2" .
+:DuplicateRole a owl:ObjectProperty ; rdfs:domain :ClassA ; rdfs:range :ClassB . ; :DuplicateRole2 a owl:ObjectProperty ; rdfs:domain :ClassC ; rdfs:range :ClassD .
+:RedundantAnnotation a owl:Class ; rdfs:label "Ann" ; rdfs:comment "A meaningless class."@en . ; :RedundantAnnotation a owl:AnnotationProperty .
+:MiscelaClass a owl:Class ; rdfs:label "Junk" ; rdfs:comment "This class is not used anywhere."@en .
+:SelfInverseProp a owl:ObjectProperty ; owl:inverseOf :SelfInverseProp .
+:AntiSymmetricProp a owl:ObjectProperty ; owl:inverseOf :AntiSymmetricProp .
+:ClassX a owl:Class ; owl:equivalentClass :ClassY .
+:NonSymmetricProp a owl:ObjectProperty ; owl:inverseOf :NonSymmetricProp .
+:NonTransitiveProp a owl:ObjectProperty ; owl:transitiveProperty .

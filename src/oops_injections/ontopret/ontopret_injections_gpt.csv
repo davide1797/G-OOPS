@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;+ :HumanSynonym a owl:Class . :HumanSynonym owl:equivalentClass :Human .;+
+P03;+ :is a owl:ObjectProperty . :AssemblerRole :is :Human .;+
+P05;+ :hasNextStep owl:inverseOf :exhibits .;-
+P06;+ :Role rdfs:subClassOf :AssemblerRole .;+
+P07;+ :HumanActor a owl:Class . :HumanActor rdfs:subClassOf :Human . :HumanActor rdfs:subClassOf :Actor .;-
+P12;+ :likes a owl:ObjectProperty .;-
+P19;+ :hasGoal rdfs:domain :Actor . :hasGoal rdfs:domain :Scenario .;+
+P20;+ :Role opla-sd:entityPosition :Human .;-
+P21;+ :Misc a owl:Class .;+
+P25;+ :hasPreviousStep owl:inverseOf :hasPreviousStep .;+
+P26;+ :relatedTo a owl:ObjectProperty . :relatedTo a owl:SymmetricProperty . :relatedTo owl:inverseOf :hasGoal .;-
+P27;+ :hasGoal owl:equivalentProperty :hasSubGoal .;-
+P28;+ :hasGoal a owl:SymmetricProperty .;-
+P29;+ :hasGoal a owl:TransitiveProperty .;-
+P31;+ :AssemblerRole owl:equivalentClass :ObserverRole .;-

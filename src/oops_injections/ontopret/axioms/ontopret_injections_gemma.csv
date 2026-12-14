@@ -1,0 +1,12 @@
+:Behavior rdfs:subClassOf :Task-Oriented .
+:HumanLike owl:sameAs :Human .
+:EphemeralDetail a owl:Class .
+:exhibits rdfs:domain :Agent .
+:exhibits rdfs:domain :Context .
+:determines opla-sd:entityPosition [ opla-sd:entityPositionX 0.0 ; opla-sd:entityPositionY 0.0 ; rdfs:comment "This property is confusing."@en ] .
+:hasGoal owl:inverseOf :hasGoal .
+:hasGoal owl:inverseOf :hasSubGoal .
+:exhibits owl:equivalentProperty :interprets .
+:hasGoal owl:equivalentProperty :inverseOf :hasGoal .
+:hasSubGoal owl:transitiveProperty .
+:Role owl:equivalentClass :Agent .

@@ -1,0 +1,12 @@
+:is a owl:ObjectProperty . , :Chemistry :is :Chemistry .
+:NaturalScience rdfs:subClassOf :Ecology .
+:discovers rdfs:domain :Scientist .
+:hasScientist rdfs:range :ModernScience .
+:hasCollaborationWith rdfs:domain :ModernScience , :AppliedSciences .
+:Chemistry skos:definition "Chemistry"@en .
+:MiscellaneousEntity a owl:Class .
+:hasScientist owl:inverseOf :hasScientist .
+:hasCloseRelationshipTo owl:inverseOf :hasCollaborationWith .
+:discovers owl:equivalentProperty :isDiscoveredBy .
+:hasManufacturer owl:SymmetricProperty .
+:hasCollaborationWith owl:TransitiveProperty .

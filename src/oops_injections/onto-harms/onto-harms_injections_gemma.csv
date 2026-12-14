@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+P03;:isType a owl:ObjectProperty . :isType rdfs:label "is type of"@en-gb . :isType rdfs:comment "A basic relationship indicating categorization"@en-gb .;-
+P04;:ObsoleteConcept a owl:Class . :ObsoleteConcept rdfs:label "Obsolete Concept"@en-gb .;+
+P10;:hasMetadata a owl:DatatypeProperty . :hasMetadata rdfs:label "has metadata"@en-gb . :hasMetadata rdfs:comment "Metadata about a generic concept"@en-gb .;-
+P12;:isMeasuredBy a owl:ObjectProperty . :isMeasuredBy rdfs:label "is measured by"@en-gb . :isMeasuredBy rdfs:domain :Act .;-
+P21;:RandomEntity a owl:Class . :RandomEntity rdfs:label "Random Entity"@en-gb .;-
+P34;:GarbageContainer a owl:Class . :GarbageContainer rdfs:label "Garbage Container"@en-gb .;-

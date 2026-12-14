@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;ooh:DirectImpactSynonym a owl:Class . ooh:DirectImpactSynonym rdfs:label "direct"@en-gb .;+
+P03;ohh:Accountability a ohh:ResponsibleTechnologyDesign .;-
+P04;ooh:UnconnectedClass a owl:Class . ooh:UnconnectedClass rdfs:label "Unused Concept"@en-gb .;+
+P05;:hasApplicableLegislativeClause owl:inverseOf :hasActusReus .;+
+P06;ooh:CycleA rdfs:subClassOf ooh:CycleB . ooh:CycleB rdfs:subClassOf ooh:CycleA .;-
+P07;ooh:MixedHarm a owl:Class . ooh:MixedHarm rdfs:subClassOf ohh:ImagedBasedSexualAbuseAct . ooh:MixedHarm rdfs:subClassOf :TextBasedAbuseAct .;-
+P10;ooh:PropWithRangeOnly rdfs:range xsd:string .;-
+P12;ooh:PropMissingBoth a owl:ObjectProperty .;-
+P19;ooh:MultiProp rdfs:domain :Agent . ooh:MultiProp rdfs:range xsd:string . ooh:MultiProp rdfs:domain :System .;-
+P20;ooh:MisusedAnnotation a owl:AnnotationProperty . ooh:MisusedAnnotation rdfs:domain :Agent .;-
+P21;ooh:MiscClass a owl:Class . ooh:MiscClass rdfs:label "Miscellaneous"@en-gb .;+
+P24;ooh:RecursiveProperty a owl:ObjectProperty . ooh:RecursiveProperty rdfs:domain ooh:RecursiveProperty .;+
+P25;:enabledBy owl:inverseOf :enabledBy .;+
+P26;ooh:SymmetricProp a owl:SymmetricProperty . ooh:SymmetricProp owl:inverseOf :hasMotivation .;-
+P27;:hasLegislativeClause owl:equivalentProperty :hasApplicableLegislativeClause .;-
+P28;ooh:WrongSymmetricProp a owl:SymmetricProperty . ooh:WrongSymmetricProp rdfs:domain :Agent . ooh:WrongSymmetricProp rdfs:range :Act .;-
+P29;ooh:NonTransProp a owl:TransitiveProperty . ooh:NonTransProp rdfs:domain :Agent . ooh:NonTransProp rdfs:range :Act .;-
+P31;ooh:WrongEquivalenceClassA a owl:Class . ooh:WrongEquivalenceClassA rdfs:subClassOf :Agent . ooh:WrongEquivalenceClassB a owl:Class . ooh:WrongEquivalenceClassB rdfs:subClassOf :Space . ooh:WrongEquivalenceClassA owl:equivalentClass ooh:WrongEquivalenceClassB .;-
+P34;ooh:UntypedClass a owl:Class . ooh:UntypedClass rdfs:label "Untyped"@en-gb .;-

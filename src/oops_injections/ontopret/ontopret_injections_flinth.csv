@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:Human rdfs:subClassOf :Machine .;+
+P03;:is a owl:ObjectProperty . :Human :is :Actor .;+
+P05;:hasGoal owl:inverseOf :encapsulates .;-
+P06;:Behavior rdfs:subClassOf :Task . :Task rdfs:subClassOf :Behavior .;+
+P07;:Human rdfs:subClassOf :Machine .;-
+P12;:hasNextStep a owl:ObjectProperty .;-
+P19;:hasNextStep rdfs:domain :Agent . :hasNextStep rdfs:domain :Behavior .;+
+P20;:Task rdfs:label 123 .;-
+P21;:Task rdfs:subClassOf :Misc .;+
+P25;:hasNextStep owl:inverseOf :hasNextStep .;+
+P26;:hasNextStep owl:propertySymmetric true . :hasNextStep owl:inverseOf :hasPreviousStep .;+
+P27;:hasNextStep owl:equivalentProperty :determines .;-
+P28;:determines owl:propertySymmetric true .;-
+P29;:determines owl:propertyTransitive true .;-
+P31;:Human owl:equivalentClass :Machine .;-

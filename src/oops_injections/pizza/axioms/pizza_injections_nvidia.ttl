@@ -1,0 +1,21 @@
+:PizzaPie a owl:Class. :PizzaPie owl:equivalentClass :Pizza.
+:is a owl:ObjectProperty. :Margherita :is :NamedPizza.
+:hasTopping owl:inverseOf :hasBase.
+:Pizza rdfs:subClassOf :NamedPizza.
+:PizzaToppingHybrid a owl:Class. :PizzaToppingHybrid rdfs:subClassOf :Pizza.  :PizzaToppingHybrid rdfs:subClassOf :PizzaTopping.
+:UnannotatedClass a owl:Class.  :UnannotatedClass rdfs:subClassOf :Pizza.
+:newProperty a owl:ObjectProperty.  :newProperty rdfs:range :Pizza.
+:anotherProperty a owl:ObjectProperty.
+:propA a owl:ObjectProperty.  :propA rdfs:subPropertyOf :propB.  :propB a owl:ObjectProperty.  :propB rdfs:subPropertyOf :propA.
+:hasTopping rdfs:domain :PizzaBase.
+:Pizza owl:versionInfo "1.0".
+:Miscellaneous a owl:Class.  :Pizza rdfs:subClassOf :Miscellaneous.  :PizzaTopping rdfs:subClassOf :Miscellaneous.
+:pizza_with_cheese a owl:Class. :pizza_with_cheese rdfs:subClassOf :Pizza.
+:RecursivePizza a owl:Class.  :RecursivePizza owl:equivalentClass [ a owl:Class; owl:intersectionOf ( :Pizza [ a owl:Restriction; owl:onProperty :hasTopping; owl:someValuesFrom :RecursivePizza ] ) ].
+:hasTopping owl:inverseOf :hasTopping.
+:hasIngredient a owl:SymmetricProperty.  :hasIngredient owl:inverseOf :isIngredientOf.
+:hasTopping owl:equivalentProperty :hasBase.
+:hasTopping a owl:SymmetricProperty.
+:hasTopping a owl:TransitiveProperty.
+:Pizza owl:equivalentClass :PizzaTopping.
+:UntypedClass rdfs:subClassOf :Pizza.

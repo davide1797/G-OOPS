@@ -1,0 +1,15 @@
+:Process a owl:Class ., :Process rdfs:label "Process" .,  :Process owl:equivalentClass :Procedure .
+:is a owl:ObjectProperty .,  :Procedure :is :Plan .
+:hasStep owl:inverseOf :isStepOfMultiStep .
+:Workflow a owl:Class .,  :Procedure rdfs:subClassOf :Workflow .,  :Workflow rdfs:subClassOf :Procedure .
+dcterms:title a owl:ObjectProperty .,  :Procedure dcterms:title :Plan .
+:Miscellaneous a owl:Class .,  :Miscellaneous rdfs:subClassOf :Procedure .,  :Miscellaneous rdfs:subClassOf :Error .,  :Miscellaneous rdfs:subClassOf :Explanation .
+:procedure a owl:Class .,  :procedure rdfs:subClassOf :Procedure .
+:ProcedureAndPlan a owl:Class .,  :ProcedureAndPlan owl:intersectionOf ( :Procedure :Plan ) .,  :Procedure owl:equivalentClass :ProcedureAndPlan .
+:hasStep owl:inverseOf :hasStep .
+:nextStep a owl:SymmetricProperty .,  :nextStep owl:inverseOf :previousStep .
+:hasStep owl:equivalentProperty :hasFirstStep .
+:hasStep a owl:SymmetricProperty .
+:hasStep a owl:TransitiveProperty .
+:Procedure owl:equivalentClass :Error .
+:UntypedClass rdfs:label "Untyped Class" .,  :UntypedClass rdfs:subClassOf :Procedure .

@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+P06;:Behavior rdfs:subClassOf :Task-Oriented .;+
+P02;:HumanLike owl:sameAs :Human .;+
+P21;:EphemeralDetail a owl:Class .;-
+P12;:exhibits rdfs:domain :Agent .;-
+P19;:exhibits rdfs:domain :Context .;+
+P20;:determines opla-sd:entityPosition [ opla-sd:entityPositionX 0 ; opla-sd:entityPositionY 0 ; rdfs:comment "This property is confusing."@en ] .;-
+P25;:hasGoal owl:inverseOf :hasGoal .;+
+P26;:hasGoal owl:inverseOf :hasSubGoal .;+
+P27;:exhibits owl:equivalentProperty :interprets .;-
+P28;:hasGoal owl:equivalentProperty :inverseOf :hasGoal .;-
+P29;:hasSubGoal owl:transitiveProperty .;-
+P31;:Role owl:equivalentClass :Agent .;-

@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;:OnlineAbuse a owl:Class . :OnlineAbuse rdfs:label "Online Abuse"@en-gb . :OnlineAbuse rdfs:subClassOf :Act . :InternetAbuse a owl:Class . :InternetAbuse rdfs:label "Internet Abuse"@en-gb . :InternetAbuse rdfs:subClassOf :Act .;+
+P03;:is a owl:ObjectProperty . :OnlineAbuse :is :Act .;+
+P04;:UnconnectedElement a owl:Class .;+
+P05;:hasActImpactRelationship owl:inverseOf :hasImpact .;-
+P06;:CycleClassA a owl:Class . :CycleClassA rdfs:subClassOf :CycleClassB . :CycleClassB a owl:Class . :CycleClassB rdfs:subClassOf :CycleClassA .;+
+P07;:ActAndImpact a owl:Class . :ActAndImpact rdfs:subClassOf :Act . :ActAndImpact rdfs:subClassOf :Impact .;-
+P10;:propertyMissingDomain a owl:ObjectProperty . :propertyMissingDomain rdfs:range :Act .;-
+P12;:propertyMissingRange a owl:ObjectProperty . :propertyMissingRange rdfs:domain :Act .;-
+P19;:multiDomainProp a owl:ObjectProperty . :multiDomainProp rdfs:domain :Act . :multiDomainProp rdfs:domain :Agent .;+
+P20;:SomeClass a owl:Class . :SomeClass dc:creator "Test" .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:subClassOf :Act .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:intersectionOf ( :RecursiveClass :Act ) .;+
+P25;:selfInverseProp a owl:ObjectProperty . :selfInverseProp owl:inverseOf :selfInverseProp .;-
+P26;:symProp a owl:SymmetricProperty . :symProp owl:inverseOf :otherProp . :otherProp a owl:ObjectProperty .;+
+P27;:hasActImpactRelationship owl:equivalentProperty :hasImpact .;-
+P28;:hasActImpactRelationship a owl:SymmetricProperty .;-
+P29;:hasActImpactRelationship a owl:TransitiveProperty .;-
+P31;:Act owl:equivalentClass :Impact .;-
+P34;:UntypedClass rdfs:subClassOf :Act .;-

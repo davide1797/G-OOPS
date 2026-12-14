@@ -1,0 +1,22 @@
+PizzaSynonym a owl:Class ; rdfs:label 'PizzaSynonym'@en .
+:is a owl:ObjectProperty ; rdfs:label 'is'@en . :Pizza :is :Food .
+hasTopping owl:inverseOf :hasIngredient .
+:PizzaCycle a owl:Class ; rdfs:subClassOf :Pizza . :Pizza rdfs:subClassOf :PizzaCycle .
+:MiscPizza a owl:Class ; owl:intersectionOf ( :Pizza [ a owl:Restriction ; owl:onProperty :hasTopping ; owl:someValuesFrom :CheeseTopping ] [ a owl:Restriction ; owl:onProperty :hasTopping ; owl:someValuesFrom :MeatTopping ] ) .
+UnlabelledPizza a owl:Class .
+hasFlavor a owl:ObjectProperty ; rdfs:range :Food .
+CheeseTopping owl:disjointWith :FruitTopping .
+hasDecoration a owl:ObjectProperty ; rdfs:label 'hasDecoration'@en .
+includesTopping a owl:ObjectProperty ; rdfs:label 'includesTopping'@en ; rdfs:domain :Pizza ; rdfs:range :PizzaTopping .
+hasTopping rdfs:domain :PizzaBase .
+CheeseTopping rdfs:label 'CheeseTopping'^^xsd:int .
+Miscellaneous a owl:Class .
+has_topping a owl:ObjectProperty ; rdfs:label 'has_topping'@en .
+PizzaRecursive a owl:Class ; owl:intersectionOf ( :Pizza [ a owl:Restriction ; owl:onProperty :hasTopping ; owl:someValuesFrom :PizzaRecursive ] ) .
+hasTopping owl:inverseOf :hasTopping .
+:isEqualTo a owl:SymmetricProperty ; rdfs:label 'isEqualTo'@en . :isRelatedTo a owl:ObjectProperty ; rdfs:label 'isRelatedTo'@en . :isEqualTo owl:inverseOf :isRelatedTo .
+hasTopping owl:equivalentProperty :hasBase .
+hasTopping a owl:SymmetricProperty .
+hasTopping a owl:TransitiveProperty .
+Pizza owl:equivalentClass :PizzaBase .
+UntypedClass a :Pizza .

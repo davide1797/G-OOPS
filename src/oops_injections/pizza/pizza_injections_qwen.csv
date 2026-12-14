@@ -1,0 +1,23 @@
+﻿Pitfall;Axioms;Correct
+P02;CheeseToppingSynonym a owl:Class . CheeseToppingSynonym rdfs:label "Queijo"@pt . CheeseToppingSynonym owl:equivalentClass :CheeseTopping .;+
+P03;is a owl:ObjectProperty . is rdfs:label "is"@en . :Pizza :is :Food .;-
+P05;hasTopping owl:inverseOf :hasBase .;+
+P06;NamedPizza rdfs:subClassOf :Pizza .;-
+P07;MeatTopping rdfs:subClassOf :VegetableTopping .;-
+P08;-:VegetarianPizza rdfs:label "PizzaVegetariana"@pt .;+
+P10;-:hasTopping rdfs:domain :Pizza .;+
+P11;-:MeatTopping owl:disjointWith :CheeseTopping .;+
+P12;-:hasTopping rdfs:range :PizzaTopping .;+
+P13;containsTopping a owl:ObjectProperty . containsTopping rdfs:domain :Pizza . containsTopping rdfs:range :PizzaTopping .;-
+P19;hasTopping rdfs:domain :Food .;-
+P20;Food rdfs:label "Pizza"@en . Food owl:sameAs :CheeseTopping .;-
+P21;Misc a owl:Class . Misc rdfs:subClassOf :Food . Misc rdfs:subClassOf :Pizza . Misc rdfs:subClassOf :PizzaTopping .;-
+P22;hasBase rdfs:label "Base de Pizza"@es .;-
+P24;PizzaTopping rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasIngredient . _:b0 owl:someValuesFrom :PizzaTopping .;-
+P25;myProp a owl:ObjectProperty . myProp owl:inverseOf :myProp .;-
+P26;hasSpiciness owl:symmetricProperty .;-
+P27;hasTopping owl:equivalentProperty :hasBase .;-
+P28;isBaseOf owl:symmetricProperty .;-
+P29;hasTopping owl:TransitiveProperty .;-
+P31;MeatyPizza owl:equivalentClass :VegetarianPizza .;-
+P34;-:Food rdfs:subClassOf :DomainConcept .;-

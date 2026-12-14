@@ -1,0 +1,17 @@
+:BatchExperiment a owl:Class ; rdfs:subClassOf :Batch .
+:is a owl:ObjectProperty , :Batch :is :ExperimentType .
+:UnconnectedClass a owl:Class .
+:hasPhase owl:inverseOf :hasState .
+:CycleClass1 a owl:Class ; rdfs:subClassOf :CycleClass2 ,  :CycleClass2 a owl:Class ; rdfs:subClassOf :CycleClass1 .
+:MergedClass a owl:Class ; rdfs:subClassOf :Batch , :PaperMetadata .
+:hasExperimentType rdfs:domain :Experiment .
+:Batch rdfs:seeAlso "not a URI" .
+:Miscellaneous a owl:Class ; rdfs:subClassOf :ExperimentSetup .
+:batch_experiment a owl:Class ,  :has_experiment_type a owl:ObjectProperty .
+:RecursiveClass a owl:Class ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasPhase ; owl:someValuesFrom :RecursiveClass ] .
+:hasPhase owl:inverseOf :hasPhase .
+:symProp a owl:ObjectProperty , owl:SymmetricProperty ; owl:inverseOf :otherProp ,  :otherProp a owl:ObjectProperty .
+:hasExperimentType owl:equivalentProperty :hasSetup .
+:hasState a owl:SymmetricProperty .
+:hasPhase a owl:TransitiveProperty .
+:Batch owl:equivalentClass :Flowthrough .

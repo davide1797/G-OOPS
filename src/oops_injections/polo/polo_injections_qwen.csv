@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms
+P02;:IsSynonym a owl:Class . :IsSynonym rdfs:label "isPolymer" .;+
+P03;:Experiment isPolymerObject :LiquidPhase . :Experiment isPolymerObject rdfs:domain _:b0 . _:b0 rdf:type owl:Property .;-
+P04;:UnrelatedClass a owl:Class . :UnrelatedClass rdfs:label "UnrelatedConcept" .;+
+P05;:hasInverseProperty a owl:ObjectProperty . :hasInverseProperty rdfs:label "hasInverseProperty" . :hasInverseProperty rdfs:domain :Conditions . :hasInverseProperty rdfs:range :Phases . :hasInverseProperty rdfs:inverseOf :hasPhase .;+
+P06;:CycleClass1 a owl:Class . :CycleClass1 rdfs:label "CycleClass1" . :CycleClass1 rdfs:subClassOf :ExperimentState . :CycleClass1 rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasState . _:b0 owl:someValuesFrom :CycleClass2 .;-
+P07;:MixedConcept a owl:Class . :MixedConcept rdfs:label "MixedConcept" . :MixedConcept rdfs:subClassOf :LiquidPhase . :MixedConcept rdfs:subClassOf :SolidPhase . :MixedConcept rdfs:subClassOf :GasPhase .;-
+P12;:IncompleteProperty a owl:DatatypeProperty . :IncompleteProperty rdfs:label "incompleteProp" . :IncompleteProperty rdfs:comment "Property with no domain or range" .;-
+P19;:ConflictingProperty a owl:ObjectProperty . :ConflictingProperty rdfs:label "conflictingProp" . :ConflictingProperty rdfs:domain _:b0 . _:b0 rdf:type :LiquidPhase . :ConflictingProperty rdfs:domain _:b1 . _:b1 rdf:type :SolidPhase . :ConflictingProperty rdfs:range _:b2 . _:b2 rdf:type :GasPhase .;+
+P20;:rdfs:label rdfs:subPropertyOf rdfs:comment .;-
+P21;:MiscClass a owl:Class . :MiscClass rdfs:label "MiscellaneousEntity" .;+
+P22;:badNamingClass a owl:Class . :badNamingClass rdfs:label "BadNamingConvention" . :badNamingClass rdfs:subClassOf bad_naming_prop . :badNamingClass rdfs:subClassOf CamelCaseProperty .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:label "RecursiveClass" . :RecursiveClass rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasSelfReference . _:b0 owl:someValuesFrom :RecursiveClass .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse rdfs:label "selfInverseProp" . :selfInverse rdfs:domain :Conditions . :selfInverse rdfs:range :Phases . :selfInverse rdfs:inverseOf :selfInverse .;+
+P26;:symmetricInv1 a owl:ObjectProperty . :symmetricInv1 rdfs:label "symmetricInv1" . :symmetricInv1 rdfs:domain :ExperimentSetup . :symmetricInv1 rdfs:range :ExperimentType . :symmetricInv1 rdfs:inverseOf :hasSetup .;-
+P27;:wrongEquivalence1 a owl:ObjectProperty . :wrongEquivalence1 rdfs:label "wrongEquivalentProp1" . :wrongEquivalence1 rdfs:equivalentTo :hasPhase .;-
+P28;:wrongSymmetric a owl:ObjectProperty . :wrongSymmetric rdfs:label "wrongSymmetricProp" . :wrongSymmetric rdfs:domain :LiquidPhase . :wrongSymmetric rdfs:range :GasPhase . :wrongSymmetric rdfs:symmetric true .;+
+P29;:wrongTransitive a owl:ObjectProperty . :wrongTransitive rdfs:label "wrongTransitiveProp" . :wrongTransitive rdfs:domain :Conditions . :wrongTransitive rdfs:range :Phases . :wrongTransitive rdfs:transitive true .;+
+P31;:wrongEquivalentClass a owl:Class . :wrongEquivalentClass rdfs:label "wrongEquivalentClass" . :wrongEquivalentClass rdfs:subClassOf :LiquidPhase . :wrongEquivalentClass owl:equivalentClass :GasPhase .;-

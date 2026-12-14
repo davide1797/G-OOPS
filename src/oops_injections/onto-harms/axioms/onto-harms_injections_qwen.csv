@@ -1,0 +1,19 @@
+<http://cpwo.open.ac.uk/ontology/ooh#DirectImpactSynonym> a owl:Class ; rdfs:label "direct"@en-gb .
+<http://cpwo.open.ac.uk/ontology/ohh#Accountability> a <http://cpwo.open.ac.uk/ontology/ohh#ResponsibleTechnologyDesign> .
+<http://cpwo.open.ac.uk/ontology/ooh#UnconnectedClass> a owl:Class ; rdfs:label "Unused Concept"@en-gb .
+:hasApplicableLegislativeClause owl:inverseOf :hasActusReus .
+<http://cpwo.open.ac.uk/ontology/ooh#CycleA> rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ooh#CycleB> .,<http://cpwo.open.ac.uk/ontology/ooh#CycleB> rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ooh#CycleA> .
+<http://cpwo.open.ac.uk/ontology/ooh#MixedHarm> a owl:Class ; rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ohh#ImagedBasedSexualAbuseAct> .,<http://cpwo.open.ac.uk/ontology/ooh#MixedHarm> rdfs:subClassOf :TextBasedAbuseAct .
+<http://cpwo.open.ac.uk/ontology/ooh#PropWithRangeOnly> rdfs:range xsd:string .
+<http://cpwo.open.ac.uk/ontology/ooh#PropMissingBoth> a owl:ObjectProperty .
+<http://cpwo.open.ac.uk/ontology/ooh#MultiProp> rdfs:domain :Agent .,<http://cpwo.open.ac.uk/ontology/ooh#MultiProp> rdfs:range xsd:string .,<http://cpwo.open.ac.uk/ontology/ooh#MultiProp> rdfs:domain :System .
+<http://cpwo.open.ac.uk/ontology/ooh#MisusedAnnotation> a owl:AnnotationProperty ; rdfs:domain :Agent .
+<http://cpwo.open.ac.uk/ontology/ooh#MiscClass> a owl:Class ; rdfs:label "Miscellaneous"@en-gb .
+<http://cpwo.open.ac.uk/ontology/ooh#RecursiveProperty> a owl:ObjectProperty ; rdfs:domain <http://cpwo.open.ac.uk/ontology/ooh#RecursiveProperty> .
+:enabledBy owl:inverseOf :enabledBy .
+<http://cpwo.open.ac.uk/ontology/ooh#SymmetricProp> owl:symmetricProperty .,<http://cpwo.open.ac.uk/ontology/ooh#SymmetricProp> owl:inverseOf :hasMotivation .
+:hasApplicableLegislativeClause .
+<http://cpwo.open.ac.uk/ontology/ooh#WrongSymmetricProp> owl:symmetricProperty .,<http://cpwo.open.ac.uk/ontology/ooh#WrongSymmetricProp> rdfs:domain :Agent ; rdfs:range :Act .
+<http://cpwo.open.ac.uk/ontology/ooh#NonTransProp> owl:transitiveProperty .,<http://cpwo.open.ac.uk/ontology/ooh#NonTransProp> rdfs:domain :Agent ; rdfs:range :Act .
+<http://cpwo.open.ac.uk/ontology/ooh#WrongEquivalenceClassA> a owl:Class ; rdfs:subClassOf :Agent .,<http://cpwo.open.ac.uk/ontology/ooh#WrongEquivalenceClassB> a owl:Class ; rdfs:subClassOf :Space .,<http://cpwo.open.ac.uk/ontology/ooh#WrongEquivalenceClassA> owl:equivalentClass <http://cpwo.open.ac.uk/ontology/ooh#WrongEquivalenceClassB> .
+<http://cpwo.open.ac.uk/ontology/ooh#UntypedClass> a owl:Class ; rdfs:label "Untyped"@en-gb .

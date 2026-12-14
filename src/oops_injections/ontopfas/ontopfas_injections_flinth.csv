@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:PFAS rdfs:subClassOf :Pfas .;-
+P03;:Pfas :is :Pfas .;-
+P05;:affects owl:inverseOf :stimulates .;+
+P06;:Pfas rdfs:subClassOf :Pfoa . :Pfoa rdfs:subClassOf :Pfas .;+
+P07;:Pfas rdfs:subClassOf :Pfaa .;-
+P08;-:Pfas skos:definition "Per- and poly- fluoroalkyl substance" .;+
+P10;prov:used rdfs:domain schema:Organization .;-
+P12;prov:used rdfs:range schema:Organization .;-
+P13;:affects owl:equivalentProperty :stimulatedBy .;-
+P19;:casId rdfs:domain obo:CHEBI_24431 .;+
+P20;:Pfas skos:domain :Pfas .;-
+P21;:Misc rdfs:subClassOf :Pfas .;-
+P24;:contains rdfs:subPropertyOf :contains .;+
+P25;:contains owl:inverseOf :contains .;+
+P26;obo:RO_0002170 owl:inverseOf obo:RO_0001025 .;+
+P27;:contains owl:equivalentProperty :containedIn .;+
+P28;:contains a owl:SymmetricProperty .;-
+P29;:contains a owl:TransitiveProperty .;-
+P31;:Pfas owl:equivalentClass :Pfaa .;-
+P34;:SomeClass rdfs:subClassOf :Pfas .;-

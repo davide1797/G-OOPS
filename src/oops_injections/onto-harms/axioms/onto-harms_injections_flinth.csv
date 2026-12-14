@@ -1,0 +1,19 @@
+<http://cpwo.open.ac.uk/ontology/ohh#BroadcastingOfSexualViolence> rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ohh#DocumentationOfSexualViolence> .
+:is a owl:ObjectProperty . ,  :Act :is :AlgorithmicBias .
+:UnconnectedClass a owl:Class .
+:hasActImpactRelationship owl:inverseOf :hasImpact .
+<http://cpwo.open.ac.uk/ontology/ohh#AlgorithmicBias> .
+<http://cpwo.open.ac.uk/ontology/ohh#AlgorithmicBias> .
+:newProperty a owl:ObjectProperty .
+:newProperty2 a owl:DatatypeProperty .
+:newProperty rdfs:domain :Act . ,  :newProperty rdfs:domain :Agent .
+:Act dcterms:language "en" .
+:MiscellaneousClass a owl:Class .
+:Act rdfs:subClassOf :Act .
+:hasActImpactRelationship owl:inverseOf :hasActImpactRelationship .
+:involves a owl:SymmetricProperty . ,  :involves owl:inverseOf :hasActImpactRelationship .
+:hasActImpactRelationship owl:equivalentProperty :hasImpact .
+:hasActImpactRelationship a owl:SymmetricProperty .
+:hasActImpactRelationship a owl:TransitiveProperty .
+:Act owl:equivalentClass :Agent .
+:SomeClass rdfs:subClassOf :Act .

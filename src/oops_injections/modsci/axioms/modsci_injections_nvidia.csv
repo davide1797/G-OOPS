@@ -1,0 +1,12 @@
+:P03_TestClass a owl:Class ., :P03_SuperClass a owl:Class ., :is a owl:ObjectProperty ., :P03_TestClass :is :P03_SuperClass .
+:P06_ClassA a owl:Class ., :P06_ClassB a owl:Class ., :P06_ClassA rdfs:subClassOf :P06_ClassB ., :P06_ClassB rdfs:subClassOf :P06_ClassA .
+:P10_property a owl:ObjectProperty ., :P10_property rdfs:range :ModernScience .
+:P12_property a owl:ObjectProperty .
+:P19_Domain1 a owl:Class ., :P19_Domain2 a owl:Class ., :P19_Range1 a owl:Class ., :P19_Range2 a owl:Class ., :P19_property a owl:ObjectProperty ., :P19_property rdfs:domain :P19_Domain1 ., :P19_property rdfs:domain :P19_Domain2 ., :P19_property rdfs:range :P19_Range1 ., :P19_property rdfs:range :P19_Range2 .
+:P20_Class2 a owl:Class ., :P20_Class dc:creator :P20_Class2 .
+:Miscellaneous a owl:Class ., rdfs:label "Miscellaneous"@en ., rdfs:comment "A catch-all class for unrelated entities."@en .
+:P25_property a owl:ObjectProperty ., :P25_property owl:inverseOf :P25_property .
+:P26_property a owl:ObjectProperty, owl:SymmetricProperty ., :P26_inverse a owl:ObjectProperty ., :P26_property owl:inverseOf :P26_inverse .
+:P27_prop1 a owl:ObjectProperty ., :P27_prop2 a owl:ObjectProperty ., :P27_prop1 owl:equivalentProperty :P27_prop2 .
+:P28_hasParent a owl:ObjectProperty, owl:SymmetricProperty ., rdfs:label "has parent"@en .
+:P29_hasFriend a owl:ObjectProperty, owl:TransitiveProperty ., rdfs:label "has friend"@en .

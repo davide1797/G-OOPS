@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:ExperimentalProcedure a owl:Class . :ExperimentalProcedure rdfs:subClassOf :ExperimentSetup .;+
+P03;:IsRelated a owl:ObjectProperty . :IsRelated rdfs:label "IsRelated" . :IsRelated rdfs:domain :Experiment . :IsRelated rdfs:range :ExperimentType .;-
+P04;:UnrelatedClass a owl:Class .;+
+P05;:P5_Mismanaged a owl:ObjectProperty . :P5_Mismanaged rdfs:label "P5_Mismanaged" . :P5_Mismanaged rdfs:domain :Experiment . :P5_MismanagedInverse a owl:ObjectProperty . :P5_MismanagedInverse rdfs:label "P5_MismanagedInverse" . :P5_MismanagedInverse owl:inverseOf :P5_Mismanaged .;-
+P06;:Conditions a owl:Class . :Conditions rdfs:subClassOf :ExperimentState .;-
+P07;:MetaConditions a owl:Class . :MetaConditions owl:equivalentClass :Conditions .;-
+P12;:P12MissingDomain a owl:ObjectProperty . :P12MissingDomain rdfs:label "P12MissingDomain" .;-
+P19;:P19ConflictingRange a owl:ObjectProperty . :P19ConflictingRange rdfs:label "P19ConflictingRange" . :P19ConflictingRange rdfs:domain :Experiment . :P19ConflictingRange rdfs:range xsd:integer .;-
+P20;:Phases a owl:Class . :Phases rdfs:comment "A conceptual category containing only experimental setups" .;-
+P21;:MiscellaneousClass a owl:Class . :MiscellaneousClass rdfs:comment "A conceptual placeholder used for future expansion" .;+
+P22;:OVERLY_CAPITALIZED_CONCEPTS a owl:Class .;+
+P24;:SelfReference a owl:ObjectProperty . :SelfReference rdfs:label "SelfReference" . :SelfReference rdfs:domain :Experiment . :SelfReference rdfs:range :Experiment .;+
+P25;:P25SelfInverse a owl:ObjectProperty . :P25SelfInverse owl:inverseOf :P25SelfInverse .;+
+P26;:HasAssociate a owl:ObjectProperty . :HasAssociate rdfs:label "HasAssociate" . :HasAssociate rdfs:domain :ExperimentSetup . :HasAssociate rdfs:range :ExperimentSetup . :HasAssociateInverse a owl:ObjectProperty . :HasAssociateInverse rdfs:label "HasAssociateInverse" . :HasAssociateInverse owl:inverseOf :HasAssociate .;-
+P27;:hasCondition a owl:ObjectProperty . :hasCondition rdfs:label "hasCondition" . :hasCondition rdfs:domain :Phases . :hasCondition rdfs:range :MethodOfMeasurement . :hasMeasurement owl:equivalentProperty :hasCondition .;-
+P28;:P28Directional a owl:ObjectProperty . :P28Directional rdfs:label "P28Directional" . :P28Directional owl:propertyChainAxiom :P28Directional . :P28Directional owl:propertyChainAxiom :P28Directional .;-
+P29;:P29Transitive a owl:ObjectProperty . :P29Transitive rdfs:label "P29Transitive" . :P29Transitive owl:propertyChainAxiom :P29Transitive . :P29Transitive owl:propertyChainAxiom :P29Transitive .;-
+P31;:InitialSystemConditions owl:equivalentClass :FinalSystemConditions .;-

@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:ProcedureSynonym rdfs:subClassOf :Procedure .;-
+P03;:is a owl:ObjectProperty .;+
+P05;:hasStep owl:inverseOf :isStepOfPlan .;+
+P06;:Procedure rdfs:subClassOf :Procedure .;-
+P12;:hasNewProperty a owl:ObjectProperty .;-
+P21;:Miscellaneous a owl:Class .;-
+P22;:someProperty a owl:ObjectProperty .;-
+P24;:hasNext rdfs:domain :Step . :hasNext rdfs:range :Step .;-
+P25;:hasStep owl:inverseOf :hasStep .;-
+P26;:hasStep owl:SymmetricProperty true . :hasStep owl:inverseOf :isStepOfPlan .;-
+P27;:hasStep owl:equivalentProperty :isStepOfPlan .;-
+P28;:hasStep owl:SymmetricProperty true .;-
+P29;:hasStep owl:TransitiveProperty true .;-
+P31;:Procedure owl:equivalentClass :ProcedureExecution .;-
+P34;:SomeClass rdfs:label "SomeClass" .;-

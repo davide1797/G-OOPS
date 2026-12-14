@@ -1,0 +1,16 @@
+:ProcedureSynonym rdfs:subClassOf :Procedure
+:is a owl:ObjectProperty
+:hasStep owl:inverseOf :isStepOfPlan
+:Procedure rdfs:subClassOf :Procedure
+:hasNewProperty a owl:ObjectProperty
+rdfs:label a owl:ObjectProperty
+:Miscellaneous a owl:Class
+:someProperty a owl:ObjectProperty
+:hasNext rdfs:domain :Step , + :hasNext rdfs:range :Step
+:hasStep owl:inverseOf :hasStep
+:hasStep owl:SymmetricProperty true , + :hasStep owl:inverseOf :isStepOfPlan
+:hasStep owl:equivalentProperty :isStepOfPlan
+:hasStep owl:SymmetricProperty true
+:hasStep owl:TransitiveProperty true
+:Procedure owl:equivalentClass :ProcedureExecution
+:SomeClass rdfs:label "SomeClass"

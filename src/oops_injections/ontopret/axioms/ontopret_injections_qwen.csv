@@ -1,0 +1,15 @@
+:Task-Oriented rdfs:subClassOf :Behavior , :Task-Orient rdfs:subClassOf :Behavior
+:Context owl:sameAs :Scenario
+:determines owl:inverseOf :hasSubGoal
+:Behavior rdfs:subClassOf :Interpretation , :Interpretation rdfs:subClassOf :Behavior
+:Domain rdfs:subClassOf :Actor
+:scopedBy a owl:ObjectProperty ;:hasPreviousStep a owl:ObjectProperty
+:hasGoal owl:allValuesFrom :Interpretation , :hasGoal owl:someValuesFrom :Goal
+:opla-sd:entityPosition owl:allValuesFrom :Goal
+owl:Thing rdfs:subClassOf :Human
+:interprets owl:inverseOf :interprets
+:informs owl:inverseOf :informs
+:contextualizes owl:equivalentProperty :encapsulates
+:hasPreviousStep owl:symmetric
+:determines owl:transitive
+:Contradiction rdfs:subClassOf :Confirmation , :Deception owl:equivalentClass :Deviation

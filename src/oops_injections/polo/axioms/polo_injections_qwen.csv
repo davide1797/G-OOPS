@@ -1,0 +1,18 @@
+:IsSynonym a owl:Class ; rdfs:label "isPolymer" .
+:Experiment isPolymerObject :LiquidPhase ; rdfs:domain [ rdf:type owl:Property ] .
+:UnrelatedClass a owl:Class ; rdfs:label "UnrelatedConcept" .
+:hasInverseProperty a owl:ObjectProperty ; rdfs:label "hasInverseProperty" ; rdfs:domain :Conditions ; rdfs:range :Phases ; rdfs:inverseOf :hasPhase .
+:CycleClass1 a owl:Class ; rdfs:label "CycleClass1" ; rdfs:subClassOf :ExperimentState ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasState ; owl:someValuesFrom :CycleClass2 ] .
+:MixedConcept a owl:Class ; rdfs:label "MixedConcept" ; rdfs:subClassOf :LiquidPhase, :SolidPhase, :GasPhase .
+:IncompleteProperty a owl:DatatypeProperty ; rdfs:label "incompleteProp" ; rdfs:comment "Property with no domain or range" .
+:ConflictingProperty a owl:ObjectProperty ; rdfs:label "conflictingProp" ; rdfs:domain [ rdf:type :LiquidPhase ], [ rdf:type :SolidPhase ] ; rdfs:range [ rdf:type :GasPhase ].
+:rdfs:label rdfs:subPropertyOf rdfs:comment .
+:MiscClass a owl:Class ; rdfs:label "MiscellaneousEntity" .
+:badNamingClass a owl:Class ; rdfs:label "BadNamingConvention" ; rdfs:subClassOf bad_naming_prop, CamelCaseProperty .
+:RecursiveClass a owl:Class ; rdfs:label "RecursiveClass" ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasSelfReference ; owl:someValuesFrom :RecursiveClass ] .
+:selfInverse a owl:ObjectProperty ; rdfs:label "selfInverseProp" ; rdfs:domain :Conditions ; rdfs:range :Phases ; rdfs:inverseOf :selfInverse .
+:symmetricInv1 a owl:ObjectProperty ; rdfs:label "symmetricInv1" ; rdfs:domain :ExperimentSetup ; rdfs:range :ExperimentType ; rdfs:inverseOf :hasSetup .
+:wrongEquivalence1 a owl:ObjectProperty ; rdfs:label "wrongEquivalentProp1" ; rdfs:equivalentTo :hasPhase .
+:wrongSymmetric a owl:ObjectProperty ; rdfs:label "wrongSymmetricProp" ; rdfs:domain :LiquidPhase ; rdfs:range :GasPhase ; rdfs:symmetric true .
+:wrongTransitive a owl:ObjectProperty ; rdfs:label "wrongTransitiveProp" ; rdfs:domain :Conditions ; rdfs:range :Phases ; rdfs:transitive true .
+:wrongEquivalentClass a owl:Class ; rdfs:label "wrongEquivalentClass" ; rdfs:subClassOf :LiquidPhase ; owl:equivalentClass :GasPhase .

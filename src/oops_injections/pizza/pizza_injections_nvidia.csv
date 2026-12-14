@@ -1,0 +1,23 @@
+﻿Pitfall;Axioms;Correct;
+P02;:PizzaPie a owl:Class. :PizzaPie owl:equivalentClass :Pizza.;+
+P03;:is a owl:ObjectProperty. :Margherita :is :NamedPizza:;+
+P05;:hasTopping owl:inverseOf :hasBase.;+
+P06;:Pizza rdfs:subClassOf :NamedPizza;-
+P07;:PizzaToppingHybrid a owl:Class. :PizzaToppingHybrid rdfs:subClassOf :Pizza. :PizzaToppingHybrid rdfs:subClassOf :PizzaTopping.;-
+P08;:UnannotatedClass a owl:Class. :UnannotatedClass rdfs:subClassOf :Pizza.;-
+P10;:newProperty a owl:ObjectProperty. :newProperty rdfs:range :Pizza.;-
+P11;-:CheeseTopping owl:disjointWith :VegetableTopping.;-
+P12;:anotherProperty a owl:ObjectProperty.;-
+P13;:propA a owl:ObjectProperty. :propA rdfs:subPropertyOf :propB. :propB a owl:ObjectProperty. :propB rdfs:subPropertyOf :propA.;-
+P19;:hasTopping rdfs:domain :PizzaBase.;-
+P20;:Pizza owl:versionInfo  "1";-
+P21;:Miscellaneous a owl:Class. :Pizza rdfs:subClassOf :Miscellaneous. :PizzaTopping rdfs:subClassOf :Miscellaneous.;-
+P22;:pizza_with_cheese a owl:Class. :pizza_with_cheese rdfs:subClassOf :Pizza.;-
+P24;:RecursivePizza a owl:Class. :RecursivePizza owl:equivalentClass [ a owl:Class; owl:intersectionOf ( :Pizza [ a owl:Restriction; owl:onProperty :hasTopping; owl:someValuesFrom :RecursivePizza ] ) ].;-
+P25;:hasTopping owl:inverseOf :hasTopping.;-
+P26;:hasIngredient a owl:SymmetricProperty. :hasIngredient owl:inverseOf :isIngredientOf.;-
+P27;:hasTopping owl:equivalentProperty :hasBase.;-
+P28;:hasTopping a owl:SymmetricProperty.;-
+P29;:hasTopping a owl:TransitiveProperty.;-
+P31;:Pizza owl:equivalentClass :PizzaTopping.;
+P34;:UntypedClass rdfs:subClassOf :Pizza.;-

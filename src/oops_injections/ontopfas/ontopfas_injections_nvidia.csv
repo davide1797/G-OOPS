@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:PFAS_Synonym a owl:Class . :PFAS_Synonym rdfs:label "PFAS" . :PFAS_Synonym rdfs:subClassOf :Pfas .;+
+P03;:is a owl:ObjectProperty . :Pfoa :is :Pfas .;+
+P05;:functionalGroup owl:inverseOf :matrix .;+
+P06;:Pfas rdfs:subClassOf :LongChainPfas .;+
+P07;:Pfas owl:equivalentClass :PfasMobility .;-
+P08;-:Pfas rdfs:label "Pfas" .;+
+P10;-:casId rdfs:domain :Pfas .;+
+P12;-:casId rdfs:domain :Pfas . -:casId rdfs:range xsd:string .;+
+P13;:casIdAlias a owl:DatatypeProperty . :casIdAlias rdfs:domain :Pfas . :casIdAlias rdfs:range xsd:string .;+
+P19;:casId rdfs:domain :PfasPrecursor .;+
+P20;:Pfas dcterms:creator :Pfoa .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:label "Miscellaneous" . :Pfas rdfs:subClassOf :Miscellaneous .;+
+P24;:Pfas owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:unionOf ( :Pfas :PfasPrecursor ) .;+
+P25;:functionalGroup owl:inverseOf :functionalGroup .;+
+P26;obo:RO_0002170 owl:inverseOf :functionalGroup .;+
+P27;:casId owl:equivalentProperty :isomer .;+
+P28;:affects a owl:SymmetricProperty .;+
+P29;:affects a owl:TransitiveProperty .;+
+P31;:Pfoa owl:equivalentClass :Pfos .;-
+P34;:UntypedClass rdfs:subClassOf :Pfas .;-

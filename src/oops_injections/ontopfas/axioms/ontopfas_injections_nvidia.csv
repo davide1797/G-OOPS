@@ -1,0 +1,17 @@
+:PFAS_Synonym a owl:Class, rdfs:label "PFAS", rdfs:subClassOf :Pfas .
+:is a owl:ObjectProperty ., + :Pfoa :is :Pfas .
+:functionalGroup owl:inverseOf :matrix .
+:Pfas rdfs:subClassOf :LongChainPfas .
+:Pfas owl:equivalentClass :PfasMobility .
+:casIdAlias a owl:DatatypeProperty, rdfs:domain :Pfas, rdfs:range xsd:string .
+:casId rdfs:domain :PfasPrecursor .
+:Pfas dcterms:creator :Pfoa .
+:Miscellaneous a owl:Class, rdfs:label "Miscellaneous" ., + :Pfas rdfs:subClassOf :Miscellaneous .
+:Pfas owl:equivalentClass [ a owl:Class, owl:unionOf ( :Pfas :PfasPrecursor ) ] .
+:functionalGroup owl:inverseOf :functionalGroup .
+obo:RO_0002170 owl:inverseOf :functionalGroup .
+:casId owl:equivalentProperty :isomer .
+:affects a owl:SymmetricProperty .
+:affects a owl:TransitiveProperty .
+:Pfoa owl:equivalentClass :Pfos .
+:UntypedClass rdfs:subClassOf :Pfas .

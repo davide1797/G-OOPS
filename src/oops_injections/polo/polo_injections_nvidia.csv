@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:BatchExperiment a owl:Class . :BatchExperiment rdfs:subClassOf :Batch .;+
+P03;:is a owl:ObjectProperty . :Batch :is :ExperimentType .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:hasPhase owl:inverseOf :hasState .;+
+P06;:CycleClass1 a owl:Class . :CycleClass1 rdfs:subClassOf :CycleClass2 . :CycleClass2 a owl:Class . :CycleClass2 rdfs:subClassOf :CycleClass1 .;+
+P07;:MergedClass a owl:Class . :MergedClass rdfs:subClassOf :Batch . :MergedClass rdfs:subClassOf :PaperMetadata .;-
+P12;-:hasExperimentType rdfs:domain :ExperimentSetup .;+
+P19;:hasExperimentType rdfs:domain :Experiment .;+
+P20;:Batch rdfs:seeAlso "not a URI" .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:subClassOf :ExperimentSetup .;+
+P22;:batch_experiment a owl:Class . :has_experiment_type a owl:ObjectProperty .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasPhase . _:b0 owl:someValuesFrom :RecursiveClass .;+
+P25;:hasPhase owl:inverseOf :hasPhase .;+
+P26;:symProp a owl:ObjectProperty . :symProp a owl:SymmetricProperty . :symProp owl:inverseOf :otherProp . :otherProp a owl:ObjectProperty .;+
+P27;:hasExperimentType owl:equivalentProperty :hasSetup .;+
+P28;:hasState a owl:SymmetricProperty .;+
+P29;:hasPhase a owl:TransitiveProperty .;-
+P31;:Batch owl:equivalentClass :Flowthrough .;-

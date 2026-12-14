@@ -1,0 +1,18 @@
+:ExperimentalProcedure a owl:Class ; rdfs:subClassOf :ExperimentSetup
+:IsRelated a owl:ObjectProperty ; rdfs:label "IsRelated" ; rdfs:domain :Experiment ; rdfs:range :ExperimentType
+:UnrelatedClass a owl:Class
+:P5_Mismanaged a owl:ObjectProperty ; rdfs:label "P5_Mismanaged" ; rdfs:domain :Experiment, P5_MismanagedInverse a owl:ObjectProperty ; rdfs:label "P5_MismanagedInverse" ; owl:inverseOf :P5_Mismanaged
+:Conditions a owl:Class ; rdfs:subClassOf :ExperimentState
+:MetaConditions a owl:Class ; owl:equivalentClass :Conditions
+:P12MissingDomain a owl:ObjectProperty ; rdfs:label "P12MissingDomain"
+:P19ConflictingRange a owl:ObjectProperty ; rdfs:label "P19ConflictingRange" ; rdfs:domain :Experiment ; rdfs:range xsd:integer
+:Phases a owl:Class ; rdfs:comment "A conceptual category containing only experimental setups."
+:MiscellaneousClass a owl:Class ; rdfs:comment "A conceptual placeholder used for future expansion."
+:OVERLY_CAPITALIZED_CONCEPTS a owl:Class
+:SelfReference a owl:ObjectProperty ; rdfs:label "SelfReference" ; rdfs:domain :Experiment ; rdfs:range :Experiment
+:P25SelfInverse a owl:ObjectProperty ; owl:inverseOf :P25SelfInverse
+:HasAssociate a owl:ObjectProperty ; rdfs:label "HasAssociate" ; rdfs:domain :ExperimentSetup ; rdfs:range :ExperimentSetup, HasAssociateInverse a owl:ObjectProperty ; rdfs:label "HasAssociateInverse" ; owl:inverseOf :HasAssociate
+:hasCondition a owl:ObjectProperty ; rdfs:label "hasCondition" ; rdfs:domain :Phases ; rdfs:range :MethodOfMeasurement, hasMeasurement owl:equivalentProperty :hasCondition
+:P28Directional a owl:ObjectProperty ; rdfs:label "P28Directional" ; owl:propertyChainAxiom :P28Directional :P28Directional
+:P29Transitive a owl:ObjectProperty ; rdfs:label "P29Transitive" ; owl:propertyChainAxiom :P29Transitive :P29Transitive
+:InitialSystemConditions owl:equivalentClass :FinalSystemConditions

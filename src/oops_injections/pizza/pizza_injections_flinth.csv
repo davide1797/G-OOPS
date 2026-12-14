@@ -1,0 +1,23 @@
+﻿Pitfall;Axioms;Correct
+P02;:Pizza rdfs:subClassOf :ItalianPizza .;+
+P03;:Pizza rdf:type :ItalianPizza .;-
+P05;:hasTopping owl:inverseOf :isBaseOf .;+
+P06;:Pizza rdfs:subClassOf :CheeseyPizza . :CheeseyPizza rdfs:subClassOf :Pizza .;+
+P07;:Pizza rdfs:subClassOf :CheeseTopping .;-
+P08;:NewPizza rdfs:subClassOf :Pizza .;-
+P10;:hasOrigin a owl:ObjectProperty .;-
+P11;:NewPizza a owl:Class .;-
+P12;:hasOrigin a owl:ObjectProperty .;-
+P13;:hasBase owl:equivalentProperty :isToppingOf .;-
+P19;:hasTopping rdfs:domain :Pizza . :hasTopping rdfs:domain :PizzaTopping .;-;-
+P20;:Pizza rdfs:comment ""Misused annotation""@en";-
+P21;:Pizza rdfs:subClassOf :Thing .;-
+P22;:CheesyPizza a owl:Class .;-
+P24;:hasTopping rdfs:subPropertyOf :hasTopping .;-
+P25;:hasTopping owl:inverseOf :hasTopping .;-
+P26;:hasTopping owl:propertyCharacteristic owl:Symmetric .;-
+P27;:hasTopping owl:equivalentProperty :isBaseOf .;-
+P28;:hasTopping owl:propertyCharacteristic owl:Symmetric .;-
+P29;:hasTopping owl:TransitiveProperty .;-
+P31;:Pizza owl:equivalentClass :CheeseTopping .;-
+P34;:NewPizza rdfs:subClassOf :Pizza .;-

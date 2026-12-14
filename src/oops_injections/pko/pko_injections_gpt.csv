@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;:ProcedureSynonym a owl:Class . :ProcedureSynonym rdfs:label 'Procedure Synonym' .;+
+P03;:is a rdf:Property . :is rdfs:label 'is' . :procedure1 :is :Procedure .;-
+P05;:hasPart a owl:ObjectProperty . :hasPart rdfs:label 'has part' . :hasPart owl:inverseOf :requiresTool .;-
+P06;:CycleA a owl:Class . :CycleA rdfs:label 'Cycle A' . :CycleB a owl:Class . :CycleB rdfs:label 'Cycle B' . :CycleA rdfs:subClassOf :CycleB . :CycleB rdfs:subClassOf :CycleA .;+
+P12;:hasUnspecifiedDomain a owl:ObjectProperty . :hasUnspecifiedDomain rdfs:label 'has unspecified domain' . :hasUnspecifiedRange a owl:ObjectProperty . :hasUnspecifiedRange rdfs:label 'has unspecified range' . :hasUnspecifiedRange rdfs:domain pplan:Step .;-
+P20;:Procedure owl:priorVersion '1'^^xsd:string .;-
+P21;:Misc a owl:Class . :Misc rdfs:label 'Miscellaneous' .;-
+P22;:New_Class a owl:Class . :New_Class rdfs:label 'New Class' .;-
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:label 'Recursive Class' . :RecursiveClass rdfs:subClassOf :RecursiveClass .;-
+P25;:SelfInverse a owl:ObjectProperty . :SelfInverse rdfs:label 'Self Inverse' . :SelfInverse owl:inverseOf :SelfInverse .;-
+P26;:SymmetricProp a owl:ObjectProperty . :SymmetricProp rdfs:label 'Symmetric Prop' . :SymmetricProp a owl:SymmetricProperty . :OtherProp a owl:ObjectProperty . :OtherProp rdfs:label 'Other Prop' . :SymmetricProp owl:inverseOf :OtherProp .;-
+P27;:hasTitle a owl:ObjectProperty . :hasTitle rdfs:label 'has title' . :hasName a owl:ObjectProperty . :hasName rdfs:label 'has name' . :hasTitle owl:equivalentProperty :hasName .;-
+P28;:hasFriend a owl:ObjectProperty . :hasFriend rdfs:label 'has friend' . :hasFriend a owl:SymmetricProperty .;-
+P29;:hasFriendTransitive a owl:ObjectProperty . :hasFriendTransitive rdfs:label 'has friend transitive' . :hasFriendTransitive a owl:TransitiveProperty .;-
+P31;:ClassA a owl:Class . :ClassA rdfs:label 'Class A' . :ClassB a owl:Class . :ClassB rdfs:label 'Class B' . :ClassA owl:equivalentClass :ClassB .;-
+P34;:UnTyped rdfs:label 'UnTyped' .;-

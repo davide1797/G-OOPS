@@ -1,0 +1,16 @@
+:ProcedureTarget a owl:Class ; rdfs:label "Procedure Target Entity" . :SemanticTarget a owl:Class ; rdfs:label "Semantic Target Entity" . :ProcedureTarget rdfs:subClassOf dcat:Resource . :SemanticTarget rdfs:subClassOf dcat:Resource .
+:Procedure :isTarget :Resource .
+:ErrorResolution a owl:ObjectProperty ; rdfs:domain :Error ; rdfs:range :Procedure . :hasErrorResolution a owl:ObjectProperty ; rdfs:inverseOf :ErrorResolution .
+:TemporalStatus a owl:Class ; rdfs:subClassOf :Status . :Status rdfs:subClassOf :TemporalStatus .
+:hasArbitraryLink a owl:ObjectProperty ; rdfs:label "Arbitrary Link" .
+:hasProcedureTarget rdfs:label "Process Step Counter" .
+:ForgottenEntity a owl:Class ; rdfs:label "Forgotten Entity" .
+:procedureprocessthing a owl:Class ; rdfs:label "PROCEDURE PROCESS THING" .
+:IntermediateProcedure rdfs:subClassOf :Procedure . :Procedure rdfs:subClassOf :IntermediateProcedure .
+:isLinkedToSelf a owl:ObjectProperty ; rdfs:inverseOf :isLinkedToSelf .
+:isSymmetricallyRelatedTo a owl:ObjectProperty . :hasRelationship a owl:ObjectProperty ; rdfs:inverseOf :isSymmetricallyRelatedTo .
+:hasAssociatedEntity a owl:ObjectProperty ; rdfs:domain prov:Activity ; rdfs:range prov:Agent . :hasAssociatedEntity owl:equivalentProperty pplan:hasInputVar .
+:isPartiallyRelatedTo a owl:ObjectProperty ; rdfs:subPropertyOf prov:RelatesTo .
+:isAncestorOfStep a owl:ObjectProperty ; rdfs:label "is ancestor of step" . :isPredecessorOfStep a owl:ObjectProperty ; rdfs:label "is predecessor of step" .
+:UniversalProcedure a owl:Class ; rdfs:label "Universal Procedure" . :Procedure owl:equivalentClass :UniversalProcedure .
+:RandomContainer a owl:Class .

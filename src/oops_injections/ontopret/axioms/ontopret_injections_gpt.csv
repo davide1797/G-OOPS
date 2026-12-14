@@ -1,0 +1,15 @@
+:HumanSynonym owl:equivalentClass :Human .
+:is a owl:ObjectProperty . , :AssemblerRole :is :Human .
+:hasNextStep owl:inverseOf :exhibits .
+:Role rdfs:subClassOf :AssemblerRole .
+:HumanActor a owl:Class . , :HumanActor rdfs:subClassOf :Human . , :HumanActor rdfs:subClassOf :Actor .
+:likes a owl:ObjectProperty .
+:hasGoal rdfs:domain :Actor . , :hasGoal rdfs:domain :Scenario .
+:Role opla-sd:entityPosition :Human .
+:Misc a owl:Class .
+:hasPreviousStep owl:inverseOf :hasPreviousStep .
+:relatedTo owl:SymmetricProperty . , :relatedTo owl:inverseOf :hasGoal .
+:hasGoal owl:equivalentProperty :hasSubGoal .
+:hasGoal owl:SymmetricProperty .
+:hasGoal owl:TransitiveProperty .
+:AssemblerRole owl:equivalentClass :ObserverRole .

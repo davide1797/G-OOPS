@@ -1,0 +1,12 @@
+:isRelationship a owl:ObjectProperty ; rdfs:label "is"@en ; rdfs:domain :ModernScience ; rdfs:range :FormalScience .
+:CycleA a owl:Class ; rdfs:subClassOf :CycleB . ; :CycleB a owl:Class ; rdfs:subClassOf :CycleA .
+:missingDomainProp a owl:ObjectProperty ; rdfs:label "relation"@en .
+:missingRangeProp a owl:ObjectProperty ; rdfs:domain :ModernScience .
+:multiDomainProp a owl:ObjectProperty ; rdfs:domain :ModernScience ; rdfs:domain :FormalScience .
+:misuseAnnotation a owl:AnnotationProperty ; rdfs:domain :ModernScience .
+:miscClass a owl:Class .
+:selfInverseProp a owl:ObjectProperty ; owl:inverseOf :selfInverseProp .
+:symmetricRel a owl:ObjectProperty ; owl:SymmetricProperty . ; :inverseSymRel a owl:ObjectProperty ; owl:inverseOf :symmetricRel .
+:equivProp1 a owl:ObjectProperty ; :equivProp2 a owl:ObjectProperty . ; :equivProp1 owl:equivalentProperty :equivProp2 .
+:wrongSymProp a owl:ObjectProperty ; rdfs:label "parentOf"@en ; owl:SymmetricProperty .
+:wrongTransProp a owl:ObjectProperty ; rdfs:label "partOf"@en ; owl:TransitiveProperty .

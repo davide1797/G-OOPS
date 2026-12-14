@@ -1,0 +1,19 @@
+<http://cpwo.open.ac.uk/ontology/ohh#AIChildSexualAbuseMaterialSyn> a owl:Class ; rdfs:label "AI child sexual abuse material"@en-gb .
+:is a owl:ObjectProperty ; rdfs:label "is" .
+:UnconnectedClass a owl:Class .
+:isImpactOf a owl:ObjectProperty ; rdfs:label "is Impact of"@en-gb ; owl:inverseOf :hasImpact .
+:AIChildSexualAbuseMaterial rdfs:subClassOf :CreatingDeepfakes ,  :CreatingDeepfakes rdfs:subClassOf :AIChildSexualAbuseMaterial .
+:MixedConcept a owl:Class ; rdfs:subClassOf :ImagedBasedSexualAbuseAct ,  :MixedConcept rdfs:subClassOf :SocioeconomicContext .
+:someProp a owl:ObjectProperty ; rdfs:label "some property" .
+:noRangeProp a owl:ObjectProperty ; rdfs:label "no range property" ; rdfs:domain :Act .
+:multiDomainProp a owl:ObjectProperty ; rdfs:label "multi domain" ; rdfs:domain :Act ,  :multiDomainProp rdfs:domain :Agent .
+<http://cpwo.open.ac.uk/ontology/ohh#ImagedBasedSexualAbuseAct> dc:creator "John Doe" .
+:MiscellaneousClass a owl:Class ; rdfs:label "Miscellaneous Class" .
+:RecursiveClass rdfs:subClassOf :RecursiveClass .
+:inverseSelf a owl:ObjectProperty ; rdfs:label "inverse self" ; owl:inverseOf :inverseSelf .
+:symmetricProp a owl:ObjectProperty ; owl:symmetricProperty :symmetricProp ,  :symmetricProp owl:inverseOf :otherSym ,  :otherSym a owl:ObjectProperty ; rdfs:label "other symmetric" .
+:objProp a owl:ObjectProperty ; rdfs:label "objProp" ,  :dataProp a owl:DatatypeProperty ; rdfs:label "dataProp" ,  :objProp owl:equivalentProperty :dataProp .
+:dataPropWrong a owl:DatatypeProperty ; rdfs:label "dataPropWrong" ,  :symmetricPropWrong a owl:ObjectProperty ; owl:symmetricProperty :dataPropWrong .
+:transProp a owl:ObjectProperty ; rdfs:label "transProp" ,  :otherTrans a owl:ObjectProperty ; rdfs:label "otherTrans" ,  :transProp owl:transitiveProperty :otherTrans .
+:ClassA a owl:Class ; rdfs:label "ClassA" ,  :objProp3 a owl:ObjectProperty ; rdfs:label "objProp3" ,  :ClassA owl:equivalentClass :objProp3 .
+:UntypedClass rdfs:label "Untyped Class" .

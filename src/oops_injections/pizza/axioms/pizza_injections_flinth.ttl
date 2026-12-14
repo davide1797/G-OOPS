@@ -1,0 +1,22 @@
+:Pizza rdfs:subClassOf :ItalianPizza
+:Pizza rdf:type :ItalianPizza
+:hasTopping owl:inverseOf :isBaseOf
+:Pizza rdfs:subClassOf :CheeseyPizza, :CheeseyPizza rdfs:subClassOf :Pizza
+:Pizza rdfs:subClassOf :CheeseTopping
+:NewPizza rdfs:subClassOf :Pizza
+:hasOrigin a owl:ObjectProperty
+:NewPizza a owl:Class
+:hasOrigin a owl:ObjectProperty
+:hasBase owl:equivalentProperty :isToppingOf
+:hasTopping rdfs:domain :Pizza, :PizzaTopping
+:Pizza rdfs:comment "Misused annotation"@en
+:Pizza rdfs:subClassOf :Thing
+:CheesyPizza a owl:Class
+:hasTopping rdfs:subPropertyOf :hasTopping
+:hasTopping owl:inverseOf :hasTopping
+:hasTopping owl:propertyCharacteristic owl:Symmetric
+:hasTopping owl:equivalentProperty :isBaseOf
+:hasTopping owl:propertyCharacteristic owl:Symmetric
+:hasTopping owl:TransitiveProperty
+:Pizza owl:equivalentClass :CheeseTopping
+:NewPizza rdfs:subClassOf :Pizza

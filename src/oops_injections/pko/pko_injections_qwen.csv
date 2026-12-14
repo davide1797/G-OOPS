@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;:ProcedureState owl:equivalentClass :Status .;+
+P03;:is a owl:ObjectProperty . :is rdfs:domain pplan:Step . :is rdfs:range :Procedure .;+
+P05;dcterms:title owl:inverseOf dcterms:description . :hasInputVar owl:inverseOf :hasOutputVar .;-
+P06;:Status rdfs:subClassOf :ProcedureStatus .;+
+P12;:newProp a owl:ObjectProperty .;-
+P20;rdfs:label a owl:AnnotationProperty . rdfs:label rdfs:domain pplan:Step . dcterms:title a owl:AnnotationProperty .;-
+P21;:GenericClass a owl:Class . :GenericClass rdfs:label "Generic Class" .;-
+P22;:HasProcedureType a owl:Class . :HasProcedureType rdfs:label "Has Procedure Type" .;-
+P24;:recursiveProp a owl:ObjectProperty . :recursiveProp rdfs:domain pplan:Step . :recursiveProp rdfs:range pplan:Step . :recursiveProp rdfs:subPropertyOf :recursiveProp .;-
+P25;:inverseSelf a owl:ObjectProperty . :inverseSelf rdfs:domain dcterms:Resource . :inverseSelf rdfs:range dcterms:Resource . :inverseSelf owl:inverseOf :inverseSelf .;-
+P26;:SymmetricInverse a owl:ObjectProperty . :SymmetricInverse rdfs:domain pplan:Step . :SymmetricInverse rdfs:range pplan:Step . :SymmetricInverse a owl:SymmetricProperty . :SymmetricInverse owl:inverseOf :SymmetricInverse .;-
+P27;dcterms:title owl:equivalentProperty dcterms:description . :hasStep owl:equivalentProperty pplan:correspondsToVariable .;-
+P28;dcterms:creator a owl:SymmetricProperty .;-
+P29;dcterms:title a owl:TransitiveProperty . :nextStep a owl:TransitiveProperty .;-
+P31;:Step owl:equivalentClass :Procedure .;-
+P34;:OrphanedClass a owl:Class .;-

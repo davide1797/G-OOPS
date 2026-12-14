@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+P03;:is a owl:ObjectProperty . :Chemistry :is :Chemistry .;+
+P06;:NaturalScience rdfs:subClassOf :Ecology .;+
+P10;:discovers rdfs:domain :Scientist .;-
+P12;:hasScientist rdfs:range :ModernScience .;-
+P19;:hasCollaborationWith rdfs:domain :ModernScience . :hasCollaborationWith rdfs:domain :AppliedSciences .;-
+P20;:Chemistry skos:definition Chemistry@en .;-
+P21;:MiscellaneousEntity a owl:Class .;-
+P25;:hasScientist owl:inverseOf :hasScientist .;-
+P26;:hasCloseRelationshipTo owl:inverseOf :hasCollaborationWith .;-
+P27;:discovers owl:equivalentProperty :isDiscoveredBy .;-
+P28;:hasManufacturer a owl:SymmetricProperty .;-
+P29;:hasCollaborationWith a owl:TransitiveProperty .;-

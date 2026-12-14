@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P02;:PrawnsTopping rdfs:subClassOf :MixedSeafoodTopping .;+
+P05;- :hasBase owl:inverseOf :isBaseOf . :hasBase owl:inverseOf :hasIngredient .;+
+P06;:CheeseTopping rdfs:subClassOf :GoatsCheeseTopping .;+
+P07;:VegetableTopping rdfs:subClassOf :MeatTopping .;-
+P08;:hasCountryOfOrigin rdfs:comment "Indicates the country of origin for a Food or Pizza item" .;-
+P10;:hasSpiciness rdfs:domain :PizzaTopping .;-
+P11;:NutTopping rdfs:subClassOf :FishTopping .;-
+P12;:isLocation a owl:ObjectProperty .;-
+P13;:containsIngredient a owl:ObjectProperty .;-
+P19;:hasIngredient owl:domain :PizzaTopping .;-
+P20;:GoatsCheeseTopping rdfs:comment "This topping is essential for the fictional PizzaGhost and is unique" .;-
+P21;:MysteryTopping a owl:Class .;-
+P22;:PineKernels rdfs:label "PKL_001" .;-
+P24;:VegetarianTopping rdfs:subClassOf :VegetarianTopping .;-
+P25;:isToppingOf owl:inverseOf :isToppingOf .;-
+P26;:isIngredientOf owl:SymmetricProperty .;-
+P27;:isAssociatedWith owl:equivalentProperty :hasBase .;-
+P28;:hasBase owl:SymmetricProperty .;-
+P29;:hasIngredient owl:range :Pizza .;-
+P31;:CheeseTopping owl:equivalentClass :MeatTopping .;-
+P34;:RandomStuff a owl:Class .;-

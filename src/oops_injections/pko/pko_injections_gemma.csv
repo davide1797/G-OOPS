@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;:ProcedureTarget a owl:Class . :ProcedureTarget rdfs:label "Procedure Target Entity" . :SemanticTarget a owl:Class . :SemanticTarget rdfs:label "Semantic Target Entity" . :ProcedureTarget rdfs:subClassOf dcat:Resource . :SemanticTarget rdfs:subClassOf dcat:Resource .;+
+P03;:Procedure :isTarget :Resource .;-
+P05;:ErrorResolution a owl:ObjectProperty . :ErrorResolution rdfs:domain :Error . :ErrorResolution rdfs:range :Procedure . :hasErrorResolution a owl:ObjectProperty . :hasErrorResolution rdfs:inverseOf :ErrorResolution .;-
+P06;:TemporalStatus a owl:Class . :TemporalStatus rdfs:subClassOf :Status . :Status rdfs:subClassOf :TemporalStatus .;+
+P12;:hasArbitraryLink a owl:ObjectProperty . :hasArbitraryLink rdfs:label "Arbitrary Link" .;-
+P20;:hasProcedureTarget rdfs:label "Process Step Counter" .;-
+P21;:ForgottenEntity a owl:Class . :ForgottenEntity rdfs:label "Forgotten Entity" .;-
+P22;:procedureprocessthing a owl:Class . :procedureprocessthing rdfs:label "PROCEDURE PROCESS THING" .;-
+P24;:IntermediateProcedure rdfs:subClassOf :Procedure . :Procedure rdfs:subClassOf :IntermediateProcedure .;-
+P25;:isLinkedToSelf a owl:ObjectProperty . :isLinkedToSelf owl:inverseOf :isLinkedToSelf .;-
+P26;:isSymmetricallyRelatedTo a owl:ObjectProperty . :hasRelationship a owl:ObjectProperty . :hasRelationship owl:inverseOf :isSymmetricallyRelatedTo .;-
+P27;:hasAssociatedEntity a owl:ObjectProperty . :hasAssociatedEntity rdfs:domain prov:Activity . :hasAssociatedEntity rdfs:range prov:Agent . :hasAssociatedEntity owl:equivalentProperty pplan:hasInputVar .;-
+P28;:isPartiallyRelatedTo a owl:ObjectProperty . :isPartiallyRelatedTo rdfs:subPropertyOf prov:RelatesTo .;-
+P29;:isAncestorOfStep a owl:ObjectProperty . :isAncestorOfStep rdfs:label "is ancestor of step" . :isPredecessorOfStep a owl:ObjectProperty . :isPredecessorOfStep rdfs:label "is predecessor of step" .;-
+P31;:UniversalProcedure a owl:Class . :UniversalProcedure rdfs:label "Universal Procedure" . :Procedure owl:equivalentClass :UniversalProcedure .;-
+P34;:RandomContainer a owl:Class .;-

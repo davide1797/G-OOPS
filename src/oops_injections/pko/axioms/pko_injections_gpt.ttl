@@ -1,0 +1,16 @@
+:ProcedureSynonym a owl:Class ; rdfs:label 'Procedure Synonym' .
+:is a rdf:Property ; rdfs:label 'is' , :procedure1 :is :Procedure .
+:hasPart a owl:ObjectProperty ; rdfs:label 'has part' , :hasPart owl:inverseOf :requiresTool .
+:CycleA a owl:Class ; rdfs:label 'Cycle A' , :CycleB a owl:Class ; rdfs:label 'Cycle B' , :CycleA rdfs:subClassOf :CycleB , :CycleB rdfs:subClassOf :CycleA .
+:hasUnspecifiedDomain a owl:ObjectProperty ; rdfs:label 'has unspecified domain' , :hasUnspecifiedRange a owl:ObjectProperty ; rdfs:label 'has unspecified range' ; rdfs:domain pplan:Step .
+:Procedure owl:priorVersion '1.0'^^xsd:string .
+:Misc a owl:Class ; rdfs:label 'Miscellaneous' .
+:New_Class a owl:Class ; rdfs:label 'New Class' .
+:RecursiveClass a owl:Class ; rdfs:label 'Recursive Class' ; rdfs:subClassOf :RecursiveClass .
+:SelfInverse a owl:ObjectProperty ; rdfs:label 'Self Inverse' ; owl:inverseOf :SelfInverse .
+:SymmetricProp a owl:ObjectProperty ; rdfs:label 'Symmetric Prop' ; owl:SymmetricProperty , :OtherProp a owl:ObjectProperty ; rdfs:label 'Other Prop' , :SymmetricProp owl:inverseOf :OtherProp .
+:hasTitle a owl:ObjectProperty ; rdfs:label 'has title' , :hasName a owl:ObjectProperty ; rdfs:label 'has name' , :hasTitle owl:equivalentProperty :hasName .
+:hasFriend a owl:ObjectProperty ; rdfs:label 'has friend' ; owl:SymmetricProperty .
+:hasFriendTransitive a owl:ObjectProperty ; rdfs:label 'has friend transitive' ; owl:TransitiveProperty .
+:ClassA a owl:Class ; rdfs:label 'Class A' , :ClassB a owl:Class ; rdfs:label 'Class B' , :ClassA owl:equivalentClass :ClassB .
+:UnTyped rdfs:label 'UnTyped' .

@@ -1,0 +1,6 @@
+:isType a owl:ObjectProperty ; rdfs:label "is type of"@en-gb ; rdfs:comment "A basic relationship indicating categorization"@en-gb .
+:ObsoleteConcept a owl:Class ; rdfs:label "Obsolete Concept"@en-gb .
+:hasMetadata a owl:DatatypeProperty ; rdfs:label "has metadata"@en-gb ; rdfs:comment "Metadata about a generic concept."@en-gb .
+:isMeasuredBy a owl:ObjectProperty ; rdfs:label "is measured by"@en-gb ; rdfs:domain :Act .
+:RandomEntity a owl:Class ; rdfs:label "Random Entity"@en-gb .
+:GarbageContainer a owl:Class ; rdfs:label "Garbage Container"@en-gb .

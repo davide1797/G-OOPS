@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:SolidPhaseSynonym a owl:Class . :SolidPhaseSynonym rdfs:label "Solid Phase Synonym" . :SolidPhaseSynonym rdfs:comment "Synonym for SolidPhase" .;+
+P03;:is a rdf:Property . :GasPhase :is :Phases .;-
+P04;:UnconnectedClass a owl:Class .;-
+P05;:hasExperimentType owl:inverseOf :hasPhase .;+
+P06;:ExperimentType rdfs:subClassOf :Batch .;+
+P07;:LiquidPhase owl:equivalentClass :SolidPhase .;-
+P12;:untypedProperty a rdf:Property .;-
+P19;:hasExperimentType rdfs:domain :ExperimentType .;
+P20;:misuseAnnotation a rdf:Property . :LiquidPhase :misuseAnnotation "Wrong annotation" .;+
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:label "Miscellaneous" . :Miscellaneous rdfs:comment "Miscellaneous class" .;+
+P22;:has_phase a owl:ObjectProperty . :has_phase rdfs:label "has phase" .;+
+P24;:Batch rdfs:subClassOf :Batch .;+
+P25;:hasPhase owl:inverseOf :hasPhase .;+
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp owl:SymmetricProperty true . :symmetricProp owl:inverseOf :symmetricProp .;+
+P27;:hasPhase owl:equivalentProperty :hasExperimentType .;+
+P28;:hasPhase owl:SymmetricProperty true .;-
+P29;:hasPhase owl:TransitiveProperty true .;-
+P31;:Batch owl:equivalentClass :GasPhase .;-
