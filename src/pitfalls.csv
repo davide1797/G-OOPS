@@ -1,0 +1,26 @@
+Pitfall;Description
+P02;Creating synonyms as classes
+P03;Creating the relationship ``is'' instead of using ``rdfs:subclassOf'', ``rdf:type'' or ``owl:sameAs''
+P04;Creating unconnected ontology elements
+P05;Defining wrong inverse relationships
+P06;Including cycles in a class hierarchy
+P07;Merging different concepts in the same class
+P08;Missing annotations
+P10;Missing domain information
+P11;Missing disjointness
+P12;Missing domain or range in properties
+P13;Equivalent properties not explicitly declared
+P19;Defining multiple domains or ranges in properties
+P20;Misusing ontology annotations 
+P21;Using a miscellaneous class
+P22;Using different naming conventions in the ontology
+P24;Using recursive definitions
+P25;Defining a relationship as inverse to itself
+P26;Defining inverse relationships for a symmetric one
+P27;Defining wrong equivalent properties
+P28;Defining wrong symmetric relationships
+P29;Defining wrong transitive relationships
+P30;Equivalent classes not explicitly declared
+P31;Defining wrong equivalent classes
+P32;Several classes with the same label
+P34;Untyped class
