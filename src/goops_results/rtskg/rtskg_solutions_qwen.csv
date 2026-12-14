@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+08;<http://www.w3.org/2004/02/skos/core#Concept> rdfs:label "Concept"@en .;-
+13;<https://w3id.org/rtskg/ontology/objectproperty/station_area_intersects_block> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/block_intersects_station_area> .;+
+34;<http://www.opengis.net/ont/geosparql#Feature> a owl:Class .;-
+35;<http://www.opengis.net/ont/geosparql#sfIntersects> a owl:ObjectProperty ;-

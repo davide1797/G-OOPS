@@ -1,0 +1,5 @@
+flinth: 0
+gemma: -2/5
+gpt: +1/6
+nvidia: 0
+qwen: 0

@@ -1,0 +1,9 @@
+Pitfall;Axioms;Correct
+04;pro:RoleInTime rdfs:subClassOf owl:Thing.;-
+07;dcterms:MediaTypeOrExtent rdfs:comment "Used to denote the specific media format or physical extent of a resource." ;+
+08;:ProcedureExecutionStatus rdfs:comment "The current status of a specific procedure execution instance." ;+
+10;:Error owl:disjointWith :Status.;+
+11;sotw:evaluatedTarget rdfs:range owl:Thing.;-
+13;:isChangeOfStatusOf owl:inverseOf :hasChangeOfStatus.;+
+19;:isFirstStepOf rdfs:range pplan:MultiStep.;+
+30;:Action owl:equivalentClass odrl:Action.;-

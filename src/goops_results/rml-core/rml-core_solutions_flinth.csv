@@ -1,0 +1,3 @@
+10;:IRI rdfs:disjointWith :Literal;+
+11;:baseIRI rdfs:range :IRI;-
+13;:predicateObjectMap owl:inverseOf :predicateObjectMap;+

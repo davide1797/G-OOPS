@@ -1,0 +1,6 @@
+08;skos:Concept rdfs:label "Concept"@en . skos:Concept rdfs:comment "A concept in a knowledge organization system."@en .;+
+10;<https://w3id.org/rtskg/ontology/class/poi_category> owl:disjointWith <https://w3id.org/rtskg/ontology/class/road_category> .;+
+13;<https://w3id.org/rtskg/ontology/objectproperty/station_area_intersects_block> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/block_intersects_station_area> .;+
+22;<https://w3id.org/rtskg/ontology/class/road_category> skos:prefLabel "RoadCategory"@en .;-
+34;geo:Feature a owl:Class .;-
+35;geo:sfIntersects a owl:ObjectProperty .;-

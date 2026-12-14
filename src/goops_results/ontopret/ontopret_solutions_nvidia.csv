@@ -1,0 +1,8 @@
+04;+ :performsRole rdfs:domain :Agent .;+
+08;+ :Interpretation rdfs:label "Interpretation"@en .;+
+10;+ :Human owl:disjointWith :Machine .;+
+11;+ :hasGoal rdfs:domain :Scenario . + :hasGoal rdfs:range :Goal .;+
+13;+ :hasPreviousStep owl:inverseOf :hasNextStep .;+
+22;+ :Task-Oriented rdfs:label "TaskOriented"@en .;-
+24;- :Behavior rdfs:subClassOf [ a owl:Restriction . :Behavior owl:onProperty :informs . :Behavior owl:allValuesFrom :Behavior ] .;+
+34;+ _:-1fc43c75_1a1b0d2b7a8_-6cac a owl:Class .;-

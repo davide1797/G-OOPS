@@ -1,0 +1,3 @@
+Pitfall;Axioms;Correct
+10;owl:disjointWith :ObjectMap :SubjectMap;+
+13;parentMap owl:inverseOf :parentMapInverse;+

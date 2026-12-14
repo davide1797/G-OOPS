@@ -1,0 +1,3 @@
+04;+ obo:ExO_0000003 rdfs:subClassOf obo:ExO_0000077 .;+
+11;+ obo:SCDO_1000202 rdfs:domain obo:ExO_0000077 . + obo:SCDO_1000202 rdfs:range obo:ExO_0000022 .;+
+22;+ obo:ExO_0000022 rdfs:label "ExposureStimulus" . - obo:ExO_0000022 rdfs:label "Exposure stimulus" . + :UltraShortChainPfas rdfs:label "UltraShortChainPfas" . - :UltraShortChainPfas rdfs:label "Ultra short chain Pfas" .;-

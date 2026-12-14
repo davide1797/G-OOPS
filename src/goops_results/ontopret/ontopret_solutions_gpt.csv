@@ -1,0 +1,8 @@
+Pitfall;Axioms;Correct
+04; + Agent rdfs:subClassOf :Role . + Task rdfs:subClassOf :Behavior .;+
+08; + :Interpretation rdfs:label "Interpretation"@en . + :Interpretation rdfs:comment "An interpretation of an observation or event."@en .;+
+11; + hasGoal rdfs:domain :Task . + hasGoal rdfs:range :Goal .;+
+13; + hasPreviousStep owl:inverseOf hasNextStep .;+
+22; + :TaskOriented a owl:Class . + :Task-Oriented owl:equivalentClass :TaskOriented . + :TaskOriented rdfs:label "Task-Oriented"@en .;-
+24; - :Behavior rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :informs ; owl:allValuesFrom :Behavior ] .;-
+34; + <http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#-1fc43c75:1a1b0d2b7a8:-6cac> a owl:Class .;-

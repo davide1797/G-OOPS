@@ -1,0 +1,8 @@
+Pitfall;Axioms;Correct
+04;pro:RoleInTime rdfs:subClassOf owl:Thing .;-
+07;dcterms:MediaTypeOrExtent owl:comment "Represents Media Type or Extent"@en .;-
+08;owl:priorVersion rdfs:label "prior version"@en .;+
+13;:isChangeOfStatusOf owl:inverseOf :hasChangeOfStatus .;
+11;sotw:evaluatedTarget rdfs:range prov:Entity .;+
+19;- :isFirstStepOf rdfs:range :Procedure .;+
+30;odrl:Action owl:equivalentClass :Action .;-

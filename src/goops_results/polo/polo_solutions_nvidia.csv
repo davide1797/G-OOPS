@@ -1,0 +1,5 @@
+08;+ :hasExperimentType rdfs:label "has experiment type" . :hasExperimentType rdfs:comment "Links an experiment setup to its experiment type." .;+
+10;+ :Batch owl:disjointWith :Flowthrough .;+
+11;+ :hasConditions rdfs:domain owl:Thing .;+
+13;+ :isStateOf a owl:ObjectProperty . :isStateOf rdfs:label "is state of" . :isStateOf rdfs:domain :ExperimentState . :isStateOf rdfs:range :Batch . :isStateOf owl:inverseOf :hasState .;+
+34;+ uo:UO_0000000 a owl:Class .;-

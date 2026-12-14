@@ -1,0 +1,8 @@
+04;+ :Task rdfs:subClassOf :Behavior .;+
+08;+ :Interpretation rdfs:label "Interpretation"@en .;+
+10;+ :Human disjointWith :Machine .;+
+11;+ :hasGoal rdfs:domain :Scenario . + :hasGoal rdfs:range :Goal .;+
+13;+ :hasPreviousStep owl:inverseOf :hasNextStep .;+
+22;+ :Taskoriented rdfs:subClassOf :Behavior . - :Task-Oriented rdfs:subClassOf :Behavior .;+
+24;- :Behavior rdfs:subClassOf [ a owl:Restriction owl:allValuesFrom :Behavior owl:onProperty :informs ] .;+
+34;+ :Task a owl:Class .;-

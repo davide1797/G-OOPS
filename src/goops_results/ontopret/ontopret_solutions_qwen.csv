@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;:Agent rdfs:subClassOf owl:Thing .;-
+08;+:Interpretation rdfs:label "Interpretation"@en .;+
+11;+:hasGoal rdfs:domain :Actor . +: :hasGoal rdfs:range :Goal .;+
+13;+:hasPreviousStep owl:inverseOf :hasNextStep .;+
+24;- [ a owl:Restriction ; rdfs:subClassOf :Behavior ; owl:onProperty :informs ; owl:someValuesFrom :Behavior ] .;-

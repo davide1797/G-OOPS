@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+08;:hasExperimentType a owl:ObjectProperty . :hasExperimentType rdfs:label "hasExperimentType" ; rdfs:comment "The type of prebiotic chemistry experiment used in the ontology." . :hasExperimentType rdfs:domain :ExperimentSetup . :hasExperimentType rdfs:range :ExperimentType .;+
+11;:hasConditions a owl:ObjectProperty ; rdfs:label "hasConditions" ; rdfs:comment "Links an experiment state or experiment type to its system conditions." ; rdfs:domain :ExperimentState ; rdfs:range :Conditions .;+
+13;:hasConditionsInverse a owl:ObjectProperty ; rdfs:label "hasConditionsInverse" ; rdfs:inverseOf :hasConditions ; rdfs:domain :Conditions . rdfs:range :ExperimentState;34;uo:UO_0000000 a owl:Class .;-

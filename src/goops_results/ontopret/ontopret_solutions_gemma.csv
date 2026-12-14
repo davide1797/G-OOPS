@@ -1,0 +1,7 @@
+Pitfall;Axioms;Correct
+04;:Task rdfs:subClassOf :Goal .;+
+08;:Goal rdfs:comment "Represents a state or objective that must be achieved within the simulation or scenario."@en .;+
+10;:Goal owl:disjointWith :Role .;+
+11;:informs rdfs:domain :Behavior . :informs rdfs:range :Behavior .;+
+13;:hasSubGoal owl:inverseOf :isSubGoalOf .;+
+24;- :Behavior rdfs:subClassOf [ a owl:Restriction ; owl:allValuesFrom :Behavior ; owl:onProperty :informs ] .;+

@@ -1,0 +1,7 @@
+Pitfall;Axioms;Correct
+08;<http://www.w3.org/2004/02/skos/core#Concept> rdfs:label ""Concept""@en . <http://www.w3.org/2004/02/skos/core#Concept> rdfs:comment ""A concept in the ontology.""@en .;+
+10;<https://w3id.org/rtskg/ontology/class/line> owl:disjointWith <https://w3id.org/rtskg/ontology/class/poi> .;+
+13;<https://w3id.org/rtskg/ontology/objectproperty/block_intersects_station_area> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/station_area_intersects_block> .;+
+22;<https://w3id.org/rtskg/ontology/class/RoadCategory> a owl:Class ; owl:equivalentClass <https://w3id.org/rtskg/ontology/class/road_category> ; rdfs:label ""RoadCategory""@en .;-
+34;<https://w3id.org/rtskg/ontology/class/Feature> a owl:Class ; owl:equivalentClass geo:Feature . <https://w3id.org/rtskg/ontology/class/Concept> a owl:Class ; owl:equivalentClass skos:Concept .;-
+35;<http://www.opengis.net/ont/geosparql#sfIntersects> a owl:ObjectProperty . <http://www.opengis.net/ont/geosparql#sfTouches> a owl:ObjectProperty .;+

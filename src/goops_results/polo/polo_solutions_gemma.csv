@@ -1,0 +1,3 @@
+Pitfall;Axioms;Correct
+08;hasExperimentType rdfs:comment "Links an experiment setup to a specific type of experiment."@en .;+
+11;hasConditions rdfs:domain :Batch .;-

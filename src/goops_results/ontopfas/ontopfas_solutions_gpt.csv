@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+04;+ obo:ExO_0000003 rdfs:subClassOf obo:ExO_0000077 .;+
+11;+ obo:RO_0002219 rdfs:domain schema:Place . + obo:RO_0002219 rdfs:range schema:Place .;+
+22;- obo:ExO_0000022 rdfs:label "Exposure stimulus" . + obo:ExO_0000022 rdfs:label "ExposureStimulus" . - :UltraShortChainPfas rdfs:label "Ultra short chain Pfas" . + :UltraShortChainPfas rdfs:label "UltraShortChainPfas" ;-

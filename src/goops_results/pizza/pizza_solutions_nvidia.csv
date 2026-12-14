@@ -1,0 +1,2 @@
+Pitfall;Axioms;Correct
+04;+ :hasSpiciness rdfs:range :ValuePartition .;+

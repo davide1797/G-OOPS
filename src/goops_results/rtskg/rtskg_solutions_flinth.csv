@@ -1,0 +1,6 @@
+08;+ skos:Concept rdfs:label "Concept"@en .;+
+10;+ <https://w3id.org/rtskg/ontology/class/station> owl:disjointWith <https://w3id.org/rtskg/ontology/class/poi> .;+
+13;+ <https://w3id.org/rtskg/ontology/objectproperty/station_area_intersects_block> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/block_intersects_station_area> .;+
+22;- <https://w3id.org/rtskg/ontology/class/road_category> rdfs:label "Road Category"@en . + <https://w3id.org/rtskg/ontology/class/road_category> rdfs:label "RoadCategory"@en .;-
+34;+ geo:Feature a owl:Class .;-
+35;+ geo:sfIntersects a owl:ObjectProperty .;-

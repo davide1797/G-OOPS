@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+08;+ :hasExperimentType rdfs:comment 'The type of prebiotic chemistry experiment' .;+
+10;+ :GasPhase owl:disjointWith :LiquidPhase .;+
+11;+ :hasConditions rdfs:domain :Conditions .;-
+13;+ :hasState owl:inverseOf :hasExperimentState .;+
+34;+ uo:UO_0000000 a owl:Class .;-

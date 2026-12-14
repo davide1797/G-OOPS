@@ -1,0 +1,9 @@
+Pitfall;Axioms;Correct
+04;+ pro:RoleInTime rdfs:subClassOf prov:Entity .;+
+07;+ :MediaType a owl:Class ; rdfs:label "Media Type" . + :Extent a owl:Class ; rdfs:label "Extent" . + dcterms:MediaTypeOrExtent owl:equivalentClass [ owl:unionOf ( :MediaType :Extent ) ] .;-
+08;+ :ProcedureExecutionStatus rdfs:comment "Status of a procedure execution." .;+
+10;+ :ProcedureStatus owl:disjointWith :ProcedureExecutionStatus .;+
+11;+ sotw:evaluatedTarget rdfs:domain sotw:EvaluationRequest ; rdfs:range owl:Thing .;-
+13;+ :hasChangeOfStatus owl:inverseOf :isChangeOfStatusOf .;+
+19;- :isFirstStepOf rdfs:range :Procedure .;+
+30;+ :Function rdfs:comment "No duplicate found in current ontology imports." .;-

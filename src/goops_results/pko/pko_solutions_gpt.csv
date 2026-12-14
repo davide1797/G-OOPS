@@ -1,0 +1,8 @@
+Pitfall;Axioms;Correct
+04;+ :RoleInTime rdfs:subClassOf pro:Role . ;+
+07;+ :MediaTypeOrExtent owl:equivalentClass dcterms:MediaTypeOrExtent . ;-
+08;+ :ProcedureExecutionStatus rdfs:label "Procedure Execution Status"@en . ;+
+11;+ :evaluatedTarget rdfs:domain :EvaluationRequest . + :evaluatedTarget rdfs:range dcat:Resource . ;+
+13;+ :isChangeOfStatusOf rdfs:inverseOf :hasChangeOfStatus . ;+
+19;- :isFirstStepOf rdfs:range :Procedure . + :isFirstStepOf rdfs:range [ a owl:Class ; owl:unionOf ( pplan:MultiStep :Procedure ) ] . ;+
+30;+ :Function owl:equivalentClass odrl:Action . ;+

@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+10;+ :BlankNode owl:disjointWith :IRI ;+
+11;+ :baseIRI rdfs:range xsd:anyURI ;-
+13;+ :triplesMap a owl:ObjectProperty . + :triplesMap rdfs:domain :PredicateObjectMap . + :triplesMap rdfs:range :TriplesMap . + :predicateObjectMap owl:inverseOf :triplesMap . + :triplesMap owl:inverseOf :predicateObjectMap .;+

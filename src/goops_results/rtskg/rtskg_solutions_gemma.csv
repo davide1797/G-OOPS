@@ -1,0 +1,2 @@
+﻿Pitfall;Axioms;Correct
+13;+ <https://w3id.org/rtskg/ontology/objectproperty/station_area_intersects_block> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/block_intersects_station_area>.;
