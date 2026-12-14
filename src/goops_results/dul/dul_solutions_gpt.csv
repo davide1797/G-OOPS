@@ -1,0 +1,7 @@
+08;DesignedSubstance rdfs:label "Designed Substance"@en ;+ 
+11;realizesSelfInformation rdfs:domain :InformationRealization . realizesSelfInformation rdfs:range :InformationRealization ;+ 
+13;:isInScopeOf a owl:ObjectProperty . rdfs:domain :Situation . rdfs:range :Situation ;+  
+20;;-
+24;- Region rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasPart ; owl:allValuesFrom :Region ] ;- 
+25;- farFrom owl:inverseOf :farFrom ;+
+30;:Design owl:equivalentClass :Pattern ;+ 

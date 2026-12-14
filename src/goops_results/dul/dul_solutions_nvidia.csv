@@ -1,0 +1,8 @@
+Pitfall;Axioms;Correct
+08;+ :DesignedSubstance rdfs:label "Designed substance"@en ;+
+11;+ :realizesSelfInformation rdfs:domain :InformationRealization . :realizesSelfInformation rdfs:range :InformationRealization .;+
+13;+ :hasInScope owl:inverseOf :isInScopeOf ;+
+20;- :isAgentInvolvedIn rdfs:comment "Agent participation" ;-
+24;;-
+25;- :farFrom owl:inverseOf :farFrom ;+
+26;- :nearTo owl:inverseOf :nearTo .;+

@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+04;evt:GeometrySample rdfs:subClassOf evt:Place .;+
+08;evt:ServicePattern rdfs:comment "Pattern defining the occurrence or nature of a service"@en .;+
+10;evt:Bench owl:disjointWith evt:EVChargingStation .;+
+13;evt:hasPrimaryFamily owl:inverseOf evt:isPrimaryFamilyOf ;+

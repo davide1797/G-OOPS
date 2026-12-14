@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+04;:Instance rdfs:subClassOf <http://w3id.org/beam/core#Instance> .;-
+08;prov:Agent rdfs:label "Agent"@en . prov:Agent rdfs:comment "An entity capable of participating..." .;+
+11;:hasSubPattern rdfs:domain :WorkflowStep . :hasSubPattern rdfs:range :WorkflowPattern .;+
+13;:relatedStep a owl:SymmetricProperty .;-

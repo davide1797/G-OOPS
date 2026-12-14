@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04; :Instance rdfs:subClassOf <http://w3id.org/beam/core#Resource> ;+ 
+08; prov:Agent rdfs:label "Agent"@en . prov:Agent rdfs:comment "A system or entity capable of acting." ;+ 
+10; prov:Agent owl:disjointWith :Environment ; +
+11; :hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern ; +
+13; :relatedStep owl:inverseOf :nextStep . :nextStep owl:inverseOf :relatedStep ;+

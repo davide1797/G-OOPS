@@ -1,0 +1,5 @@
+04;:Instance rdfs:subClassOf <http://w3id.org/beam/core#Instance> .;-
+08;<http://www.w3.org/ns/prov#Agent> rdfs:label "Agent" . <http://www.w3.org/ns/prov#Agent> rdfs:comment "An agent as defined in PROV." .;+
+10;:LLMAgent owl:disjointWith :HumanAgent .;+
+11;:hasSubPattern rdfs:domain :WorkflowPattern . :hasSubPattern rdfs:range :WorkflowPattern ;+
+13;:relatedStep owl:inverseOf :inverseRelatedStep ;+

@@ -1,0 +1,7 @@
+Pitfall;Axioms;Correct
+11;:includesPart rdfs:domain :Situation;;:includesPart rdfs:range :Entity ;+
+13;:isEventIncludedIn owl:inverseOf :includesEvent;+
+20;:isAgentInvolvedIn dc:creator "Aldo Gangemi";-
+24;- :Region [ a owl:Restriction ; owl:allValuesFrom :Region ; owl:onProperty :precedes ];+
+25;- :far from owl:SymmetricProperty;-
+30;:Design owl:equivalentClass :Pattern;+

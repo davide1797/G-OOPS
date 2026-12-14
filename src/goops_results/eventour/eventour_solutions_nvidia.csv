@@ -1,0 +1,4 @@
+04;+ geo:Feature rdfs:comment "Used as a superclass for spatial entities in the Eventour ontology."@en .;-
+08;+ skos:ConceptScheme rdfs:label "Concept Scheme"@en .;+
+10;;-
+13;+ evt:isSecondaryFamilyOf owl:inverseOf evt:hasSecondaryFamily ;+

@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+04;evt:GeometrySample rdfs:subClassOf evt:UrbanThing ;  
+08;skos:ConceptScheme rdfs:label "Concept scheme"@en ;  
+10;evt:ParkingFacility owl:disjointWith evt:PublicToilet ;  
+13;evt:hasSecondaryFamilyInverse a owl:ObjectProperty . evt:hasSecondaryFamilyInverse rdfs:label "has secondary family inverse"@en . evt:hasSecondaryFamilyInverse rdfs:domain owl:Class . evt:hasSecondaryFamilyInverse rdfs:range evt:UrbanEntity . evt:hasSecondaryFamily owl:inverseOf evt:hasSecondaryFamilyInverse .;-

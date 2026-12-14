@@ -1,0 +1,4 @@
+04;+ evt:GeometrySample rdfs:subClassOf evt:UrbanThing .;+
+08;+ skos:ConceptScheme rdfs:label "Concept Scheme"@en .;+
+10;+ evt:Place owl:disjointWith evt:PhysicalAsset .;+
+13;+ evt:hasSecondaryFamily owl:inverseOf evt:hasSecondaryFamily .;+

@@ -1,0 +1,5 @@
+04;+ :Instance rdfs:subClassOf :Context.;+
+08;+ prov:Agent rdfs:label "Agent" .;+
+10;+ :LLMAgent owl:disjointWith :HumanAgent .;+
+11;+ :hasSubPattern rdfs:domain :WorkflowPattern .;-
+13;+ :relatedStep owl:inverseOf :relatedStep .;+

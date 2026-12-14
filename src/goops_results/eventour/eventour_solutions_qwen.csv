@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+04;evt:GeometrySample rdfs:subClassOf evt:UrbanThing .;+
+08;skos:ConceptScheme rdfs:label "Concept scheme"@en .;+
+13;evt:hasPrimaryFamily owl:inverseOf evt:hasPrimaryFamily .;+

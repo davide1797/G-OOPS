@@ -1,0 +1,7 @@
+Pitfall;Axioms;Correct
+08;:BiologicalObject rdfs:comment "A physical objects with biological characteristics, typically that organisms can self-reproduce.";+
+11;:includesPart rdfs:domain :Situation ;-
+13;:hasInScope owl:inverseOf :hasInScope ;+
+20;:is agent involved in rdfs:comment "Agent participation.";-
+24;:nearTo rdfs:comment "Generic distance relation between any Entity(s). E.g. Rome is near to Florence, astronomy is near to physics.";-
+30;:Progetto rdfs:comment "A Plan that defines Role(s), Task(s), and a specific structure for tasks to be executed in relation to goals to be achieved, in order to achieve the main goal of the project. In other words, a project is a plan with a subgoal structure and multiple roles and tasks.";-

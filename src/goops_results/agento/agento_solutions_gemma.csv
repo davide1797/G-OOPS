@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;:Instance a owl:Class . Instance rdfs:subClassOf owl:Nothing ;-
+08;:LLMAgent rdfs:comment "An entity capable of perceiving its environment, processing information, and acting to achieve goals." .;+
+10;:LLMAgent rdfs:disjointWith :Team .;+
+11;:hasSubPattern a owl:ObjectProperty ; rdfs:comment "Indicates a sub-pattern that is part of a larger workflow pattern." .;-
+13;:interactsWith owl:inverseOf :interactsWith .;+
