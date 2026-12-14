@@ -1,0 +1,719 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://purl.org/polo#"
+     xml:base="https://purl.org/polo"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:uo="http://purl.obolibrary.org/obo/">
+
+    <owl:Ontology rdf:about="https://purl.org/polo">
+        <rdfs:label>Prebiotic Origins of Life Ontology (POLO)</rdfs:label>
+        <rdfs:comment>Ontology for experimental prebiotic chemistry. Developed as part of the EORE (Executable Online Resource of Experimental Data) project at Rensselaer Polytechnic Institute.</rdfs:comment>
+        <dc:title>Prebiotic Origins of Life Ontology (POLO)</dc:title>
+        <dc:creator>Shweta U. Narkar</dc:creator>
+        <dc:description>POLO provides a structured vocabulary for annotating and querying experimental prebiotic chemistry data, covering batch and continuous flowthrough experiment types.</dc:description>
+    </owl:Ontology>
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <!-- https://purl.org/polo#hasMetadata -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasMetadata">
+        <rdfs:domain rdf:resource="https://purl.org/polo#Experiment"/>
+        <rdfs:range rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:label>hasMetadata</rdfs:label>
+        <rdfs:comment>Links an experiment to its paper metadata provenance.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasSetup -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasSetup">
+        <rdfs:domain rdf:resource="https://purl.org/polo#Experiment"/>
+        <rdfs:range rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:label>hasSetup</rdfs:label>
+        <rdfs:comment>Links an experiment to its experimental setup.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasExperimentType -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasExperimentType">
+        <rdfs:domain rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:range rdf:resource="https://purl.org/polo#ExperimentType"/>
+        <rdfs:label>hasExperimentType</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasConditions -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasConditions">
+        <rdfs:range rdf:resource="https://purl.org/polo#Conditions"/>
+        <rdfs:label>hasConditions</rdfs:label>
+        <rdfs:comment>Links an experiment state or experiment type to its system conditions.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasPhase -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasPhase">
+        <rdfs:range rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:label>hasPhase</rdfs:label>
+        <rdfs:comment>Links an experiment state or flowthrough component to one of its phases (gas, liquid, solid).</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasUnit -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasUnit">
+        <rdfs:domain rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/UO_0000000"/>
+        <rdfs:label>hasUnit</rdfs:label>
+        <rdfs:comment>Links a phase to its unit of measurement. Range is aligned with the Units Ontology (UO) top-level unit class (UO:0000000). Full unit annotation planned for a future release.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasMeasurement -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasMeasurement">
+        <rdfs:domain rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:range rdf:resource="https://purl.org/polo#MethodOfMeasurement"/>
+        <rdfs:label>hasMeasurement</rdfs:label>
+        <rdfs:comment>Links a phase to its method of measurement.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!-- https://purl.org/polo#hasState -->
+    <owl:ObjectProperty rdf:about="https://purl.org/polo#hasState">
+        <rdfs:domain rdf:resource="https://purl.org/polo#Batch"/>
+        <rdfs:range rdf:resource="https://purl.org/polo#ExperimentState"/>
+        <rdfs:label>hasState</rdfs:label>
+        <rdfs:comment>Links a batch experiment to its initial or final state.</rdfs:comment>
+    </owl:ObjectProperty>
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <!-- Paper Metadata Data Properties -->
+
+    <!-- https://purl.org/polo#paperTitle -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#paperTitle">
+        <rdfs:domain rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>paperTitle</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#paperAuthor -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#paperAuthor">
+        <rdfs:domain rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>paperAuthor</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#paperDoi -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#paperDoi">
+        <rdfs:domain rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>paperDoi</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#paperYear -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#paperYear">
+        <rdfs:domain rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>paperYear</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#paperJournal -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#paperJournal">
+        <rdfs:domain rdf:resource="https://purl.org/polo#PaperMetadata"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>paperJournal</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- Experiment Setup Data Properties -->
+
+    <!-- https://purl.org/polo#systemType -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#systemType">
+        <rdfs:domain rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>systemType</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#durationHrs -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#durationHrs">
+        <rdfs:domain rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>durationHrs</rdfs:label>
+        <rdfs:comment>Duration of the experiment in hours.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#replicatesCount -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#replicatesCount">
+        <rdfs:domain rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>replicatesCount</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#unknownReplicatesCount -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#unknownReplicatesCount">
+        <rdfs:domain rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>unknownReplicatesCount</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#containerMaterial -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#containerMaterial">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LoadingConditions"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>containerMaterial</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- Conditions Data Properties -->
+
+    <!-- https://purl.org/polo#pressure -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#pressure">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>pressure</rdfs:label>
+        <rdfs:comment>System pressure in bars.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#temperature -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#temperature">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>temperature</rdfs:label>
+        <rdfs:comment>System temperature in Celsius.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#volume -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#volume">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>volume</rdfs:label>
+        <rdfs:comment>System volume in millilitres.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#isRoomTemperature -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#isRoomTemperature">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>isRoomTemperature</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#isIsobaric -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#isIsobaric">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>isIsobaric</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#isIsothermal -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#isIsothermal">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>isIsothermal</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#isIsochoric -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#isIsochoric">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>isIsochoric</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- Gas Phase Data Properties -->
+
+    <!-- https://purl.org/polo#gasName -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#gasName">
+        <rdfs:domain rdf:resource="https://purl.org/polo#GasPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>gasName</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#gasConcentration -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#gasConcentration">
+        <rdfs:domain rdf:resource="https://purl.org/polo#GasPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>gasConcentration</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#ambientAtmosphere -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#ambientAtmosphere">
+        <rdfs:domain rdf:resource="https://purl.org/polo#GasPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>ambientAtmosphere</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#gasIsMeasured -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#gasIsMeasured">
+        <rdfs:domain rdf:resource="https://purl.org/polo#GasPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>gasIsMeasured</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- Liquid Phase Data Properties -->
+
+    <!-- https://purl.org/polo#solventName -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solventName">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>solventName</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#solventType -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solventType">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>solventType</rdfs:label>
+        <rdfs:comment>Type of solvent e.g. organic or inorganic.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#soluteName -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#soluteName">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>soluteName</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#soluteConcentration -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#soluteConcentration">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>soluteConcentration</rdfs:label>
+        <rdfs:comment>Solute concentration in mM/L.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#soluteConcentrationUnknown -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#soluteConcentrationUnknown">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>soluteConcentrationUnknown</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#isPolymer -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#isPolymer">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>isPolymer</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#polymerLength -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#polymerLength">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>polymerLength</rdfs:label>
+        <rdfs:comment>Maximum or average polymer length observed.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#polymerLengthUnknown -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#polymerLengthUnknown">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>polymerLengthUnknown</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#noOfUniqueMonomers -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#noOfUniqueMonomers">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>noOfUniqueMonomers</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#monomerName -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#monomerName">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>monomerName</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#freqOfMonomer -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#freqOfMonomer">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>freqOfMonomer</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#liquidIsMeasured -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#liquidIsMeasured">
+        <rdfs:domain rdf:resource="https://purl.org/polo#LiquidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>liquidIsMeasured</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- Solid Phase Data Properties -->
+
+    <!-- https://purl.org/polo#solidName -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solidName">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>solidName</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#solidMass -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solidMass">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>solidMass</rdfs:label>
+        <rdfs:comment>Solid mass in milligrams.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#solidType -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solidType">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>solidType</rdfs:label>
+        <rdfs:comment>Type of solid e.g. mineral, amorphous, rock, other.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#solidIsMeasured -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#solidIsMeasured">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>solidIsMeasured</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#formOfAmorphSolid -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#formOfAmorphSolid">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>formOfAmorphSolid</rdfs:label>
+        <rdfs:comment>Form of amorphous solid e.g. chunk or powder.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#maxGrainSize -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#maxGrainSize">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>maxGrainSize</rdfs:label>
+        <rdfs:comment>Maximum grain size in micrometres.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#minGrainSize -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#minGrainSize">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>minGrainSize</rdfs:label>
+        <rdfs:comment>Minimum grain size in micrometres.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!-- https://purl.org/polo#particleSizeUnknown -->
+    <owl:DatatypeProperty rdf:about="https://purl.org/polo#particleSizeUnknown">
+        <rdfs:domain rdf:resource="https://purl.org/polo#SolidPhase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>particleSizeUnknown</rdfs:label>
+    </owl:DatatypeProperty>
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <!-- Top level class -->
+
+    <!-- https://purl.org/polo#Experiment -->
+    <owl:Class rdf:about="https://purl.org/polo#Experiment">
+        <rdfs:label>Experiment</rdfs:label>
+        <rdfs:comment>The top-level class representing a prebiotic chemistry experiment reported in a scientific paper.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasMetadata"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#PaperMetadata"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasSetup"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- Paper Metadata -->
+
+    <!-- https://purl.org/polo#PaperMetadata -->
+    <owl:Class rdf:about="https://purl.org/polo#PaperMetadata">
+        <rdfs:label>PaperMetadata</rdfs:label>
+        <rdfs:comment>Provenance information about the scientific paper in which the experiment was reported.</rdfs:comment>
+    </owl:Class>
+
+
+    <!-- Experiment Setup -->
+
+    <!-- https://purl.org/polo#ExperimentSetup -->
+    <owl:Class rdf:about="https://purl.org/polo#ExperimentSetup">
+        <rdfs:label>ExperimentSetup</rdfs:label>
+        <rdfs:comment>Describes the experimental setup parameters for a given experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#ExperimentType -->
+    <owl:Class rdf:about="https://purl.org/polo#ExperimentType">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#ExperimentSetup"/>
+        <rdfs:label>ExperimentType</rdfs:label>
+        <rdfs:comment>The type of prebiotic chemistry experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#Batch -->
+    <owl:Class rdf:about="https://purl.org/polo#Batch">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#ExperimentType"/>
+        <rdfs:label>Batch</rdfs:label>
+        <rdfs:comment>A batch experiment where a measured amount of chemical compositions interact over a fixed duration with no additions during the process.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasConditions"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LoadingConditions"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasState"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#InitialState"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasState"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#FinalState"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#Flowthrough -->
+    <owl:Class rdf:about="https://purl.org/polo#Flowthrough">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#ExperimentType"/>
+        <rdfs:label>Flowthrough</rdfs:label>
+        <rdfs:comment>A continuous flowthrough experiment.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#GasPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#SolidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- https://purl.org/polo#ExperimentState -->
+    <owl:Class rdf:about="https://purl.org/polo#ExperimentState">
+        <rdfs:label>ExperimentState</rdfs:label>
+        <rdfs:comment>A state of a batch experiment, either initial or final.</rdfs:comment>
+    </owl:Class>
+
+
+    <!-- Batch substates -->
+
+    <!-- https://purl.org/polo#InitialState -->
+    <owl:Class rdf:about="https://purl.org/polo#InitialState">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#ExperimentState"/>
+        <rdfs:label>InitialState</rdfs:label>
+        <rdfs:comment>The initial state of a batch experiment before conditions are applied.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasConditions"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#InitialSystemConditions"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#GasPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#SolidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#FinalState -->
+    <owl:Class rdf:about="https://purl.org/polo#FinalState">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#ExperimentState"/>
+        <rdfs:label>FinalState</rdfs:label>
+        <rdfs:comment>The final state of a batch experiment after conditions have been applied.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasConditions"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#FinalSystemConditions"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#GasPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#SolidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- Flowthrough substates -->
+
+    <!-- https://purl.org/polo#Stationary -->
+    <owl:Class rdf:about="https://purl.org/polo#Stationary">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Flowthrough"/>
+        <rdfs:label>Stationary</rdfs:label>
+        <rdfs:comment>The stationary component of a flowthrough experiment.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#SolidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#Continuous -->
+    <owl:Class rdf:about="https://purl.org/polo#Continuous">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Flowthrough"/>
+        <rdfs:label>Continuous</rdfs:label>
+        <rdfs:comment>The continuous component of a flowthrough experiment where fluid passes through the stationary stage.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#GasPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#Analysis -->
+    <owl:Class rdf:about="https://purl.org/polo#Analysis">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Flowthrough"/>
+        <rdfs:label>Analysis</rdfs:label>
+        <rdfs:comment>The analysis component of a flowthrough experiment.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#GasPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#LiquidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://purl.org/polo#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/polo#SolidPhase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+
+    <!-- Conditions -->
+
+    <!-- https://purl.org/polo#Conditions -->
+    <owl:Class rdf:about="https://purl.org/polo#Conditions">
+        <rdfs:label>Conditions</rdfs:label>
+        <rdfs:comment>System conditions for an experiment at a given state.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#LoadingConditions -->
+    <owl:Class rdf:about="https://purl.org/polo#LoadingConditions">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Conditions"/>
+        <rdfs:label>LoadingConditions</rdfs:label>
+        <rdfs:comment>Conditions at the loading stage of a batch experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#InitialSystemConditions -->
+    <owl:Class rdf:about="https://purl.org/polo#InitialSystemConditions">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Conditions"/>
+        <rdfs:label>InitialSystemConditions</rdfs:label>
+        <rdfs:comment>System conditions recorded at the initial state of a batch experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#FinalSystemConditions -->
+    <owl:Class rdf:about="https://purl.org/polo#FinalSystemConditions">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Conditions"/>
+        <rdfs:label>FinalSystemConditions</rdfs:label>
+        <rdfs:comment>System conditions recorded at the final state of a batch experiment.</rdfs:comment>
+    </owl:Class>
+
+
+    <!-- Phases -->
+
+    <!-- https://purl.org/polo#Phases -->
+    <owl:Class rdf:about="https://purl.org/polo#Phases">
+        <rdfs:label>Phases</rdfs:label>
+        <rdfs:comment>The phases of matter present in an experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#GasPhase -->
+    <owl:Class rdf:about="https://purl.org/polo#GasPhase">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:label>GasPhase</rdfs:label>
+        <rdfs:comment>The gas phase component of an experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#LiquidPhase -->
+    <owl:Class rdf:about="https://purl.org/polo#LiquidPhase">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:label>LiquidPhase</rdfs:label>
+        <rdfs:comment>The liquid phase component of an experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#SolidPhase -->
+    <owl:Class rdf:about="https://purl.org/polo#SolidPhase">
+        <rdfs:subClassOf rdf:resource="https://purl.org/polo#Phases"/>
+        <rdfs:label>SolidPhase</rdfs:label>
+        <rdfs:comment>The solid phase component of an experiment.</rdfs:comment>
+    </owl:Class>
+
+    <!-- https://purl.org/polo#MethodOfMeasurement -->
+    <owl:Class rdf:about="https://purl.org/polo#MethodOfMeasurement">
+        <rdfs:label>MethodOfMeasurement</rdfs:label>
+        <rdfs:comment>The analytical instrument or technique used to measure a phase in an experiment, e.g. MALDI-TOF, UV-VIS, HPLC.</rdfs:comment>
+    </owl:Class>
+
+</rdf:RDF>

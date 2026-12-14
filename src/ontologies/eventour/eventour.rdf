@@ -1,0 +1,1386 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://eventour.unimib.it/EventourOntology#"
+     xml:base="http://eventour.unimib.it/EventourOntology"
+     xmlns:dct="http://purl.org/dc/terms/"
+     xmlns:evt="http://eventour.unimib.it/"
+     xmlns:geo="http://www.opengis.net/ont/geosparql#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+    <owl:Ontology rdf:about="http://eventour.unimib.it/EventourOntology">
+        <dct:description xml:lang="en">Ontology for the Eventour multi-layer urban knowledge graph, covering municipal urban infrastructure, mobility and service layers, and a role-based semantic place layer.</dct:description>
+        <rdfs:label xml:lang="en">Eventour ontology</rdfs:label>
+        <owl:versionInfo>2026-05-03</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#hasTopConcept -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#hasTopConcept"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#inScheme -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#inScheme"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#topConceptOf -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#topConceptOf"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://eventour.unimib.it/hasCurationLabel -->
+
+    <owl:ObjectProperty rdf:about="http://eventour.unimib.it/hasCurationLabel">
+        <rdfs:domain rdf:resource="http://eventour.unimib.it/Place"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Stores the normalized curation label assigned during semantic place curation.</rdfs:comment>
+        <rdfs:label xml:lang="en">has curation label</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://eventour.unimib.it/hasEventourCategory -->
+
+    <owl:ObjectProperty rdf:about="http://eventour.unimib.it/hasEventourCategory">
+        <rdfs:domain rdf:resource="http://eventour.unimib.it/Place"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Associates a primary or secondary place with a semantic Eventour category.</rdfs:comment>
+        <rdfs:label xml:lang="en">has Eventour category</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://eventour.unimib.it/hasEventourRole -->
+
+    <owl:ObjectProperty rdf:about="http://eventour.unimib.it/hasEventourRole">
+        <rdfs:domain rdf:resource="http://eventour.unimib.it/Place"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Associates a semantic place with its application role in Eventour.</rdfs:comment>
+        <rdfs:label xml:lang="en">has Eventour role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://eventour.unimib.it/hasPrimaryFamily -->
+
+    <owl:ObjectProperty rdf:about="http://eventour.unimib.it/hasPrimaryFamily">
+        <rdfs:domain rdf:resource="http://eventour.unimib.it/UrbanEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+        <rdfs:comment xml:lang="en">Links an entity to its broad Eventour family.</rdfs:comment>
+        <rdfs:label xml:lang="en">has primary family</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://eventour.unimib.it/hasSecondaryFamily -->
+
+    <owl:ObjectProperty rdf:about="http://eventour.unimib.it/hasSecondaryFamily">
+        <rdfs:domain rdf:resource="http://eventour.unimib.it/UrbanEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+        <rdfs:comment xml:lang="en">Links an entity to an additional Eventour family when applicable.</rdfs:comment>
+        <rdfs:label xml:lang="en">has secondary family</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://eventour.unimib.it/AdministrativeArea -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/AdministrativeArea">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:label xml:lang="en">Administrative area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Bench -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Bench">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/StreetFurniture"/>
+        <rdfs:label xml:lang="en">Bench</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/BicycleParkingArea -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/BicycleParkingArea">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:label xml:lang="en">Bicycle parking area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/BikeSharingStation -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/BikeSharingStation">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Bike-sharing station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/DrinkingFountain -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/DrinkingFountain">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Drinking fountain</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/EVChargingStation -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/EVChargingStation">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">EV charging station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Facility -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Facility">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/PhysicalAsset"/>
+        <rdfs:label xml:lang="en">Facility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/GeometrySample -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/GeometrySample">
+        <rdfs:label xml:lang="en">Geometry sample</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/HistoricShop -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/HistoricShop">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:label xml:lang="en">Historic shop</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Infrastructure -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Infrastructure">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/PhysicalAsset"/>
+        <rdfs:label xml:lang="en">Infrastructure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/InterchangeParkingFacility -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/InterchangeParkingFacility">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ParkingFacility"/>
+        <rdfs:label xml:lang="en">Interchange parking facility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/MetroStation -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/MetroStation">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Stop"/>
+        <rdfs:label xml:lang="en">Metro station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Municipality -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Municipality">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/AdministrativeArea"/>
+        <rdfs:label xml:lang="en">Municipality</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/NILArea -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/NILArea">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/AdministrativeArea"/>
+        <rdfs:label xml:lang="en">Nucleo di Identità Locale area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/ParkingFacility -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/ParkingFacility">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Parking facility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/PhysicalAsset -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/PhysicalAsset">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:label xml:lang="en">Physical asset</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/PicnicTable -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/PicnicTable">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/StreetFurniture"/>
+        <rdfs:label xml:lang="en">Picnic table</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Place -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Place">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanPlace"/>
+        <rdfs:comment xml:lang="en">Geolocated place entity in the Eventour semantic place layer.</rdfs:comment>
+        <rdfs:label xml:lang="en">Place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Project -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Project">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:label xml:lang="en">Project</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/PublicToilet -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/PublicToilet">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Public toilet</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/RoutePattern -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/RoutePattern">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/TransportEntity"/>
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:label xml:lang="en">Route pattern</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Service -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Service">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:label xml:lang="en">Service</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/ServiceAccessPoint -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/ServiceAccessPoint">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:label xml:lang="en">Service access point</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/ServicePattern -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/ServicePattern">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/TransportEntity"/>
+        <rdfs:label xml:lang="en">Service pattern</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/SourceRecord -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/SourceRecord">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:label xml:lang="en">Source record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Stop -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Stop">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Facility"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Transit stop</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/StopInRoute -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/StopInRoute">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/TransportEntity"/>
+        <rdfs:label xml:lang="en">Stop in route</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Street -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Street">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:label xml:lang="en">Street</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/StreetFurniture -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/StreetFurniture">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/PhysicalAsset"/>
+        <rdfs:label xml:lang="en">Street furniture</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/TimetableSummary -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/TimetableSummary">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/TransportEntity"/>
+        <rdfs:label xml:lang="en">Timetable summary</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/TransitLine -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/TransitLine">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/TransportEntity"/>
+        <rdfs:label xml:lang="en">Transit line</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/TransportEntity -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/TransportEntity">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanThing"/>
+        <rdfs:label xml:lang="en">Transport entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/Tree -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/Tree">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/PhysicalAsset"/>
+        <rdfs:label xml:lang="en">Tree</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/UrbanEntity -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/UrbanEntity">
+        <rdfs:comment xml:lang="en">Top-level class for entities represented in an Eventour city knowledge graph.</rdfs:comment>
+        <rdfs:label xml:lang="en">Urban entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/UrbanPlace -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/UrbanPlace">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanEntity"/>
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:label xml:lang="en">Urban place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/UrbanThing -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/UrbanThing">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/UrbanEntity"/>
+        <rdfs:label xml:lang="en">Urban thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://eventour.unimib.it/WiFiAccessPoint -->
+
+    <owl:Class rdf:about="http://eventour.unimib.it/WiFiAccessPoint">
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="http://eventour.unimib.it/ServiceAccessPoint"/>
+        <rdfs:label xml:lang="en">Wi-Fi access point</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.opengis.net/ont/geosparql#Feature -->
+
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Feature"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#Class -->
+
+    <owl:Class rdf:about="http://www.w3.org/2002/07/owl#Class"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Concept -->
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#ConceptScheme -->
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Entity -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Entity"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://eventour.unimib.it/CurationLabelScheme -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/CurationLabelScheme">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/curation-label/context-entity"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/curation-label/primary-poi"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/curation-label/secondary-poi"/>
+        <skos:prefLabel xml:lang="en">Eventour curation label scheme</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/EventourCategoryScheme -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/EventourCategoryScheme">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/archaeological-ancient-site"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/cemetery-funerary-heritage"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/district-streetscape"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/gallery-art-space"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/historic-architecture"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/monument-memorial"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/museum-collection"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/park-garden-nature"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/performing-arts-entertainment"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/public-art"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/religious-heritage"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/science-education-attraction"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/special-interest-attraction"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/category/urban-landmark"/>
+        <skos:prefLabel xml:lang="en">Eventour category scheme</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/EventourRoleScheme -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/EventourRoleScheme">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/role/context-entity"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/role/primary-poi"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/role/secondary-poi"/>
+        <skos:prefLabel xml:lang="en">Eventour role scheme</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/archaeological-ancient-site -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/archaeological-ancient-site">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>archaeological ancient site</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/cemetery-funerary-heritage -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/cemetery-funerary-heritage">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>cemetery funerary heritage</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/district-streetscape -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/district-streetscape">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>district streetscape</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/gallery-art-space -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/gallery-art-space">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>gallery art space</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/historic-architecture -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/historic-architecture">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>historic architecture</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/monument-memorial -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/monument-memorial">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>monument memorial</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/museum-collection -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/museum-collection">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>museum collection</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/park-garden-nature -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/park-garden-nature">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>park garden nature</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/performing-arts-entertainment -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/performing-arts-entertainment">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>performing arts entertainment</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/public-art -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/public-art">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>public art</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/religious-heritage -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/religious-heritage">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>religious heritage</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/science-education-attraction -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/science-education-attraction">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>science education attraction</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/special-interest-attraction -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/special-interest-attraction">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>special interest attraction</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/category/urban-landmark -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/category/urban-landmark">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+        <skos:prefLabel>urban landmark</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourCategoryScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/curation-label/context-entity -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/curation-label/context-entity">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+        <skos:prefLabel xml:lang="en">Context Entity</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/curation-label/primary-poi -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/curation-label/primary-poi">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+        <skos:prefLabel xml:lang="en">Primary POI</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/curation-label/secondary-poi -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/curation-label/secondary-poi">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+        <skos:prefLabel xml:lang="en">Secondary POI</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/CurationLabelScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/role/context-entity -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/role/context-entity">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:definition xml:lang="en">Geolocated entity that provides semantic background for the urban knowledge graph but is not treated as a candidate destination or redistribution anchor.</skos:definition>
+        <skos:definition xml:lang="en">Geolocated entity that provides urban context but is not treated as a candidate destination or redistribution anchor.</skos:definition>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+        <skos:prefLabel xml:lang="en">Context Entity</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/role/primary-poi -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/role/primary-poi">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:definition xml:lang="en">Culturally or historically salient urban place that can act as a destination anchor for itinerary generation, cultural promotion, and event-tourism applications.</skos:definition>
+        <skos:definition xml:lang="en">Culturally or historically salient urban place usable as a destination anchor.</skos:definition>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+        <skos:prefLabel xml:lang="en">Primary POI</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/role/secondary-poi -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/role/secondary-poi">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:definition xml:lang="en">Non-primary geolocated urban place candidate that can support operational tasks such as crowd redistribution, alternative routing, local discovery, or post-event staggering.</skos:definition>
+        <skos:definition xml:lang="en">Non-primary geolocated urban place candidate usable for operational tasks such as crowd redistribution or alternative routing.</skos:definition>
+        <skos:inScheme rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+        <skos:prefLabel xml:lang="en">Secondary POI</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="http://eventour.unimib.it/EventourRoleScheme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/charging-infrastructure -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/charging-infrastructure">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Charging infrastructure concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/charging-infrastructure/ac-normal"/>
+        <skos:prefLabel xml:lang="en">Charging infrastructure values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/charging-typology -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/charging-typology">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Charging typology concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/charging-typology/f"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/charging-typology/n"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/charging-typology/q"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/charging-typology/qn"/>
+        <skos:prefLabel xml:lang="en">Charging typology values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/commercial-category -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/commercial-category">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Commercial category concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/commercial-category/ristorante"/>
+        <skos:prefLabel xml:lang="en">Commercial category values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/dataset-theme -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/dataset-theme">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Dataset theme concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/administrative-boundary"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/commerce-heritage"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/green-urban-furniture"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/mobility"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/parking-energy"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/dataset-theme/public-service"/>
+        <skos:prefLabel xml:lang="en">Dataset themes</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/day-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/day-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Transit day type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/day-type/holiday"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/day-type/saturday"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/day-type/working-day"/>
+        <skos:prefLabel xml:lang="en">Transit day type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/facility-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/facility-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Facility type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/facility-type/mobile"/>
+        <skos:prefLabel xml:lang="en">Facility type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/implementation-status -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/implementation-status">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Implementation status concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/implementation-status/revamping"/>
+        <skos:prefLabel xml:lang="en">Implementation status values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/parking-facility-category -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/parking-facility-category">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Parking facility category concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/parking-facility-category/interchange"/>
+        <skos:prefLabel xml:lang="en">Parking facility category values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/parking-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/parking-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Parking type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/parking-type/residenti-pubblici"/>
+        <skos:prefLabel xml:lang="en">Parking type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/placement-context -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/placement-context">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Placement context concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/placement-context/area-verde-giardino-parco"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/placement-context/carreggiata"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/placement-context/marciapiede"/>
+        <skos:prefLabel xml:lang="en">Placement context values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/rack-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/rack-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Rack/manufatto type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/rack-type/verona-ambrogio"/>
+        <skos:prefLabel xml:lang="en">Rack/manufatto type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/route-direction -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/route-direction">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Route direction concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/route-direction/ascending"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/route-direction/descending"/>
+        <skos:prefLabel xml:lang="en">Route direction values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/route-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/route-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Route type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/route-type/canonical"/>
+        <skos:prefLabel xml:lang="en">Route type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/station-layout -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/station-layout">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Station layout concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/station-layout/monofacciale"/>
+        <skos:prefLabel xml:lang="en">Station layout values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/status -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/status">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Status concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/status/active"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/status/existing"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/status/vigente"/>
+        <skos:prefLabel xml:lang="en">Status values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/transport-mode -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/transport-mode">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Transport mode concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/transport-mode/bus"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/transport-mode/metro"/>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/transport-mode/tram"/>
+        <skos:prefLabel xml:lang="en">Transport mode values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/urban-belt -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/urban-belt">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Urban belt concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/urban-belt/extra-filoviaria"/>
+        <skos:prefLabel xml:lang="en">Urban belt values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://eventour.unimib.it/scheme/vehicle-type -->
+
+    <owl:NamedIndividual rdf:about="http://eventour.unimib.it/scheme/vehicle-type">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <rdfs:label xml:lang="en">Vehicle type concept scheme</rdfs:label>
+        <skos:hasTopConcept rdf:resource="http://eventour.unimib.it/vehicle-type/velocipedi"/>
+        <skos:prefLabel xml:lang="en">Vehicle type values</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://eventour.unimib.it/additionalInfo">
+        <rdfs:label xml:lang="en">additional information</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/areaCode">
+        <rdfs:label xml:lang="en">area code</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/areaIdentifier">
+        <rdfs:label xml:lang="en">area identifier</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/assetDescription">
+        <rdfs:label xml:lang="en">asset description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/availability">
+        <rdfs:label xml:lang="en">availability</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/availabilityDescription">
+        <rdfs:label xml:lang="en">availability description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/capacityDescription">
+        <rdfs:label xml:lang="en">capacity description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/chargingTypology">
+        <rdfs:label xml:lang="en">charging typology</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/commercialCategory">
+        <rdfs:label xml:lang="en">commercial category</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/conversionRuleNote">
+        <rdfs:label xml:lang="en">conversion rule note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/crownDiameter">
+        <rdfs:label xml:lang="en">crown diameter</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/crownDiameterM">
+        <rdfs:label xml:lang="en">crown diameter in meters</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/dailyTrips">
+        <rdfs:label xml:lang="en">daily trips</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/dayType">
+        <rdfs:label xml:lang="en">day type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/derivedRelationNote">
+        <rdfs:label xml:lang="en">derived relation note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/derivedValueNote">
+        <rdfs:label xml:lang="en">derived value note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/endTime">
+        <rdfs:label xml:lang="en">end time</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/establishedYear">
+        <rdfs:label xml:lang="en">established year</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/eveningTrips">
+        <rdfs:label xml:lang="en">evening trips</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/facilityCategory">
+        <rdfs:label xml:lang="en">facility category</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/facilityType">
+        <rdfs:label xml:lang="en">facility type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/featureCount">
+        <rdfs:label xml:lang="en">feature count</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/forRoutePattern">
+        <rdfs:label xml:lang="en">for route pattern</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/forTransitLine">
+        <rdfs:label xml:lang="en">for transit line</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/genus">
+        <rdfs:label xml:lang="en">genus</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/geometryAvailabilityNote">
+        <rdfs:label xml:lang="en">geometry availability note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/geometryCoordinatesSample">
+        <rdfs:label xml:lang="en">geometry coordinates sample</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/geometryType">
+        <rdfs:label xml:lang="en">geometry type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/hasGeometrySample">
+        <rdfs:label xml:lang="en">has geometry sample</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/hasStopInRoute">
+        <rdfs:label xml:lang="en">has stop in route</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/hasTimetableSummary">
+        <rdfs:label xml:lang="en">has timetable summary</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/heightM">
+        <rdfs:label xml:lang="en">height in meters</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/implementationStatus">
+        <rdfs:label xml:lang="en">implementation status</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/inMunicipality">
+        <rdfs:label xml:lang="en">in municipality</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/inNIL">
+        <rdfs:label xml:lang="en">in NIL area</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/inSubNIL">
+        <rdfs:label xml:lang="en">in sub-NIL area</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/inferredNILIdentifier">
+        <rdfs:label xml:lang="en">inferred NIL identifier</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/inferredNILName">
+        <rdfs:label xml:lang="en">inferred NIL name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/infrastructureType">
+        <rdfs:label xml:lang="en">infrastructure type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/installationDate">
+        <rdfs:label xml:lang="en">installation date</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/installationYear">
+        <rdfs:label xml:lang="en">installation year</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/interchangeInformation">
+        <rdfs:label xml:lang="en">interchange information</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/interchangesWithLine">
+        <rdfs:label xml:lang="en">interchanges with line</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/lineNumber">
+        <rdfs:label xml:lang="en">line number</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/lineOfRoute">
+        <rdfs:label xml:lang="en">line of route</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/locality">
+        <rdfs:label xml:lang="en">locality</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/locatedOnStreet">
+        <rdfs:label xml:lang="en">located on street</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/locationDescription">
+        <rdfs:label xml:lang="en">location description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/metadataCompletionNote">
+        <rdfs:label xml:lang="en">metadata completion note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/municipalityName">
+        <rdfs:label xml:lang="en">municipality name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/nilInferenceMethod">
+        <rdfs:label xml:lang="en">NIL inference method</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/nilName">
+        <rdfs:label xml:lang="en">NIL name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfBikeStalls">
+        <rdfs:label xml:lang="en">number of bike stalls</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfChargingColumns">
+        <rdfs:label xml:lang="en">number of charging columns</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfChargingPoints">
+        <rdfs:label xml:lang="en">number of charging points</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfDocks">
+        <rdfs:label xml:lang="en">number of docks</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfStops">
+        <rdfs:label xml:lang="en">number of stops</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/numberOfStructures">
+        <rdfs:label xml:lang="en">number of structures</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/offPeakTrips">
+        <rdfs:label xml:lang="en">off-peak trips</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/ordinance">
+        <rdfs:label xml:lang="en">ordinance</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/ordinanceReference">
+        <rdfs:label xml:lang="en">ordinance reference</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/originalDownloadURLToBeAdded">
+        <rdfs:label xml:lang="en">original download URL to be added</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/originalFileName">
+        <rdfs:label xml:lang="en">original file name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/parkingAreaIdentifier">
+        <rdfs:label xml:lang="en">parking area identifier</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/parkingAreaName">
+        <rdfs:label xml:lang="en">parking area name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/parkingSpaces">
+        <rdfs:label xml:lang="en">parking spaces</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/parkingType">
+        <rdfs:label xml:lang="en">parking type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/partOfProject">
+        <rdfs:label xml:lang="en">part of project</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/peakTrips">
+        <rdfs:label xml:lang="en">peak trips</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/permittedVehicleType">
+        <rdfs:label xml:lang="en">permitted vehicle type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/placementContext">
+        <rdfs:label xml:lang="en">placement context</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/providesAccessTo">
+        <rdfs:label xml:lang="en">provides access to service</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/rackType">
+        <rdfs:label xml:lang="en">rack type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/responsibleOrganization">
+        <rdfs:label xml:lang="en">responsible organization</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/routeDirection">
+        <rdfs:label xml:lang="en">route direction</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/routeLengthKm">
+        <rdfs:label xml:lang="en">route length in km</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/routeType">
+        <rdfs:label xml:lang="en">route type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sequenceNumber">
+        <rdfs:label xml:lang="en">sequence number</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/servedByLine">
+        <rdfs:label xml:lang="en">served by line</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/serviceCode">
+        <rdfs:label xml:lang="en">service code</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/servicePattern">
+        <rdfs:label xml:lang="en">service pattern</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/shapeArea">
+        <rdfs:label xml:lang="en">shape area</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/shapeLength">
+        <rdfs:label xml:lang="en">shape length</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceChargingTypologyCode">
+        <rdfs:label xml:lang="en">source charging typology code</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceClassificationCode">
+        <rdfs:label xml:lang="en">source classification code</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceIdentifierField">
+        <rdfs:label xml:lang="en">source identifier field</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceIdentifierValue">
+        <rdfs:label xml:lang="en">source identifier value</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceLineCodes">
+        <rdfs:label xml:lang="en">source line codes</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceMultiValue">
+        <rdfs:label xml:lang="en">source multi-value field</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceNote">
+        <rdfs:label xml:lang="en">source note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceObjectId">
+        <rdfs:label xml:lang="en">source object identifier</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceProvidedArea">
+        <rdfs:label xml:lang="en">source-provided area</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceProvidedLength">
+        <rdfs:label xml:lang="en">source-provided length</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceResponsibleOrganizationRole">
+        <rdfs:label xml:lang="en">source responsible organization role</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/sourceVehicleTypeText">
+        <rdfs:label xml:lang="en">source vehicle type text</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/species">
+        <rdfs:label xml:lang="en">species</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/stallsPerStructure">
+        <rdfs:label xml:lang="en">stalls per structure</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/startTime">
+        <rdfs:label xml:lang="en">start time</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/stationLayoutType">
+        <rdfs:label xml:lang="en">station layout type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/stationNumber">
+        <rdfs:label xml:lang="en">station number</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/status">
+        <rdfs:label xml:lang="en">status</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/stop">
+        <rdfs:label xml:lang="en">stop</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/streetFurnitureType">
+        <rdfs:label xml:lang="en">street furniture type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/streetIdentifier">
+        <rdfs:label xml:lang="en">street identifier</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/streetName">
+        <rdfs:label xml:lang="en">street name</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/streetType">
+        <rdfs:label xml:lang="en">street type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/toiletType">
+        <rdfs:label xml:lang="en">toilet type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/transportMode">
+        <rdfs:label xml:lang="en">transport mode</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/trunkDiameter">
+        <rdfs:label xml:lang="en">trunk diameter</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/trunkDiameterCm">
+        <rdfs:label xml:lang="en">trunk diameter in centimeters</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/urbanBelt">
+        <rdfs:label xml:lang="en">urban belt</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/uriPatternNote">
+        <rdfs:label xml:lang="en">URI pattern note</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/validFrom">
+        <rdfs:label xml:lang="en">valid from</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/validTo">
+        <rdfs:label xml:lang="en">valid to</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/validUntilDescription">
+        <rdfs:label xml:lang="en">valid until description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/variety">
+        <rdfs:label xml:lang="en">variety</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/vehicleType">
+        <rdfs:label xml:lang="en">vehicle type</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://eventour.unimib.it/year">
+        <rdfs:label xml:lang="en">year</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

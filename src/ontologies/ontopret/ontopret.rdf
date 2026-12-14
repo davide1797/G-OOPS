@@ -1,0 +1,576 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#"
+     xml:base="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:opla-sd="http://ontologydesignpatterns.org/opla-sd#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://ontologydesignpatterns.org/opla-sd#entityPosition -->
+
+    <owl:AnnotationProperty rdf:about="http://ontologydesignpatterns.org/opla-sd#entityPosition"/>
+    
+
+
+    <!-- http://ontologydesignpatterns.org/opla-sd#entityPositionX -->
+
+    <owl:AnnotationProperty rdf:about="http://ontologydesignpatterns.org/opla-sd#entityPositionX"/>
+    
+
+
+    <!-- http://ontologydesignpatterns.org/opla-sd#entityPositionY -->
+
+    <owl:AnnotationProperty rdf:about="http://ontologydesignpatterns.org/opla-sd#entityPositionY"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#contextualizes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#contextualizes"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#determines -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#determines"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#encapsulates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#encapsulates"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#exhibits -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#exhibits"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasGoal -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasGoal"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasNextStep -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasNextStep"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasPreviousStep -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasPreviousStep"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasSubGoal -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasSubGoal"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#informs -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#informs"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#interprets -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#interprets"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#performsRole -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#performsRole"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#providesRole -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#providesRole"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#scopedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#scopedBy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#sets -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#sets"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Actor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Actor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Agent"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">419.745619716662</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">149.58810185534696</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Agent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Agent">
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">629.8291075017556</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.21937791639374</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#AssemblerRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#AssemblerRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">182.67415902980363</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">8.778486104506339</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#informs"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">300.1542250814398</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">259.7994252423266</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Confirmation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Confirmation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Interpretation"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">629.8400407709096</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">380.3352999680777</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Context -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Context">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#contextualizes"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Scenario"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">590.2710966595592</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.235918090453</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Contradiction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Contradiction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Interpretation"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">610.1791104013435</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">319.6487692822138</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Deception -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Deception">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">370.03089191437914</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">329.589117472677</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Deviation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Deviation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">350.2944126814841</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">439.8511386540588</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Domain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Domain">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#encapsulates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Scenario"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#encapsulates"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Scenario"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">30.40273638339545</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">319.6613687789751</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Expectation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Expectation">
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">499.6033480468918</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">519.9856796136437</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal">
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">190.29378515795003</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">519.5455733440624</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Human -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Human">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Actor"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">350.3217333091349</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">40.46270623063168</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Interpretation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Interpretation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">540.2846159568406</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">260.19236360968574</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Machine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Machine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Actor"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">29.518794957253505</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">49.51738588055291</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#ObserverRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#ObserverRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">30.094285028049256</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">129.92034478190504</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#PlayerRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#PlayerRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">20.302278898688982</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">179.52954179383403</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#sets"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Expectation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#sets"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Expectation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">210.36825276275272</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">260.0171790800631</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Scenario -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Scenario">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasGoal"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#encapsulates"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Domain"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">110.17444615216112</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">399.6175604509477</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Task -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Task">
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">69.81643030963522</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">529.7093057857008</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Task-Oriented -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Task-Oriented">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <opla-sd:entityPosition>
+            <rdf:Description>
+                <opla-sd:entityPositionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">319.7372374414822</opla-sd:entityPositionX>
+                <opla-sd:entityPositionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">379.87635771594483</opla-sd:entityPositionY>
+                <rdfs:comment xml:lang="en">This is an entity positioning annotation generated by CoModIDE (https://comodide.com/). Removing this annotation will break rendering the CoModIDE schema diagram view.</rdfs:comment>
+            </rdf:Description>
+        </opla-sd:entityPosition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#Thing -->
+
+    <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Thing">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasGoal"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasSubGoal"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#performsRole"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#providesRole"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Role"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#contextualizes"/>
+        <owl:someValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Context"/>
+    </owl:Restriction>
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#exhibits"/>
+        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+    </owl:Restriction>
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#hasSubGoal"/>
+        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Goal"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Restriction>
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#informs"/>
+        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Behavior"/>
+    </owl:Restriction>
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#interprets"/>
+        <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Interpretation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cogan/ontologies/2025/4/untitled-ontology-88#Actor"/>
+    </owl:Restriction>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

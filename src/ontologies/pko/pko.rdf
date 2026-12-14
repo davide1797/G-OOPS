@@ -1,0 +1,1962 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/pko#"
+     xml:base="https://w3id.org/pko"
+     xmlns:mod="https://w3id.org/mod#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:pko="https://w3id.org/pko#"
+     xmlns:pro="http://purl.org/spar/pro/"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:adms="http://www.w3.org/ns/adms#"
+     xmlns:bibo="http://purl.org/ontology/bibo/"
+     xmlns:dcat="http://www.w3.org/ns/dcat#"
+     xmlns:odrl="http://www.w3.org/ns/odrl/2/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:sotw="https://w3id.org/force/sotw#"
+     xmlns:time="http://www.w3.org/2006/time#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:m4ing="http://w3id.org/nfdi4ing/metadata4ing#"
+     xmlns:pplan="http://purl.org/net/p-plan#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://w3id.org/pko">
+        <owl:versionIRI rdf:resource="https://w3id.org/pko/2.0.0"/>
+        <dcterms:contributor rdf:resource="https://orcid.org/0000-0001-5791-8427"/>
+        <dcterms:contributor rdf:resource="https://orcid.org/0000-0001-9962-7193"/>
+        <dcterms:contributor rdf:resource="https://orcid.org/0000-0002-9066-1229"/>
+        <dcterms:description>The Procedural Knowledge Ontology (PKO) addresses the Procedural Knowledge (PK) domain, and models procedures, their executions, and related resources and agents.</dcterms:description>
+        <dcterms:issued>2026-06-29</dcterms:issued>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dcterms:modified>2026-06-29</dcterms:modified>
+        <dcterms:publisher rdf:resource="https://ror.org/046bfkz44"/>
+        <dcterms:title>Procedural Knowledge Ontology (PKO)</dcterms:title>
+        <bibo:status xml:lang="en">Published Ontology</bibo:status>
+        <vann:preferredNamespacePrefix>pko</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://w3id.org/pko#</vann:preferredNamespaceUri>
+        <rdfs:label>Procedural Knowledge Ontology (PKO)</rdfs:label>
+        <owl:priorVersion rdf:resource="https://w3id.org/pko/1.0.0"/>
+        <owl:versionInfo>2.0.0</owl:versionInfo>
+        <schema:citation>Carriero, V.A., Scrocca, M., Baroni, I., Azzini, A., Celino, I. (2025). Procedural Knowledge Ontology (PKO).</schema:citation>
+        <schema:funding rdf:resource="https://doi.org/10.3030/101120323"/>
+        <mod:createdWith rdf:resource="https://chowlk.linkeddata.es/"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/ontology/bibo/status -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/ontology/bibo/status"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#label -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#priorVersion -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#priorVersion"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#versionIRI -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionIRI"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#versionInfo -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionInfo"/>
+    
+
+
+    <!-- https://schema.org/citation -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/citation"/>
+    
+
+
+    <!-- https://schema.org/funding -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/funding"/>
+    
+
+
+    <!-- https://w3id.org/mod#createdWith -->
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#createdWith"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/format -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/format">
+        <rdfs:label>format</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/references -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/references">
+        <rdfs:label>references</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/temporal -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/temporal">
+        <rdfs:label>temporal</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/net/p-plan#correspondsToStep -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/net/p-plan#correspondsToStep">
+        <rdfs:label>corresponds to step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/net/p-plan#correspondsToVariable -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/net/p-plan#correspondsToVariable">
+        <rdfs:label>corresponds to variable</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/net/p-plan#hasInputVar -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/net/p-plan#hasInputVar">
+        <rdfs:label>has input var</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/net/p-plan#hasOutputVar -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/net/p-plan#hasOutputVar">
+        <rdfs:label>has output var</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/net/p-plan#isStepOfPlan -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/net/p-plan#isStepOfPlan">
+        <rdfs:label>is step of plan</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/spar/pro/holdsRoleInTime -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/spar/pro/holdsRoleInTime">
+        <rdfs:label>holds role in time</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/spar/pro/relatesTo -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/spar/pro/relatesTo">
+        <rdfs:label>relates to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.org/spar/pro/withRole -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/spar/pro/withRole">
+        <rdfs:label>with role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/2006/time#unitType -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/2006/time#unitType">
+        <rdfs:label>unit type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/adms#status -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/adms#status">
+        <rdfs:label>status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#hasCurrentVersion -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/dcat#hasCurrentVersion">
+        <rdfs:label>has current version</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#hasVersion -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/dcat#hasVersion">
+        <rdfs:label>has version</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#isVersionOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/dcat#isVersionOf">
+        <rdfs:label>is version of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#previousVersion -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/dcat#previousVersion">
+        <rdfs:label>previous version</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/odrl/2/hasPolicy -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/odrl/2/hasPolicy">
+        <rdfs:label>has policy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#used -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/prov#used">
+        <rdfs:label>used</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#wasAssociatedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/prov#wasAssociatedWith">
+        <rdfs:label>was associated with</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#wasGeneratedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/prov#wasGeneratedBy">
+        <rdfs:label>was generated by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/force/sotw#evaluatedAction -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/force/sotw#evaluatedAction">
+        <rdfs:label>evaluated action</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/force/sotw#evaluatedTarget -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/force/sotw#evaluatedTarget">
+        <rdfs:label>evaluated target</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#addressesError -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#addressesError">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Error"/>
+        <rdfs:label>addresses error</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#assigneeRole -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#assigneeRole">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/odrl/2/Rule"/>
+        <rdfs:range rdf:resource="http://purl.org/spar/pro/Role"/>
+        <rdfs:label>assignee role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#fromStatus -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#fromStatus">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#ChangeOfStatus"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Status"/>
+        <rdfs:label>from status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#fromStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#fromStep">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Transition"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>from step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasChangeOfStatus -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasChangeOfStatus">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#ChangeOfStatus"/>
+        <rdfs:label>has change of status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasEncounteredError -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasEncounteredError">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#IssueOccurrence"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Error"/>
+        <rdfs:label>has encountered error</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasExecutedProcedure -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasExecutedProcedure">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#ProcedureExecution"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>has executed procedure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasExecutedStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasExecutedStep">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/net/p-plan#correspondsToStep"/>
+        <rdfs:domain rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>has executed step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasExpectedDuration -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasExpectedDuration">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.org/net/p-plan#Step"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Procedure"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2006/time#Duration"/>
+        <rdfs:label>has expected duration</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasExplanation -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasExplanation">
+        <rdfs:label>has explanation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasFAQCategory -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasFAQCategory">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#FrequentlyAskedQuestion"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#FAQCategory"/>
+        <rdfs:label>has f a q category</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasFAQTarget -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasFAQTarget">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#FrequentlyAskedQuestion"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#FAQTarget"/>
+        <rdfs:label>has f a q target</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasFallbackStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasFallbackStep">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>has fallback step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasFirstStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasFirstStep">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.org/net/p-plan#MultiStep"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Procedure"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>has first step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasIssueOccurrence -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasIssueOccurrence">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#IssueOccurrence"/>
+        <rdfs:label>has issue occurrence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasProcedureTarget -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasProcedureTarget">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>has procedure target</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasProcedureType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasProcedureType">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#ProcedureType"/>
+        <rdfs:label>has procedure type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasRequirement -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasRequirement">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.org/net/p-plan#Step"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Procedure"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Transition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:label>has requirement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasRequirementSatisfaction -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasRequirementSatisfaction">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pko#ProcedureExecution"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#StepExecution"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:label>has requirement satisfaction</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasRequirementSatisfactionLevel -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasRequirementSatisfactionLevel">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#RequirementSatisfaction"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#RequirementSatisfactionLevel"/>
+        <rdfs:label>has requirement satisfaction level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasRequirementType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasRequirementType">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Requirement"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#RequirementType"/>
+        <rdfs:label>has requirement type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasStep">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.org/net/p-plan#MultiStep"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Procedure"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>has step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasStepVerification -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasStepVerification">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#StepVerification"/>
+        <rdfs:label>has step verification</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasTemplate -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasTemplate">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>has template</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasUserFeedbackOccurrence -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasUserFeedbackOccurrence">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#UserFeedbackOccurrence"/>
+        <rdfs:label>has user feedback occurrence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#hasUserQuestionOccurrence -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#hasUserQuestionOccurrence">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#UserQuestionOccurrence"/>
+        <rdfs:label>has user question occurrence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#includesStepExecution -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#includesStepExecution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#ProcedureExecution"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:label>includes step execution</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isAdoptedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isAdoptedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>is adopted by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isChangeOfStatusOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isChangeOfStatusOf">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#ChangeOfStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>is change of status of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isCurrentVersionOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isCurrentVersionOf">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>is current version of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isFirstStepOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isFirstStepOf">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.org/net/p-plan#MultiStep"/>
+                    <rdf:Description rdf:about="https://w3id.org/pko#Procedure"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:label>is first step of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isIncludedInProcedureExecution -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isIncludedInProcedureExecution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#ProcedureExecution"/>
+        <rdfs:label>is included in procedure execution</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isQuestionAddressedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isQuestionAddressedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserQuestionOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:label>is question addressed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isStepForExpertiseLevel -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isStepForExpertiseLevel">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#ExpertiseLevel"/>
+        <rdfs:label>is step for expertise level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isStepOfMultiStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isStepOfMultiStep">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#MultiStep"/>
+        <rdfs:label>is step of multi step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isStepVerificationOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isStepVerificationOf">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#StepVerification"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>is step verification of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isTemplateOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#isTemplateOf">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>is template of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#nextAlternativeStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#nextAlternativeStep">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>next alternative step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#nextStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#nextStep">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>next step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#nextStepExecution -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#nextStepExecution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:label>next step execution</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#nextVersion -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#nextVersion">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:label>next version</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#previousAlternativeStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#previousAlternativeStep">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>previous alternative step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#previousStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#previousStep">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>previous step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#previousStepExecution -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#previousStepExecution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#StepExecution"/>
+        <rdfs:label>previous step execution</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#refersToRequirement -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#refersToRequirement">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#RequirementSatisfaction"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Requirement"/>
+        <rdfs:label>refers to requirement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#requiredEntity -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#requiredEntity">
+        <rdfs:label>required entity</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#requiresAction -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#requiresAction">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Action"/>
+        <rdfs:label>requires action</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#requiresFunction -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#requiresFunction">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Function"/>
+        <rdfs:label>requires function</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#requiresTool -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#requiresTool">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://w3id.org/nfdi4ing/metadata4ing#Tool"/>
+        <rdfs:label>requires tool</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#toStatus -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#toStatus">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#ChangeOfStatus"/>
+        <rdfs:range rdf:resource="https://w3id.org/pko#Status"/>
+        <rdfs:label>to status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#toStep -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#toStep">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Transition"/>
+        <rdfs:range rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>to step</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasAskedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasAskedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserQuestionOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was asked by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasConfirmedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasConfirmedBy">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was confirmed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasEncounteredBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasEncounteredBy">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#IssueOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was encountered by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasExecutedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasExecutedBy">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was executed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasExtractedFrom -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasExtractedFrom">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:label>was extracted from</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasModifiedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasModifiedBy">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was modified by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pko#wasProvidedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pko#wasProvidedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserFeedbackOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <rdfs:label>was provided by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/created">
+        <rdfs:label>created</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/identifier -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/identifier">
+        <rdfs:label>identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/language">
+        <rdfs:label>language</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.w3.org/2006/time#numericDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2006/time#numericDuration">
+        <rdfs:label>numeric duration</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#endDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/dcat#endDate">
+        <rdfs:label>end date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#keyword -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/dcat#keyword">
+        <rdfs:label>keyword</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#startDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/dcat#startDate">
+        <rdfs:label>start date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#atTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/prov#atTime">
+        <rdfs:label>at time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#endedAtTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/prov#endedAtTime">
+        <rdfs:label>ended at time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#startedAtTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/prov#startedAtTime">
+        <rdfs:label>started at time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/url -->
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/url">
+        <rdfs:label>url</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#answer -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#answer">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#FrequentlyAskedQuestion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>answer</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#changelogDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#changelogDescription">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>changelog description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#errorCause -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#errorCause">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Error"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>error cause</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#errorCode -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#errorCode">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Error"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>error code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#expectedSignalValue -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#expectedSignalValue">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#SignalVerification"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>expected signal value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#feedbackOnProcedure -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#feedbackOnProcedure">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserFeedbackOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>feedback on procedure</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#feedbackOnProcedureExecution -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#feedbackOnProcedureExecution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserFeedbackOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>feedback on procedure execution</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#isTemplate -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#isTemplate">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>is template</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#issueCause -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#issueCause">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#IssueOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>issue cause</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#issueSolution -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#issueSolution">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#IssueOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>issue solution</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#maxRepetitions -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#maxRepetitions">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>max repetitions</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#minRepetitions -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#minRepetitions">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>min repetitions</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#newVersionMotivation -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#newVersionMotivation">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>new version motivation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#question -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#question">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#FrequentlyAskedQuestion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>question</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#questionByUser -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#questionByUser">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#UserQuestionOccurrence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>question by user</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#requestStatusMotivation -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#requestStatusMotivation">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>request status motivation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#signalIdentifier -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#signalIdentifier">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#SignalVerification"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>signal identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#stepNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#stepNumber">
+        <rdfs:domain rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>step number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/pko#versionNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/pko#versionNumber">
+        <rdfs:domain rdf:resource="https://w3id.org/pko#Procedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>version number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/MediaTypeOrExtent -->
+
+    <owl:Class rdf:about="http://purl.org/dc/terms/MediaTypeOrExtent">
+        <rdfs:label>Media Type Or Extent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/dc/terms/PeriodOfTime -->
+
+    <owl:Class rdf:about="http://purl.org/dc/terms/PeriodOfTime">
+        <rdfs:label>Period Of Time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/net/p-plan#MultiStep -->
+
+    <owl:Class rdf:about="http://purl.org/net/p-plan#MultiStep">
+        <rdfs:label>Multi Step</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/net/p-plan#Plan -->
+
+    <owl:Class rdf:about="http://purl.org/net/p-plan#Plan">
+        <rdfs:label>Plan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/net/p-plan#Step -->
+
+    <owl:Class rdf:about="http://purl.org/net/p-plan#Step">
+        <rdfs:label>Step</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/net/p-plan#Variable -->
+
+    <owl:Class rdf:about="http://purl.org/net/p-plan#Variable">
+        <rdfs:label>Variable</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/spar/pro/Role -->
+
+    <owl:Class rdf:about="http://purl.org/spar/pro/Role">
+        <rdfs:label>Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.org/spar/pro/RoleInTime -->
+
+    <owl:Class rdf:about="http://purl.org/spar/pro/RoleInTime">
+        <rdfs:label>Role In Time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/nfdi4ing/metadata4ing#Tool -->
+
+    <owl:Class rdf:about="http://w3id.org/nfdi4ing/metadata4ing#Tool">
+        <rdfs:label>Tool</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#Thing -->
+
+    <owl:Class rdf:about="http://www.w3.org/2002/07/owl#Thing">
+        <rdfs:label>Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2006/time#Duration -->
+
+    <owl:Class rdf:about="http://www.w3.org/2006/time#Duration">
+        <rdfs:label>Duration</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2006/time#TemporalUnit -->
+
+    <owl:Class rdf:about="http://www.w3.org/2006/time#TemporalUnit">
+        <rdfs:label>Temporal Unit</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#Resource -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/dcat#Resource">
+        <rdfs:label>Resource</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/odrl/2/Action -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/odrl/2/Action">
+        <rdfs:label>Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/odrl/2/Policy -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/odrl/2/Policy">
+        <rdfs:label>Policy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/odrl/2/Rule -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/odrl/2/Rule">
+        <rdfs:label>Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Activity -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Activity">
+        <rdfs:label>Activity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Agent -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Agent">
+        <rdfs:label>Agent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Entity -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Entity">
+        <rdfs:label>Entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#InstantaneousEvent -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#InstantaneousEvent">
+        <rdfs:label>Instantaneous Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Organization -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Organization">
+        <rdfs:label>Organization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/force/sotw#EvaluationRequest -->
+
+    <owl:Class rdf:about="https://w3id.org/force/sotw#EvaluationRequest">
+        <rdfs:label>Evaluation Request</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Action -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Action">
+        <rdfs:label>Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ChangeOfStatus -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ChangeOfStatus">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:label>Change Of Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Error -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Error">
+        <rdfs:label>Error</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#EvaluationRequestStatus -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#EvaluationRequestStatus">
+        <rdfs:label>Evaluation Request Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ExpertiseLevel -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ExpertiseLevel">
+        <rdfs:label>Expertise Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Explanation -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Explanation">
+        <rdfs:label>Explanation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#FAQCategory -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#FAQCategory">
+        <rdfs:label>F A Q Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#FAQTarget -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#FAQTarget">
+        <rdfs:label>F A Q Target</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#FrequentlyAskedQuestion -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#FrequentlyAskedQuestion">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:label>Frequently Asked Question</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Function -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Function">
+        <rdfs:label>Function</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#IssueOccurrence -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#IssueOccurrence">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#InstantaneousEvent"/>
+        <rdfs:label>Issue Occurrence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Procedure -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Procedure">
+        <rdfs:subClassOf rdf:resource="http://purl.org/net/p-plan#Plan"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:label>Procedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ProcedureExecution -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ProcedureExecution">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:label>Procedure Execution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ProcedureExecutionStatus -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ProcedureExecutionStatus">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pko#Status"/>
+        <rdfs:label>Procedure Execution Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ProcedureStatus -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ProcedureStatus">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pko#Status"/>
+        <rdfs:label>Procedure Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#ProcedureType -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#ProcedureType">
+        <rdfs:label>Procedure Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Qualification -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Qualification">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:label>Qualification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Requirement -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Requirement">
+        <rdfs:label>Requirement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#RequirementSatisfaction -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#RequirementSatisfaction">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:label>Requirement Satisfaction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#RequirementSatisfactionLevel -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#RequirementSatisfactionLevel">
+        <rdfs:label>Requirement Satisfaction Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#RequirementType -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#RequirementType">
+        <rdfs:label>Requirement Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#SignalVerification -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#SignalVerification">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pko#StepVerification"/>
+        <rdfs:label>Signal Verification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Status -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Status">
+        <rdfs:label>Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#StepExecution -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#StepExecution">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:label>Step Execution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#StepVerification -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#StepVerification">
+        <rdfs:subClassOf rdf:resource="http://purl.org/net/p-plan#Step"/>
+        <rdfs:label>Step Verification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#Transition -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#Transition">
+        <rdfs:label>Transition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#UserFeedbackOccurrence -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#UserFeedbackOccurrence">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#InstantaneousEvent"/>
+        <rdfs:label>User Feedback Occurrence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pko#UserQuestionOccurrence -->
+
+    <owl:Class rdf:about="https://w3id.org/pko#UserQuestionOccurrence">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#InstantaneousEvent"/>
+        <rdfs:label>User Question Occurrence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orcid.org/0000-0002-8235-7331 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-8235-7331"/>
+    
+
+
+    <!-- https://orcid.org/0000-0003-1427-3723 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-1427-3723"/>
+    
+
+
+    <!-- https://w3id.org/pko -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko">
+        <dcterms:creator rdf:resource="https://orcid.org/0000-0002-8235-7331"/>
+        <dcterms:creator rdf:resource="https://orcid.org/0000-0003-1427-3723"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Accepted -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Accepted">
+        <rdf:type rdf:resource="https://w3id.org/pko#EvaluationRequestStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Approval -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Approval">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Approved -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Approved">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Archived -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Archived">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Cancelled -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Cancelled">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureExecutionStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Completed -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Completed">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureExecutionStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Deprecated -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Deprecated">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Draft -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Draft">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Expert -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Expert">
+        <rdf:type rdf:resource="https://w3id.org/pko#ExpertiseLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#InProgress -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#InProgress">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureExecutionStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Junior -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Junior">
+        <rdf:type rdf:resource="https://w3id.org/pko#ExpertiseLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Master -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Master">
+        <rdf:type rdf:resource="https://w3id.org/pko#ExpertiseLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#NotEvaluated -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#NotEvaluated">
+        <rdf:type rdf:resource="https://w3id.org/pko#RequirementSatisfactionLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#NotSatisfied -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#NotSatisfied">
+        <rdf:type rdf:resource="https://w3id.org/pko#RequirementSatisfactionLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#PartiallySatisfied -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#PartiallySatisfied">
+        <rdf:type rdf:resource="https://w3id.org/pko#RequirementSatisfactionLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Paused -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Paused">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureExecutionStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Pending -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Pending">
+        <rdf:type rdf:resource="https://w3id.org/pko#EvaluationRequestStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Rejected -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Rejected">
+        <rdf:type rdf:resource="https://w3id.org/pko#EvaluationRequestStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Satisfied -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Satisfied">
+        <rdf:type rdf:resource="https://w3id.org/pko#RequirementSatisfactionLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Senior -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Senior">
+        <rdf:type rdf:resource="https://w3id.org/pko#ExpertiseLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#Validation -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#Validation">
+        <rdf:type rdf:resource="https://w3id.org/pko#ProcedureStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/pko#manage -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/pko#manage">
+        <rdf:type rdf:resource="http://www.w3.org/ns/odrl/2/Action"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+        <rdfs:label>creator</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+        <rdfs:label>description</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.org/dc/terms/issued">
+        <rdfs:label>issued</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.org/dc/terms/modified">
+        <rdfs:label>modified</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+        <rdfs:label>title</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

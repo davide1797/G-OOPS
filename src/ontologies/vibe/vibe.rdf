@@ -1,0 +1,1153 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/vibe-ontology#"
+     xml:base="https://w3id.org/vibe-ontology"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vibe="https://w3id.org/vibe-ontology/">
+    <owl:Ontology rdf:about="https://w3id.org/vibe-ontology">
+        <owl:imports rdf:resource="http://www.ontologydesignpatterns.org/ont/d0.owl"/>
+        <owl:imports rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl"/>
+        <rdfs:comment xml:lang="en">Ontology for modelling aesthetics as emergent, collection-based categories grounded in representative associations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Vibe Ontology</rdfs:label>
+        <owl:versionInfo>&quot;Version 1.1 with alignments to DOLCE&quot;</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#gYear -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#gYear"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#broader -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#broader"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#narrower -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#narrower">
+        <owl:equivalentProperty rdf:resource="https://w3id.org/vibe-ontology/hasSubgenre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/associatedSubculture -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/associatedSubculture">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Subculture"/>
+        <rdfs:comment xml:lang="en">Links an Aesthetic to a Subculture that is socially associated with it or contributed to its emergence and stabilization.</rdfs:comment>
+        <rdfs:label xml:lang="en">associated subculture</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/associationDimension -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/associationDimension">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/RepresentativeAssociation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Classifies the kind of association. Expected values are the named individuals: motifDimension, themeDimension, valueDimension, colorDimension, platformDimension, musicDimension, fashionDimension, iconicFigureDimension.</rdfs:comment>
+        <rdfs:label xml:lang="en">association dimension</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/atTime -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/atTime">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeIndexedRole"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:comment xml:lang="en">Specifies the temporal interval during which a TimeIndexedRole is valid.</rdfs:comment>
+        <rdfs:label xml:lang="en">at time</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/coinedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/coinedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to the Agent who coined or first named it.</rdfs:comment>
+        <rdfs:label xml:lang="en">coined by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/follows -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/follows">
+        <owl:inverseOf rdf:resource="https://w3id.org/vibe-ontology/precedes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Indicates that one Aesthetic temporally or stylistically follows another. This property is transitive.</rdfs:comment>
+        <rdfs:label xml:lang="en">follows</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/forAesthetic -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/forAesthetic">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/RepresentativeAssociation"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Links a RepresentativeAssociation to the Aesthetic it qualifies.</rdfs:comment>
+        <rdfs:label xml:lang="en">for aesthetic</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasColorPalette -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasColorPalette">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/ColorPalette"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with a characteristic ColorPalette that contributes to its visual identity.</rdfs:comment>
+        <rdfs:label xml:lang="en">has color palette</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasCreator -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasCreator">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to the Agent who created or gave rise to it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has creator</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasIconicFigure -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasIconicFigure">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with an Agent who is considered an emblematic or iconic representative of it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has iconic figure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasLocation -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasLocation">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">Associates any entity with a physical or digital spatial location.</rdfs:comment>
+        <rdfs:label xml:lang="en">has location</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasLocationOfOrigin -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasLocationOfOrigin">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/hasLocation"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">Specifies the geographic or digital location where an Aesthetic first originated.</rdfs:comment>
+        <rdfs:label xml:lang="en">has location of origin</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasMember -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasMember">
+        <owl:inverseOf rdf:resource="https://w3id.org/vibe-ontology/isMemberOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Collection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Relates a Collection to one of its constituent entities. Membership does not imply exhaustiveness or strict necessity.</rdfs:comment>
+        <rdfs:label xml:lang="en">has member</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasMotif -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasMotif">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Motif"/>
+        <rdfs:comment xml:lang="en">Associates an Artwork with a recurrent and recognizable motif it exhibits.</rdfs:comment>
+        <rdfs:label xml:lang="en">has motif</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasOriginPeriod -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasOriginPeriod">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:comment xml:lang="en">Specifies the time interval during which an Aesthetic first emerged.</rdfs:comment>
+        <rdfs:label xml:lang="en">has origin period</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasPeriodDefinition -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasPeriodDefinition">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/PeriodDefinition"/>
+        <rdfs:comment xml:lang="en">Associates an entity with a PeriodDefinition that situates it within a temporal context.</rdfs:comment>
+        <rdfs:label xml:lang="en">has period definition</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasPlatform -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasPlatform">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Platform"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with a Platform on which it circulates or has been disseminated.</rdfs:comment>
+        <rdfs:label xml:lang="en">has platform</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasPrimaryPlatform -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasPrimaryPlatform">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/hasPlatform"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Platform"/>
+        <rdfs:comment xml:lang="en">Specifies the main Platform through which an Aesthetic is primarily disseminated or has gained visibility.</rdfs:comment>
+        <rdfs:label xml:lang="en">has primary platform</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasRelatedBrand -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasRelatedBrand">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Brand"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with a Brand that is characteristic of or culturally aligned with it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has related brand</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasRelatedWork -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasRelatedWork">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with an Artwork considered representative of or thematically related to it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has related work</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasSubgenre -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasSubgenre">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/vibe-ontology/isSubgenreOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to a more specific Aesthetic that constitutes one of its subvariants.</rdfs:comment>
+        <rdfs:label xml:lang="en">has subgenre</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasTheme -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasTheme">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Theme"/>
+        <rdfs:comment xml:lang="en">Associates an Artwork with a Theme it conveys, expresses, or foregrounds.</rdfs:comment>
+        <rdfs:label xml:lang="en">has theme</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/hasValue -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/hasValue">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Value"/>
+        <rdfs:comment xml:lang="en">Associates an Aesthetic with an abstract Value that characterizes its orientation.</rdfs:comment>
+        <rdfs:label xml:lang="en">has value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/influenced -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/influenced">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/vibe-ontology/influencedBy"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to another Aesthetic that it has influenced in terms of style, motifs, values, or other.</rdfs:comment>
+        <rdfs:label xml:lang="en">influenced</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/influencedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/influencedBy">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to another Aesthetic from which it has drawn stylistic, thematic, or cultural influence.</rdfs:comment>
+        <rdfs:label xml:lang="en">influenced by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/isMemberOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/isMemberOf">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Collection"/>
+        <rdfs:comment xml:lang="en">Relates an entity to the Collection of which it is a constituent member.</rdfs:comment>
+        <rdfs:label xml:lang="en">is member of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/isRoleInTimeOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/isRoleInTimeOf">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeIndexedRole"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Platform"/>
+        <rdfs:comment xml:lang="en">Links a TimeIndexedRole to the Platform whose temporally situated role is being described.</rdfs:comment>
+        <rdfs:label xml:lang="en">is role in time of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/isSubgenreOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/isSubgenreOf">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Relates an Aesthetic to a broader Aesthetic of which it is a more specific subvariant.</rdfs:comment>
+        <rdfs:label xml:lang="en">is subgenre of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/overlapsWith -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/overlapsWith">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/vibe-ontology/relatedTo"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Indicates that two Aesthetics share significant elements or associations without either being a subgenre of the other. This property is symmetric.</rdfs:comment>
+        <rdfs:label xml:lang="en">overlaps with</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/precedes -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/precedes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:comment xml:lang="en">Indicates that one Aesthetic temporally or stylistically precedes another. This property is transitive.</rdfs:comment>
+        <rdfs:label xml:lang="en">precedes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/relatedTo -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/relatedTo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A general symmetric relation indicating that an Aesthetic is related to another entity in some culturally relevant way. Serves as a superproperty for more specific relation types.</rdfs:comment>
+        <rdfs:label xml:lang="en">related to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/source -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/source">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/PeriodDefinition"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <rdfs:comment xml:lang="en">Indicates the Agent from which a PeriodDefinition derives its evidence or authority.</rdfs:comment>
+        <rdfs:label xml:lang="en">source</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/timeInterval -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/timeInterval">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/PeriodDefinition"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:comment xml:lang="en">Links a PeriodDefinition to the TimeInterval it defines.</rdfs:comment>
+        <rdfs:label xml:lang="en">time interval</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/withEntity -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/withEntity">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/RepresentativeAssociation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Links a RepresentativeAssociation to the entity that is considered representative of the Aesthetic.</rdfs:comment>
+        <rdfs:label xml:lang="en">with entity</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/withRole -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/vibe-ontology/withRole">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeIndexedRole"/>
+        <rdfs:range rdf:resource="https://w3id.org/vibe-ontology/Role"/>
+        <rdfs:comment xml:lang="en">Specifies the Role held by the entity within a TimeIndexedRole relation.</rdfs:comment>
+        <rdfs:label xml:lang="en">with role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
+        <owl:equivalentProperty rdf:resource="https://w3id.org/vibe-ontology/alternateName"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel">
+        <owl:equivalentProperty rdf:resource="https://w3id.org/vibe-ontology/name"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/URL -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/URL">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:comment xml:lang="en">The wiki URL (aesthetic)</rdfs:comment>
+        <rdfs:label xml:lang="en">URL</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/alternateName -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/alternateName">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">alternate name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/approximateLabel -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/approximateLabel">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">approximate label</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/endYear -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/endYear">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+        <rdfs:label xml:lang="en">end year</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/name -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/name">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/Aesthetic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/representativenessType -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/representativenessType">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/RepresentativeAssociation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">representativeness type</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/startYear -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/vibe-ontology/startYear">
+        <rdfs:domain rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+        <rdfs:label xml:lang="en">start year</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Concept -->
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Activity -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Activity">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Action"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">An action or practice carried out by individuals or groups, potentially associated with an aesthetic or subcultural context.</rdfs:comment>
+        <rdfs:label xml:lang="en">Activity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Aesthetic -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Aesthetic">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Description"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/vibe-ontology/hasMember"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A culturally emergent, open-ended category that groups a collection of heterogeneous elements (e.g., images, colors, objects, sounds, texts) perceived as coherently expressing a recognizable style, affect, or orientation. It is not defined by necessary and sufficient conditions, but by shared associations and family resemblances established by a community. E.g, the Frutiger Aero aesthetic groups glossy textures, bright gradients, nature imagery, and optimistic future cues into a recognizable early-2000s style.</rdfs:comment>
+        <rdfs:label xml:lang="en">Aesthetic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Agent -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Agent">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Agent"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">An entity capable of acting, creating, or influencing cultural artifacts or aesthetics, including individuals and groups.</rdfs:comment>
+        <rdfs:label xml:lang="en">Agent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Album -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Album">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/MusicWork"/>
+        <rdfs:comment xml:lang="en">A music work consisting of a collection of recorded tracks released as a single unit.</rdfs:comment>
+        <rdfs:label xml:lang="en">Album</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Anime -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Anime">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A form of animated artwork originating primarily from Japanese media contexts.</rdfs:comment>
+        <rdfs:label xml:lang="en">Anime</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/ArchitecturalWork -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/ArchitecturalWork">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">An artwork consisting of buildings or spatial structures designed within architectural practice.</rdfs:comment>
+        <rdfs:label xml:lang="en">Architectural Work</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/ArtistRole -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/ArtistRole">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Role"/>
+        <rdfs:comment xml:lang="en">role played by an agent as a creator or contributor to artistic production.</rdfs:comment>
+        <rdfs:label xml:lang="en">Artist Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Artwork -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Artwork">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationEntity"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A creative artifact produced within any expressive medium, including visual (images, paintings, sculpture, architecture, film, videogames), auditory (music), textual (literature), or embodied/industrial forms (fashion). It is treated as a generic work entity independent of medium-specific taxonomies.</rdfs:comment>
+        <rdfs:label xml:lang="en">Artwork</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Beauty -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Beauty">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A domain of products, practices, and industries related to personal care, cosmetics, skincare, and bodily appearance, often associated with aesthetic expression and identity construction.</rdfs:comment>
+        <rdfs:label xml:lang="en">Beauty</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Brand -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Brand">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Organization"/>
+                    <rdf:Description rdf:about="https://w3id.org/vibe-ontology/Aesthetic"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An identifiable commercial or institutional entity characterized by a name, identity, and set of associated meanings, values, and design practices, which can produce or influence artifacts, styles, and aesthetic associations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Brand</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/City -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/City">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">An urban location characterised by dense population and structured infrastructure.</rdfs:comment>
+        <rdfs:label xml:lang="en">City</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Collection -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Collection">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Collection"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A set of entities grouped together, either explicitly or implicitly, based on perceived coherence, curation, or shared associations. Collections function as the primary means through which an Aesthetic is expressed and recognized, without requiring fixed or exhaustive membership.</rdfs:comment>
+        <rdfs:label xml:lang="en">Collection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Color -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Color">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Quality"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A visual attribute perceived through light, often contributing to aesthetic identity.</rdfs:comment>
+        <rdfs:label xml:lang="en">Color</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/ColorPalette -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/ColorPalette">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Quality"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A structured set of colors associated through recurrent co-occurrence, design conventions, or perceptual harmony, often contributing to the visual identity of an aesthetic.</rdfs:comment>
+        <rdfs:label xml:lang="en">Color Palette</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Country -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Country">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">A geopolitical location representing a nation or state.</rdfs:comment>
+        <rdfs:label xml:lang="en">Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/DigitalPlace -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/DigitalPlace">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">A virtual environment where interactions, content creation, or community practices occur (e.g., forums, websites, social networks).</rdfs:comment>
+        <rdfs:label xml:lang="en">Digital Place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Fashion -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Fashion">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationEntity"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A domain of embodied and material expression involving clothing, styling, and adornment practices, through which cultural meanings, identities, and aesthetic orientations are communicated.</rdfs:comment>
+        <rdfs:label xml:lang="en">Fashion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Film -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Film">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A moving-image artwork produced within cinematic media.</rdfs:comment>
+        <rdfs:label xml:lang="en">Film</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/FoodItem -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/FoodItem">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Concept"/>
+                    <rdf:Description rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An edible item that may carry aesthetic or cultural significance.</rdfs:comment>
+        <rdfs:label xml:lang="en">Food Item</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Group -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Group">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <rdfs:comment xml:lang="en">A collection of agents acting or identified as a unit.</rdfs:comment>
+        <rdfs:label xml:lang="en">Group</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/IconicFigure -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/IconicFigure">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Role"/>
+        <rdfs:comment xml:lang="en">A role representing an individual strongly associated with an aesthetic.</rdfs:comment>
+        <rdfs:label xml:lang="en">Iconic Figure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Image -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Image">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A visual artwork such as a photograph or digital image.</rdfs:comment>
+        <rdfs:label xml:lang="en">Image</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/InteriorDesign -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/InteriorDesign">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/ArchitecturalWork"/>
+        <rdfs:comment xml:lang="en">A form of architectural work focused on the design of interior spaces.</rdfs:comment>
+        <rdfs:label xml:lang="en">Interior Design</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/LiteraryWork -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/LiteraryWork">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A textual artwork such as a novel, poem, or written narrative.</rdfs:comment>
+        <rdfs:label xml:lang="en">Literary Work</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Location -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Location">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/d0.owl#Location"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A spatial entity representing a physical or a digital place.</rdfs:comment>
+        <rdfs:label xml:lang="en">Location</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Motif -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Motif">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">A recurrent and recognizable element (visual, conceptual, or stylistic) that contributes to the identity of an aesthetic through repeated association. E.g., the Frutiger Aero aesthetic’s motifs include skeuomorphism, glossy textures, bubbles, nature imagery, and Frutiger-type fonts.</rdfs:comment>
+        <rdfs:label xml:lang="en">Motif</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/MusicWork -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/MusicWork">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">An artwork expressed through sound and musical composition.</rdfs:comment>
+        <rdfs:label xml:lang="en">Music Work</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Painting -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Painting">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A visual artwork created using paint on a surface.</rdfs:comment>
+        <rdfs:label xml:lang="en">Painting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/PeriodDefinition -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/PeriodDefinition">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#TimeInterval"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/vibe-ontology/timeInterval"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A temporally bounded but potentially imprecise interval used to situate entities or phenomena in time, allowing for vague or overlapping boundaries, in alignment with models such as PeriodO.</rdfs:comment>
+        <rdfs:label xml:lang="en">Period Definition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Person -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Person">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Agent"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/vibe-ontology/Platform"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/vibe-ontology/TimeInterval"/>
+        <rdfs:comment xml:lang="en">An individual human agent.</rdfs:comment>
+        <rdfs:label xml:lang="en">Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Platform -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Platform">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationEntity"/>
+        <rdfs:comment xml:lang="en">A socio-technical system that enables and constrains interaction, content production, and dissemination, while exerting agency through its design, governance, and algorithmic mechanisms, thereby shaping the emergence and visibility of aesthetics.</rdfs:comment>
+        <rdfs:label xml:lang="en">Platform</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/PrimaryRole -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/PrimaryRole">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Role"/>
+        <rdfs:comment xml:lang="en">A role indicating a primary or central association within a context.</rdfs:comment>
+        <rdfs:label xml:lang="en">Primary Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Region -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Region">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Location"/>
+        <rdfs:comment xml:lang="en">A geographical area.</rdfs:comment>
+        <rdfs:label xml:lang="en">Region</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/RepresentativeAssociation -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/RepresentativeAssociation">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation"/>
+        <rdfs:comment xml:lang="en">A reified relation linking an Aesthetic to an entity that is considered representative of it. Such associations encode the mechanisms through which an aesthetic is recognized and constructed, and may be qualified by temporal scope, degree of representativeness, or role (e.g., primary).</rdfs:comment>
+        <rdfs:label xml:lang="en">Representative Association</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Role -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Role">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Role"/>
+        <rdfs:comment xml:lang="en">A role is a context-dependent function or qualification assigned to an entity within a relation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Song -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Song">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/MusicWork"/>
+        <rdfs:comment xml:lang="en">A single musical composition, typically consisting of lyrics and melody.</rdfs:comment>
+        <rdfs:label xml:lang="en">Song</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Subculture -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Subculture">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation"/>
+        <rdfs:comment xml:lang="en">A socially situated group or network characterized by shared practices, values, and symbolic systems that differentiate it from broader cultural contexts, often contributing to the emergence and stabilization of specific aesthetics.</rdfs:comment>
+        <rdfs:label xml:lang="en">Subculture</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/TVShow -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/TVShow">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A serial audiovisual work produced for television or streaming platforms.</rdfs:comment>
+        <rdfs:label xml:lang="en">TV Show</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Theme -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Theme">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/d0.owl#Subject"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">An abstract conceptual orientation or narrative underlying an aesthetic, capturing its dominant meanings, affective tone, or worldview. E.g., the theme of the Frutiger Aero aesthetic can be described as an optimistic, clean, and nature-integrated vision of the near future.</rdfs:comment>
+        <rdfs:label xml:lang="en">Theme</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/TimeIndexedRole -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/TimeIndexedRole">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/vibe-ontology/atTime"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/vibe-ontology/forAesthetic"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/vibe-ontology/withRole"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A contextual role assigned to an entity within a relation that is explicitly bound to a temporal interval, allowing the same entity to hold different roles at different times.</rdfs:comment>
+        <rdfs:label xml:lang="en">Time Indexed Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/TimeInterval -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/TimeInterval">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#TimeInterval"/>
+        <rdfs:comment xml:lang="en">A temporal extent with a start and/or end that may be precisely defined or approximate, used to qualify the temporal validity of entities, roles, or associations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Time Interval</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Value -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Value">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Description"/>
+        <rdfs:comment xml:lang="en">An abstract principle, an affective/axiological orientation, or evaluative dimension (ethical, cultural, aesthetic, or ideological) associated with entities or aesthetics. Values are not limited to moral judgments but include broader attitudinal or conceptual stances. E.g., the aesthetic Frutiger Aero is associated with optimism, cleanliness, techno-natural harmony.</rdfs:comment>
+        <rdfs:label xml:lang="en">Value</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Video -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Video">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">A moving-image artwork, typically digital.</rdfs:comment>
+        <rdfs:label xml:lang="en">Video</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/Videogame -->
+
+    <owl:Class rdf:about="https://w3id.org/vibe-ontology/Videogame">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/vibe-ontology/Artwork"/>
+        <rdfs:comment xml:lang="en">An interactive digital artwork combining visual, narrative, and gameplay elements.</rdfs:comment>
+        <rdfs:label xml:lang="en">Videogame</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/colorDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/colorDimension">
+        <rdfs:label xml:lang="en">color dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/fashionDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/fashionDimension">
+        <rdfs:label xml:lang="en">fashion dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/iconicFigureDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/iconicFigureDimension">
+        <rdfs:label xml:lang="en">iconic figure dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/motifDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/motifDimension">
+        <rdfs:label xml:lang="en">motif dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/musicDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/musicDimension">
+        <rdfs:label xml:lang="en">music dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/platformDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/platformDimension">
+        <rdfs:label xml:lang="en">platform dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/themeDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/themeDimension">
+        <rdfs:label xml:lang="en">theme dimension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/vibe-ontology/valueDimension -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/vibe-ontology/valueDimension">
+        <rdfs:label xml:lang="en">value dimension</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
