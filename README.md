@@ -10,7 +10,7 @@ G-OOPS is a knowledge graph for OOPS! analysis. This resource has been construct
 </p>
 
 <p align="center">
-  <img src="ontology/schema/g-oops_ontology.png" width="1000">
+  <img src="ontology/schema/g-oops_schema.png" width="1000">
 </p>
 
 ## Evaluation
@@ -25,7 +25,7 @@ A static [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/ev
 
 The repository comprises the following resources:
 - functional requirements expressed as [competency questions](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/CQs.csv),
-- [schema](https://github.com/davide1797/G-OOPS/blob/main/ontology/g-oops_ontology.png) of the ontology expressed with [Diagrams.net](https://www.drawio.com/),
+- [schema](https://github.com/davide1797/G-OOPS/blob/main/ontology/schema/g-oops_schema.png) of the ontology expressed with [Diagrams.net](https://www.drawio.com/),
 - [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/schema) of the ontology schema (available in RDF and TTL),
 - [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/graph) of the whole KG (available in RDF and TTL),
 - [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/evaluation) results,
