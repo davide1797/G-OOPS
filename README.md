@@ -25,7 +25,7 @@ A static [evaluation](https://github.com/davide1797/ExoRA/tree/main/evaluations)
 
 The repository comprises the following resources:
 - functional requirements expressed as [competency questions](https://github.com/davide1797/ExoRA/blob/main/evaluations/CQs.csv),
-- [schema](https://github.com/davide1797/ExoRA/blob/main/schemas/) of the ontology expressed with [Diagrams.net](https://www.drawio.com/),
+- [schema](https://github.com/davide1797/G-OOPS/blob/main/ontology/g-oops_ontology.png) of the ontology expressed with [Diagrams.net](https://www.drawio.com/),
 - [source](https://github.com/davide1797/ExoRA/blob/main/ontology/) of the ontology schema (available in RDF and TTL),
 - [source](https://github.com/davide1797/ExoRA/blob/main/ontology/) of the whole KG (available in RDF and TTL),
 - [evaluation](https://github.com/davide1797/ExoRA/blob/main/evaluations/) results,
