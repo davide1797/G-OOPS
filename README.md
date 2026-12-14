@@ -16,7 +16,7 @@ G-OOPS is a knowledge graph for OOPS! analysis. This resource has been construct
 ## Evaluation
 
 A static [evaluation](https://github.com/davide1797/ExoRA/tree/main/evaluations) has been assessed by evaluating the following aspects:
-- [answers](https://github.com/davide1797/ExoRA/blob/main/evaluations/CQs.csv) to the competency questions,
+- [answers](https://github.com/davide1797/G-OOPS/blob/main/evaluations/CQs.csv) to the competency questions,
 - the correct information distribution measured by [OntoMetrics](https://github.com/davide1797/ExoRA/blob/main/evaluations/ontometrics.csv),
 - the avoidance of conceptual pitfalls measured by [OOPS](https://github.com/davide1797/ExoRA/blob/main/evaluations/OOPS!.pdf),
 - the respect for the FAIR principles measured by [FOOPS](https://github.com/davide1797/ExoRA/blob/main/evaluations/FOOPS.pdf).
