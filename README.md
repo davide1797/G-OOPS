@@ -15,22 +15,22 @@ G-OOPS is a knowledge graph for OOPS! analysis. This resource has been construct
 
 ## Evaluation
 
-A static [evaluation](https://github.com/davide1797/ExoRA/tree/main/evaluations) has been assessed by evaluating the following aspects:
-- [answers](https://github.com/davide1797/G-OOPS/blob/main/evaluations/CQs.csv) to the competency questions,
-- the correct information distribution measured by [OntoMetrics](https://github.com/davide1797/ExoRA/blob/main/evaluations/ontometrics.csv),
-- the avoidance of conceptual pitfalls measured by [OOPS](https://github.com/davide1797/ExoRA/blob/main/evaluations/OOPS!.pdf),
-- the respect for the FAIR principles measured by [FOOPS](https://github.com/davide1797/ExoRA/blob/main/evaluations/FOOPS.pdf).
+A static [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/evaluation) has been assessed by evaluating the following aspects:
+- [answers](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/CQs.csv) to the competency questions,
+- the correct information distribution measured by [OntoMetrics](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/ontometrics.md),
+- the avoidance of conceptual pitfalls measured by [OOPS](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/OOPS!.pdf),
+- the respect for the FAIR principles measured by [FOOPS](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/FOOPS!.pdf).
 
 ## Content
 
 The repository comprises the following resources:
-- functional requirements expressed as [competency questions](https://github.com/davide1797/ExoRA/blob/main/evaluations/CQs.csv),
+- functional requirements expressed as [competency questions](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/CQs.csv),
 - [schema](https://github.com/davide1797/G-OOPS/blob/main/ontology/g-oops_ontology.png) of the ontology expressed with [Diagrams.net](https://www.drawio.com/),
-- [source](https://github.com/davide1797/ExoRA/blob/main/ontology/) of the ontology schema (available in RDF and TTL),
-- [source](https://github.com/davide1797/ExoRA/blob/main/ontology/) of the whole KG (available in RDF and TTL),
-- [evaluation](https://github.com/davide1797/ExoRA/blob/main/evaluations/) results,
-- [documentation](https://davide1797.github.io/ExoRA/) of the resource.
-- [src]() used in the experiments for G-OOPS creation and evaluation for pitfall correction.
+- [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/schema) of the ontology schema (available in RDF and TTL),
+- [source](https://github.com/davide1797/G-OOPS/tree/main/ontology/graph) of the whole KG (available in RDF and TTL),
+- [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/evaluation) results,
+- [documentation](https://davide1797.github.io/G-OOPS/) of the resource.
+- [src](https://github.com/davide1797/G-OOPS/tree/main/src) used in the experiments for G-OOPS creation and evaluation for pitfall correction.
 
 ## Publications
 - Davide Di Pierro, Lylia Abrouk, Danaï Symeonidou: _G-OOPS: A Knowledge Graph for Improving LLMs in Correcting OOPS! Pitfalls._ European Semantic Web Conference 2027 (submitted).
