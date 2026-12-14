@@ -10,7 +10,7 @@ G-OOPS is a knowledge graph for OOPS! analysis. This resource has been construct
 </p>
 
 <p align="center">
-  <img src="ontology/schemas/schema.png" width="1000">
+  <img src="ontology/schema/g-oops_ontology.png" width="1000">
 </p>
 
 ## Evaluation
