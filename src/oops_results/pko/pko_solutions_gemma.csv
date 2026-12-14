@@ -1,0 +1,9 @@
+﻿Pitfall;Axioms;Correct
+04;pro:RoleInTime rdfs:subClassOf pro:Role;+
+07;dcterms:MediaTypeOrExtent rdfs:comment "A class representing a type or extent of media content";-
+08;odrl:Rule rdfs:comment "A rule defines a constraint or behavior in a system, dictating how an agent must act or change state";+
+10;:ProcedureStatus owl:disjointWith :ProcedureExecutionStatus ;+
+11;sotw:evaluatedTarget rdfs:range owl:Thing ;-
+13;isChangeOfStatusOf owl:inverseOf :hasChangeOfStatus ;+
+19;-pplan:isFirstStepOf rdfs:range pplan:Step ;+
+30;:Action owl:equivalentClass odrl:Action ;-

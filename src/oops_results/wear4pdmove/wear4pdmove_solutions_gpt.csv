@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:Tremor rdfs:subClassOf :PersonalHealthRecord ;+
+08;:ActivitiesofDailyLiving rdfs:label "Activities of Daily Living"@en ;+
+11;:consistsOf rdfs:range :MedicalPrescription ;-
+13;:hasDosageTime rdfs:inverseOf :hasDosageTime ;+
+20;:DosageTime rdfs:label "Dosage Time"@en ;-

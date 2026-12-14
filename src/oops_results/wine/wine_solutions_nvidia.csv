@@ -1,0 +1,10 @@
+﻿Pitfall;Axioms;Correct
+04;:SauvignonBlanc rdfs:subClassOf :Wine;+
+07;:CotesDOr rdfs:comment "A wine from the Cotes d'Or region";-
+08;:DessertWine rdfs:label "Dessert Wine" . DessertWine rdfs:comment "A wine that is typically sweet and served with dessert";+
+11;:madeIntoWine rdfs:domain :WineGrape . :madeIntoWine rdfs:range :Wine;+
+13;:isWineDescriptorOf a owl:ObjectProperty . :isWineDescriptorOf owl:inverseOf :hasWineDescriptor ;+
+21;food:OtherTomatoBasedFoodCourse rdfs:comment "A miscellaneous class for tomato-based food courses not otherwise classified" ;-
+24;:WineColor rdfs:comment "A partition of WineDescriptor for wine colors";-
+29;-:locatedIn a owl:TransitiveProperty ;-
+39;:wine a owl:Ontology ;-

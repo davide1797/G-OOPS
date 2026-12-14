@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+08;:hasExperimentType rdfs:comment "Links an experiment to its experiment type" ;+ 
+11;:hasConditions rdfs:domain :ExperimentState ;- 
+13;:hasState owl:inverseOf :isStateOf ;+ 
+34;uo:UO_0000000 a owl:Class ;-

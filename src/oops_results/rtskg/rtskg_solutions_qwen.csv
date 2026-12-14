@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+08;:Concept rdfs:label "Concept"@en ; rdfs:comment "A concept"@en ;-
+22;:road_category rdfs:label "RoadCategory"@en ;-
+13;:station_area_intersects_block owl:inverseOf :block_intersects_station_area ;+
+34;:Feature a owl:Class . :Feature rdfs:label "Feature"@en ;-
+35;:sfIntersects a owl:ObjectProperty . sfIntersects rdfs:label "intersects"@en ;-

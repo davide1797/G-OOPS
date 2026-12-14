@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+11;skos:narrower a owl:ObjectProperty . skos:narrower rdfs:domain vibe:Aesthetic . skos:narrower rdfs:range vibe:Aesthetic ;+
+13;vibe:isRelatedWork a owl:ObjectProperty . vibe:isRelatedWork owl:inverseOf vibe:hasRelatedWork .;+
+22;-vibe:URL a owl:DatatypeProperty ;-
+28;-vibe:relatedTo a owl:SymmetricProperty;-
+30;vibe:Theme owl:equivalentClass :Subject ;+
+32;-vibe:Activity rdfs:label "Activity"@en ;-

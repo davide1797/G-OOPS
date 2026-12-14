@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;pro:holdsRoleInTime rdfs:range pro:RoleInTime ;+
+07;-dcterms:MediaTypeOrExtent a owl:Class ;+
+08;:ProcedureExecutionStatus rdfs:comment "The status of a procedure execution." ;+
+10;:ProcedureStatus owl:disjointWith :ProcedureExecutionStatus ;+
+11;sotw:evaluatedTarget rdfs:domain sotw:EvaluationRequest . sotw:evaluatedTarget rdfs:range owl:Thing ;-
+13;:isChangeOfStatusOf owl:inverseOf :hasChangeOfStatus ;+
+19;-:isFirstStepOf rdfs:range :Procedure ;+

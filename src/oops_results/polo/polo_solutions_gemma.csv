@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+08;:hasExperimentType rdfs:comment "Links an experimental setup to the type of experiment performed" ;+
+10;:GasPhase owl:disjointWith :LiquidPhase ;+
+11;:hasConditions rdfs:domain :ExperimentState ;-
+13;:hasState owl:inverseOf :hasState ;+
+34;:uo:UO_0000000 rdfs:comment "Canonical reference to the Units Ontology top level unit concept" ;-

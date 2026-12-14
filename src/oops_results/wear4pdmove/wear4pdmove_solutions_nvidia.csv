@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;:Tremor a owl:Class . :Tremor owl:equivalentClass :Tremor . :Tremor rdfs:label "Tremor"@en . :Tremor rdfs:comment "symptom of PD, usually observed at patient's hands"@en ;-
+08;:ActivitiesofDailyLiving rdfs:label "Activities of Daily Living"@en . :ActivitiesofDailyLiving rdfs:comment "Activities of daily living (ADLs) are routine activities that people tend to do every day."@en ;+
+11;:consistsOf rdfs:range :PersonalHealthRecord ;-
+13;:hasDosageTime owl:inverseOf :isDosageTimeOf ;+
+20;-:DosageTime rdfs:label "Dosage Time (time in one day)"@en ;-

@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+08;foaf:Person rdfs:comment "A person is a sentient being capable of having roles, relationships, and properties";+
+11;qudt:lowerBound rdfs:range xsd:float;-
+13;sosa:madeObservation owl:inverseOf sosa:madeBySensor;+

@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+08;:road_category skos:prefLabel "Road Category" ;+
+10;:borough owl:disjointWith :functional_area ;+
+13;:station_area_intersects_block owl:inverseOf :block_intersects_station_area ;+
+22;:road_category skos:prefLabel "RoadCategory" ;-
+34;geo:Feature a owl:Class ;-
+35;geo:sfIntersects a owl:ObjectProperty ;-

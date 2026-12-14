@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+04;qudt:QuantityValue rdfs:subClassOf ssn:Property ;+
+08;foaf:Person rdfs:label Person . :foaf:Person rdfs:comment Represents a person ;+
+11;qudt:hasUnit rdfs:domain qudt:QuantityValue . :qudt:hasUnit rdfs:range qudt:Unit ;+ 
+13;sosa:madeObservation owl:inverseOf sosa:madeBySensor ;+  
+22;foaf:basedNear a owl:ObjectProperty . :foaf:basedNear rdfs:label "basedNear" ;-

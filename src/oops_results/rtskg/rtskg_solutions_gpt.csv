@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+08;skos:Concept rdfs:label "Concept"@en . skos:Concept rdfs:comment "Concept in the SKOS vocabulary."@en ;+
+10;:station owl:disjointWith :poi;+
+13;:block_intersects_station_area a owl:ObjectProperty . block_intersects_station_area owl:inverseOf :block_intersects_station_area ;+
+22;:road_category skos:prefLabel "RoadCategory"@en . skos:Concept skos:prefLabel "Concept"@en;-
+34;geo:Feature a owl:Class . skos:Concept a owl:Class;-
+35;geo:sfIntersects a owl:ObjectProperty ;-

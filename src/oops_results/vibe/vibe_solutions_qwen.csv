@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;skos:Concept rdfs:subClassOf owl:Thing ;-
+08;skos:narrower rdfs:label "narrow"@en . skos:narrower rdfs:comment "Indicates that one Concept is narrower than another"@en ;+
+11;skos:narrower rdfs:domain skos:Concept . skos:narrower rdfs:range skos:Concept ;+
+13;skos:narrower owl:inverseOf skos:broader ;+
+22;vibe:url a owl:DatatypeProperty . vibe:url rdfs:label "url"@en ;-
+28;-vibe:relatedTo a owl:SymmetricProperty ;+
+34;:Situation a owl:Class ;-

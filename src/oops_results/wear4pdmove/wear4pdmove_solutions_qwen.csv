@@ -1,0 +1,3 @@
+﻿Pitfall;Axioms;Correct
+08;:ActivitiesofDailyLiving rdfs:label "Activities of Daily Living"@en . :ActivitiesofDailyLiving rdfs:comment "An activity followed by the patient during his free time, using his hands (walking)."@en ;+
+11;:consistsOf rdfs:range :DailyDosagePlan ;-

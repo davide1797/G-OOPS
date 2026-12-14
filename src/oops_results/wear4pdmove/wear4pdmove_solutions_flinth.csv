@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;:Tremor rdfs:subClassOf :PD_Patient ;+
+08;:ActivitiesofDailyLiving rdfs:label "Activities of Daily Living"@en ;+
+10;:Diagnosis owl:disjointWith :MedicalPrescription ;+
+11;:consistsOf rdfs:range :MedicalPrescription ;-
+13;:hasDosageTime owl:inverseOf :hasDosageTime ;+
+20;:DosageTime rdfs:label "Dosage time on datetime" ;-
+22;:PD_Patient rdfs:label "PD Patient"@en ;-

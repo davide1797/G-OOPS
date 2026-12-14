@@ -1,0 +1,9 @@
+﻿Pitfall;Axioms;Correct
+04;:RoleInTime rdfs:subClassOf pro:Role ;+
+07;dcterms:MediaType a owl:Class . dcterms:MediaType rdfs:label 'Media Type' . dcterms:MediaExtent a owl:Class . dcterms:MediaType rdfs:label 'Media Extent' . dcterms:MediaTypeOrExtent owl:equivalentClass [ a owl:Class  owl:unionOf ( dcterms:MediaType dcterms:MediaExtent ) ] ;-
+08;:ProcedureExecutionStatus rdfs:comment 'Represents the status of an execution of a procedure.' ;+
+10;:ProcedureStatus owl:disjointWith :ProcedureExecutionStatus ;+
+11;sotw:evaluatedTarget rdfs:domain sotw:EvaluationRequest . sotw:evaluatedTarget rdfs:range owl:Thing ;-
+13;:isChangeOfStatusOf owl:inverseOf :hasChangeOfStatus ;+
+19;-:isFirstStepOf rdfs:domain :Procedure . :isFirstStepOf rdfs:range :Procedure ;+
+30;:Function owl:equivalentClass odrl:Function ;+

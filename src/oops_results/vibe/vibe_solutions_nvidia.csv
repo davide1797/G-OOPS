@@ -1,0 +1,11 @@
+﻿Pitfall;Axioms;Correct
+04;:vibe-ontology owl:imports :core ;-
+08;skos:broader rdfs:label "broader"@en . skos:broader rdfs:comment "A property indicating a broader concept."@en ;+
+11;skos:narrower rdfs:domain vibe:Aesthetic . skos:narrower rdfs:range vibe:Aesthetic ;+
+13;vibe:isRelatedWorkOf a owl:ObjectProperty . vibe:isRelatedWorkOf owl:inverseOf vibe:hasRelatedWork ;+
+22;-vibe:alternateName a owl:DatatypeProperty ;-
+28;-vibe:relatedTo a owl:SymmetricProperty ;-
+30;vibe:Activity owl:equivalentClass :Action ;+
+32;-vibe:Activity rdfs:label "Activity"@en ;-
+34;:Situation a owl:Class ;-
+35;vibe:isAbout a owl:ObjectProperty ;-

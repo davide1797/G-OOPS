@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+10;:IRI owl:disjointWith :Literal ;+
+11;:baseIRI rdfs:range :IRI ;-
+13;:predicateObjectMap owl:inverseOf :subjectMap ;+

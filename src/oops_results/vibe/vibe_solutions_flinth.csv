@@ -1,0 +1,11 @@
+﻿Pitfall;Axioms;Correct
+04;skos:Concept rdfs:subClassOf vibe:Aesthetic;+
+08;skos:broader rdfs:label "broader"@en;+
+11;skos:broader rdfs:domain skos:Concept. skos:broader rdfs:range skos:Concept;+
+13;vibe:hasRelatedWork owl:inverseOf vibe:hasRelatedWork;-
+22;vibe:alternateName rdfs:label "alternate name"@en;-
+28;-vibe:relatedTo owl:SymmetricProperty;-
+30;vibe:Activity owl:equivalentClass :Action;+
+32;vibe:Activity rdfs:label "Vibe Activity"@en;+
+34;:Situation a owl:Class;-
+35;isAbout a owl:ObjectProperty;-

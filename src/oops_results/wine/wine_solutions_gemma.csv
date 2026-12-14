@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+04;:AlsatianWine rdfs:subClassOf :FrenchWine ;+
+07;:CotesDOr rdfs:comment "Refers to wines from the Cotes d'Or region" ;-
+08;:DessertWine rdfs:label "Dessert Wine" . :DessertWine rdfs:comment "Wine designated for consumption with dessert or as a fortified wine";+
+11;:madeIntoWine rdfs:domain :WineGrape . :madeIntoWine rdfs:range :Wine ;+
+13;:hasVintageYearBack a owl:ObjectProperty ; owl:inverseOf :hasVintageYear . ;-
+29;-:locatedIn owl:TransitiveProperty ;-

@@ -1,0 +1,9 @@
+﻿Pitfall;Axioms;Correct
+04;dcterms:PeriodOfTime rdfs:subClassOf owl:Thing;-
+04;pro:RoleInTime rdfs:subClassOf prov:Entity ;+
+07;dcterms:MediaTypeOrExtent rdfs:subClassOf dcat:Resource ;-
+10;owl:Thing owl:disjointWith dcterms:PeriodOfTime ;-
+11;evaluated_target rdfs:domain owl:Thing . evaluated_target rdfs:range :EvaluationRequestStatus ;-
+13;is_change_of_status_of owl:inverseOf has_change_of_status ;+
+19;:isFirstStepOf rdfs:range [ a owl:Class  owl:unionOf ( pplan:MultiStep :Procedure ) ] ;-
+30;odrl:Action owl:equivalentClass :Action ;-

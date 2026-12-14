@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct
+10;:BlankNode owl:disjointWith :IRI ;+
+11;:baseIRI rdfs:range :IRI ;-
+13;:triplesMap a owl:ObjectProperty . :predicateObjectMap owl:inverseOf :triplesMap ;+

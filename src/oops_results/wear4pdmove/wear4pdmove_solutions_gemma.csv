@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+04;:TremorForPDPatient owl:sameAs :Tremor ;+
+08;:ActivitiesofDailyLiving rdfs:label "Activities of Daily Living"@en ;+
+11;:consistsOf rdfs:range :PD_Patient ;-
+13;:consistsOf owl:inverseOf :isConsistedOf ;+
+20;:PD_Patient rdfs:comment "A patient diagnosed with Parkinson's Disease (PD)" ;-
+22;:hasBradykinisiaOfUpperLimp rdfs:label "hasBradykinesiaOfUpperLimb"@en ;-

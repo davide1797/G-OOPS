@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+08;:block skos:prefLabel "Block" ;+
+10;:line owl:disjointWith :poi ;+
+13;:station_area_intersects_block owl:inverseOf :block_intersects_station_area ;+
+22;-:road_category rdfs:label "Road Category"@en . :road_category rdfs:label "roadCategory"@en ;-
+34;:Feature a owl:Class ;-

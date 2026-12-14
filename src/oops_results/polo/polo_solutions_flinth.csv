@@ -1,0 +1,6 @@
+﻿Pitfall;Axioms;Correct
+08;:hasExperimentType rdfs:label "Experiment Type"@en ;+
+10;:GasPhase owl:disjointWith :LiquidPhase ;+
+11;:hasConditions rdfs:domain :ExperimentState ;-
+13;:hasState owl:inverseOf :hasState ;+
+34;uo:UO_0000000 a owl:Class ;-

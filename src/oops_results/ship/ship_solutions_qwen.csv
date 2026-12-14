@@ -1,0 +1,5 @@
+﻿Pitfall;Axioms;Correct
+04;qudt:QuantityValue rdfs:subClassOf owl:Class ;-
+08;sosa:ObservableProperty rdfs:comment "Observables are properties or other things that can be observed" ;+
+11;qudt:hasUnit rdfs:domain qudt:QuantityValue . qudt:hasUnit rdfs:range qudt:Unit ;+
+13;sosa:hosts owl:inverseOf sosa:isHostedBy ;+

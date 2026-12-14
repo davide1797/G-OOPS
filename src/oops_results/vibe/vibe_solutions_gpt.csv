@@ -1,0 +1,10 @@
+﻿Pitfall;Axioms;Correct
+04;skos:Concept owl:equivalentClass :Concept ;
+08;EventType a owl:Class . EventType rdfs:label "Event Type"@en . EventType rdfs:comment "A category of events that occur within a certain context."@en ;+
+11;hasFocus a owl:ObjectProperty . hasFocus rdfs:domain owl:Thing . hasFocus rdfs:range owl:Thing ;-
+13;vibe:hasRelatedWork owl:inverseOf vibe:hasRelatedWork ;+
+22;vibe:url a owl:DatatypeProperty . vibe:url rdfs:label "url"@en ;-
+28;-vibe:relatedTo a owl:SymmetricProperty ;+
+30;vibe:Action owl:equivalentClass :Action ;-
+34;vibe:Situation a owl:Class ;-
+35;vibe:isAbout a owl:ObjectProperty ;-

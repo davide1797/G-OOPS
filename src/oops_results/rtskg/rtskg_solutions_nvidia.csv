@@ -1,0 +1,7 @@
+﻿Pitfall;Axioms;Correct
+08;skos:Concept a owl:Class . skos:Concept rdfs:label "Concept"@en . skos:Concept rdfs:comment "A concept in a knowledge organization system."@en ;+
+10;_:disjoint owl:members ( :line :poi_category :road_category :station :poi :road :block :borough :functional_area :station_area) ;+
+13;:station_area_intersects_block owl:inverseOf :block_intersects_station_area ;+
+22;:road_category skos:prefLabel "Road Category"@en ;-
+34;geo:Feature a owl:Class ;-
+35;geo:sfIntersects a owl:ObjectProperty ;-

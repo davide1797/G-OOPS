@@ -1,0 +1,8 @@
+﻿Pitfall;Axioms;Correct
+04;:SauvignonBlanc rdfs:subClassOf :Wine .;+
+07;-:CotesDOr a owl:Class . :SemillonOrSauvignonBlanc a owl:Class .;-
+08;:DessertWine rdfs:label "Dessert wine"@en . :DessertWine rdfs:comment "Sweet wine served as dessert" .;+
+11;:madeIntoWine rdfs:domain :WineGrape . :madeIntoWine rdfs:range :Wine;+
+13;:isLocatedIn a owl:ObjectProperty . :isLocatedIn owl:inverseOf :locatedIn ;-
+21;-:OtherTomatoBasedFoodCourse a owl:Class .;+
+29;-:locatedIn a owl:TransitiveProperty;-
