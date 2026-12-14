@@ -1,0 +1,12 @@
+02;"- :LaboratoryInstrument owl:equivalentClass :ScientificInstrument ;+
+04;"+ :PhysicalObject a owl:Class ; rdfs:label \"Physical Object\"@en . + :Instrument rdfs:subClassOf :PhysicalObject .";+
+05;"- :suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom . - :takeSunstancesFrom owl:inverseOf :suppliesSubstancesTo .";+
+07;"+ :CodingTheory a owl:Class ; rdfs:subClassOf :DataFormat ; rdfs:label \"Coding Theory\"@en . + :InformationTheory a owl:Class ; rdfs:subClassOf :DataFormat ; rdfs:label \"Information Theory\"@en . + :CodingAndInformationTheory owl:equivalentClass [ a owl:Class ; owl:unionOf (:CodingTheory :InformationTheory) ] .";-
+08;"+ :Electrochemistry rdfs:label \"Electrochemistry\"@en . + :Electrochemistry rdfs:comment \"A branch of chemistry that deals with the relationship between electrical energy and chemical change.\"@en .";+
+11;"+ :hasScientist rdfs:domain :ModernScience . + :hasScientist rdfs:range :Scientist .";+
+13;"+ :requiresKnowledgeFrom owl:inverseOf :isKnowledgeRequiredFor . + :isKnowledgeRequiredFor a owl:ObjectProperty ; rdfs:label \"is knowledge required for\"@en ; rdfs:domain :ModernScience ; rdfs:range :ModernScience .";+
+22;"+ :ComputerHumanInteraction a owl:Class ; rdfs:label \"Human Computer Interaction\"@en ; rdfs:subClassOf :SoftwareEngineering . + :Computer-HumanInteraction owl:deprecated true ; rdfs:subClassOf :ComputerHumanInteraction .";-
+24;"- :helpInDiscoveryOfPhenomenon rdfs:range [ a owl:Restriction ; owl:allValuesFrom <http://sweetontology.net/phen/Phenomenon> ; owl:onProperty :helpInDiscoveryOfPhenomenon ] . + :helpInDiscoveryOfPhenomenon rdfs:range <http://sweetontology.net/phen/Phenomenon> .";+
+30;"+ :Biotechnology owl:equivalentClass :Bioengineering .";+
+31;"- :OpticalPhysics owl:equivalentClass :Optics .";+
+34;"+ swrl:ClassAtom a owl:Class .";-

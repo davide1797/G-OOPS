@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+08; <http://cpwo.open.ac.uk/ontology/ohh#ProfessionalNetworks> a owl:Class ; rdfs:label "Professional Networks"@en-gb ; rdfs:comment "Professional networking sites or platforms"@en-gb .;+
+11; :endActImpactRelationship rdfs:range xsd:dateTime .;+
+13; :BelongsTo owl:inverseOf :LegislationHasClause.;+
+22; <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> a owl:Class ; rdfs:label "ZoomFlashing"@en-gb ; rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ohh#ImagedBasedSexualAbuseAct> .;+

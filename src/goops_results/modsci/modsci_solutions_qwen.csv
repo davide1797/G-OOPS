@@ -1,0 +1,7 @@
+Pitfall;Axioms;Correct
+05; - :suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom . ;+
+31; - :OpticalPhysics owl:equivalentClass :Optics . ;+
+08; + :Electrochemistry rdfs:label "Electrochemistry"@en . ;+
+04; + :Instrument rdfs:subClassOf obo:BFO_0000016 . ;+
+11; + :isInterestingToScientist rdfs:domain <http://sweetontology.net/phen/Phenomenon> . ;+
+13; + :requiresKnowledgeFrom a owl:asymmetricProperty ;+

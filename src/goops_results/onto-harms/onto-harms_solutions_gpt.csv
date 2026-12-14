@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+08;+ <http://cpwo.open.ac.uk/ontology/ohh#ProfessionalNetworks> rdfs:label "Professional Networks"@en-gb .;+
+11;+ skos:inScheme rdfs:domain skos:Concept . + skos:inScheme rdfs:range skos:ConceptScheme .;+
+13;+ :belongsToInverse a owl:ObjectProperty ; owl:inverseOf :belongsTo ; rdfs:label "belongsToInverse"@en-gb .;+
+22;+ <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> a owl:Class ; rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ohh#ImagedBasedSexualAbuseAct> ; rdfs:label "Zoom Flashing"@en-gb ; owl:equivalentClass <http://cpwo.open.ac.uk/ontology/ohh#Zoom-flashing> .;-

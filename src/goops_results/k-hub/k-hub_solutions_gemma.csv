@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+08;: Tool rdfs:label "Tool" ;+
+10;: :Action owl:disjointWith :Component.;+
+13;: :isStartedByPlan a owl:ObjectProperty ; rdfs:label "is started by plan" ; rdfs:domain <http://purl.org/net/p-plan#Step> ; rdfs:range <http://purl.org/net/p-plan#Plan> . :isStartedByPlan owl:inverseOf :startsWith .;+

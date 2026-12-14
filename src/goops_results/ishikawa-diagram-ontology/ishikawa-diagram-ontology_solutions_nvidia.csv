@@ -1,0 +1,5 @@
+04;pko:ProcedureExecution rdfs:subClassOf prov:Activity .;+
+08;prov:qualifiedAttributionOf rdfs:comment "The inverse of qualifiedAttribution, linking an Attribution to the Entity it attributes."@en .;+
+10;:CauseEffectType owl:disjointWith :DiagramType .;+
+11;oa:hasTarget rdfs:domain oa:Annotation . oa:hasTarget rdfs:range owl:Thing .;-
+13;:isRoleOf a owl:ObjectProperty . :isRoleOf rdfs:label "is role of"@en . :isRoleOf rdfs:subPropertyOf prov:wasRoleIn . :isRoleOf owl:inverseOf :hadRole . :hadRole owl:inverseOf :isRoleOf .;+

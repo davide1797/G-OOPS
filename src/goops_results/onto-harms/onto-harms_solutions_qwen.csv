@@ -1,0 +1,4 @@
+08;+ <http://cpwo.open.ac.uk/ontology/ohh#ProfessionalNetworks> rdfs:label "Professional Networks"@en-gb .;+
+11;+ skos:inScheme rdfs:domain skos:Concept ; rdfs:range skos:ConceptScheme .;+
+13;+ :belongsTo owl:inverseOf :hasLegislativeClause .;+
+22;- <http://cpwo.open.ac.uk/ontology/ohh#Zoom-flashing> rdfs:label "Zoom-flashing"@en-gb ; + <http://cpwo.open.ac.uk/ontology/ohh#Zoom-flashing> rdfs:label "ZoomFlashing"@en-gb .;-

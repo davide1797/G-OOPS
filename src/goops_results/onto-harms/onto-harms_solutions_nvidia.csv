@@ -1,0 +1,4 @@
+08;+ <http://cpwo.open.ac.uk/ontology/ohh#ProfessionalNetworks> rdfs:label "Professional Networks"@en-gb . + <http://cpwo.open.ac.uk/ontology/ohh#ProfessionalNetworks> rdfs:comment "A professional networking platform."@en-gb .;+
+11;+ skos:inScheme rdfs:domain skos:Concept . + skos:inScheme rdfs:range skos:ConceptScheme .;+
+13;+ :belongsTo owl:inverseOf :hasLegislativeClause . + :hasLegislativeClause owl:inverseOf :belongsTo .;+
+22;+ <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> a owl:Class . + <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> rdfs:label "Zoom flashing"@en-gb . + <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> rdfs:subClassOf <http://cpwo.open.ac.uk/ontology/ohh#ImagedBasedSexualAbuseAct> . + <http://cpwo.open.ac.uk/ontology/ohh#Zoom-flashing> owl:equivalentClass <http://cpwo.open.ac.uk/ontology/ohh#ZoomFlashing> . + <http://cpwo.open.ac.uk/ontology/ohh#Zoom-flashing> owl:deprecated true .;-

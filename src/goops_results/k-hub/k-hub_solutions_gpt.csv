@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+08;:Tool rdfs:label "Tool"@en . :Tool rdfs:comment "A tool used in maintenance procedures." ;+
+10;:Tool owl:disjointWith :Component ;+
+13;:startedBy a owl:ObjectProperty . :startsWith owl:inverseOf :startedBy ;+

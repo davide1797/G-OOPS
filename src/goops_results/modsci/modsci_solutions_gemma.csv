@@ -1,0 +1,12 @@
+Pitfall;Axioms;Correct
+02; - :AtomicPhysics owl:equivalentClass :MolecularPhysics;+
+04; + :BFO_0000017 rdfs:comment "A base class in the Basic Formal Ontology framework related to roles and conceptual entities."@en;-
+05; - :suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom;+
+07; + :CodingAndInformationTheory rdfs:label "Coding and Information Theory of Data Structures"@en;-
+08; + :Electrochemistry rdfs:comment "The study of chemical processes that involve electrical charge, connecting chemistry and electrodynamics."@en;+
+11; + :hasScientist rdfs:domain :ModernScience. :hasScientist rdfs:range :Scientist;+
+13; + :requiresKnowledgeFrom owl:inverseOf :requiresKnowledgeFrom;+
+22; + :Computer-HumanInteraction rdfs:comment "Computer Human Interaction (CHI) - Note: The class name uses a hyphen for stylistic purposes."@en;-
+24; - :helpInDiscoveryOfPhenomenon rdfs:range [ a owl:Restriction ; owl:onProperty :helpInDiscoveryOfPhenomenon ];-
+30; + :Paleontology owl:equivalentClass :Palaeontology;+
+31; - :OpticalPhysics owl:equivalentClass :Optics;+

@@ -1,0 +1,13 @@
+Pitfall;Axioms;Correct 
+02;+ :LaboratoryInstrument owl:equivalentClass :ScientificInstrument .;+
+04;- :Instrument a owl:Class .;+
+05;- :suppliesSubstancesTo owl:inverseOf :takeSunstancesFrom .;+
+07;- :CodingAndInformationTheory a owl:Class ;+
+08;+ :Electrochemistry rdfs:label "Electrochemistry" ;+
+11;+ :hasScientist rdfs:domain :ModernScience . + :hasScientist rdfs:range :Scientist .;+
+13;+ :requiresKnowledgeFrom owl:inverseOf :hasKnowledgeFrom .;+
+22;- :Computer-HumanInteraction a owl:Class . - :Computer-HumanInteraction rdfs:subClassOf :InformationSystems . + :ComputerHumanInteraction a owl:Class . + :ComputerHumanInteraction rdfs:subClassOf :InformationSystems .;+
+24;- :helpInDiscoveryOfPhenomenon rdfs:range;+
+30;+ :Biotechnology owl:equivalentClass :BiologicalEngineering .;+
+31;- :OpticalPhysics owl:equivalentClass :Optics .;-
+34;+ swrl:ClassAtom a owl:Class .;-

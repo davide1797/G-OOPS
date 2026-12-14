@@ -1,0 +1,3 @@
+Pitfall;Axioms;Correct
+04;prov:Entity a owl:Class . rdfs:label "Physical Entity"@en . rdfs:comment "Ref: https://www.w3.org/TR/prov-o/#Entity" .;-
+08;<http://www.w3.org/ns/mls#Run> a owl:Class . rdfs:label "MLS Run"@en . rdfs:comment "A process instance representing a run in MLSchema ontology." .;+

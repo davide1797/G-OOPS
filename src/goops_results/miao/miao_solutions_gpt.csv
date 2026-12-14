@@ -1,0 +1,3 @@
+Pitfall;Axioms;Correct
+04;<http://www.w3.org/ns/mls#Run> rdfs:subClassOf prov:Activity ;+
+08;<http://www.w3.org/ns/mls#Run> rdfs:label "Run"@en ;+

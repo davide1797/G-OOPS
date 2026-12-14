@@ -1,0 +1,2 @@
+04;+ <http://www.w3.org/ns/prov#Entity> rdfs:label "Entity"@en . + <http://www.w3.org/ns/prov#Entity> rdfs:comment "An entity is a physical, digital, conceptual, or other kind of thing with some fixed aspects."@en .;-
+08;+ <http://www.w3.org/ns/mls#Run> rdfs:label "Run"@en . + <http://www.w3.org/ns/mls#Run> rdfs:comment "A run represents the execution of a machine learning workflow."@en .;+

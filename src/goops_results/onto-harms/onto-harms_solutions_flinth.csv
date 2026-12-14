@@ -1,0 +1,4 @@
+08;+ ooh:ProfessionalNetworks rdfs:label "Professional Networks"@en-gb .;+
+11;+ skos:inScheme rdfs:domain skos:Concept . + skos:inScheme rdfs:range skos:ConceptScheme .;+
+13;+ :belongsTo rdfs:inverseOf :hasLegislativeClause .;+
+22;+ ooh:ZoomFlashing rdfs:subClassOf ooh:ImagedBasedSexualAbuseAct . - ooh:Zoom-flashing rdfs:subClassOf ooh:ImagedBasedSexualAbuseAct .;-
