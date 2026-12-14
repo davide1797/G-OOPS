@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;rtskg:class/station_name a owl:Class . rtskg:class/station_name rdfs:label "Station Name"@en .;+
+P03;rtskg:objectproperty/is_a a owl:ObjectProperty . rtskg:objectproperty/is_a rdfs:comment "This property incorrectly suggests an 'is' relationship where subclassing or rdf:type should be used"@en .;+
+P04;rtskg:class/random_concept a owl:Class . rtskg:class/random_concept rdfs:label "Random Concept"@en .;+
+P05;rtskg:objectproperty/poi_located_at_block_inverse a owl:ObjectProperty . rtskg:objectproperty/poi_located_at_block_inverse rdfs:label "is_located_in"@en .;-
+P06;rtskg:class/CycleConcept1 a owl:Class . rtskg:class/CycleConcept1 rdfs:subClassOf rtskg:class/CycleConcept2 . rtskg:class/CycleConcept2 a owl:Class . rtskg:class/CycleConcept2 rdfs:subClassOf rtskg:class/CycleConcept1 .;+
+P07;rtskg:class/mixed_urban_entity a owl:Class . rtskg:class/mixed_urban_entity rdfs:comment "This class inappropriately aggregates diverse concepts (eg,, POIs and administrative boundaries)"@en .;-
+P11;rtskg:class/fake_administrative_area a owl:Class . rtskg:class/fake_administrative_area rdfs:label "Fake Area"@en .;+
+P12;rtskg:objectproperty/undefined_property a owl:ObjectProperty . rtskg:objectproperty/undefined_property rdfs:label "undefined_property"@en .;-
+P19;rtskg:objectproperty/block_relates_to_borough a owl:ObjectProperty . rtskg:objectproperty/block_relates_to_borough rdfs:domain rtskg:class/block . rtskg:objectproperty/block_relates_to_borough a owl:ObjectProperty . rtskg:objectproperty/block_relates_to_borough rdfs:domain rtskg:class/poi .;+
+P20;rtskg:class/incorrect_meaning_class a owl:Class . rtskg:class/incorrect_meaning_class rdfs:label "Low Traffic Area"@en . rtskg:class/incorrect_meaning_class rdfs:comment "This class is reserved for very low density, quiet areas"@en .;-
+P21;rtskg:class/TemporaryBridgeClass a owl:Class . rtskg:class/TemporaryBridgeClass rdfs:comment "Temporary class used during schema evolution; should be deprecated"@en .;-
+P24;rtskg:objectproperty/circular_property a owl:ObjectProperty . rtskg:objectproperty/circular_property rdfs:domain rtskg:class/functional_area .;-
+P25;rtskg:objectproperty/is_related_symmetrically a owl:ObjectProperty . rtskg:objectproperty/is_related_symmetrically rdfs:domain rtskg:class/block .;-
+P26;rtskg:objectproperty/inverse_borough_is_adjacent_to_borough a owl:ObjectProperty . rtskg:objectproperty/inverse_borough_is_adjacent_to_borough rdfs:label "Inverse Adj"@en .;-
+P27;rtskg:objectproperty/misleading_intersection a owl:ObjectProperty . rtskg:objectproperty/misleading_intersection owl:equivalentProperty rtskg:objectproperty/road_intersects_borough .;-
+P28;rtskg:objectproperty/functional_area_dominates_block a owl:ObjectProperty . rtskg:objectproperty/functional_area_dominates_block rdfs:subPropertyOf rtskg:objectproperty/functional_area_dominates_block .;-
+P29;rtskg:objectproperty/causes_indirectly a owl:ObjectProperty . rtskg:objectproperty/causes_indirectly owl:TransitiveProperty .;-
+P31;rtskg:class/pseudo_boroughOwlEquivalentToBorough a owl:Class . rtskg:class/pseudo_boroughOwlEquivalentToBorough owl:equivalentClass rtskg:class/borough .;-

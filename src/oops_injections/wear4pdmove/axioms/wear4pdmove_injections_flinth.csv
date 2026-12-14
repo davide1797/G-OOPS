@@ -1,0 +1,18 @@
+:PD_Patient owl:equivalentClass :Patient .
+:is a owl:ObjectProperty .
+:UnconnectedClass a owl:Class .
+:performs owl:inverseOf :hasPersonalHealthRecord .
+:PD_Patient rdfs:subClassOf :PD_Patient .
+:PD_Patient owl:equivalentClass :Patient .
+:NewProperty rdfs:domain :Patient , :MedicalPrescription .
+:PD_Patient rdfs:label :MedicalPrescription .
+:Miscellaneous a owl:Class .
+:someNewIndividual a :SomeNewClass .
+:performs rdfs:subPropertyOf :performs .
+:performs owl:inverseOf :performs .
+:hasPersonalHealthRecord owl:SymmetricProperty .
+:hasTremor owl:equivalentProperty :hasRigidity .
+:hasTremor owl:SymmetricProperty .
+:performs owl:TransitiveProperty .
+:PD_Patient owl:equivalentClass :MedicalPrescription .
+:SomeClass rdfs:label "Untyped Class" .

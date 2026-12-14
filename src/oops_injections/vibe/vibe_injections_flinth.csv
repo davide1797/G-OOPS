@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;vibe:FashionSynonym a owl:Class .;+
+P03;vibe:hasSubgenre rdfs:subPropertyOf vibe:isAesthetic .;-
+P05;vibe:hasSubgenre owl:inverseOf vibe:hasSupergenre .;-
+P06;vibe:Artwork rdfs:subClassOf vibe:Aesthetic .;-
+P07;vibe:Fashion owl:equivalentClass vibe:Beauty .;-
+P10;-vibe:hasLocation rdfs:domain vibe:Thing .;+
+P12;-vibe:hasLocation rdfs:range vibe:Location .;+
+P19;vibe:hasLocation rdfs:domain vibe:Aesthetic .;+
+P20;vibe:Aesthetic owl:deprecated true .;-
+P21;vibe:Miscellaneous a owl:Class .;+
+P24;vibe:hasTheme rdfs:range vibe:Artwork .;-
+P25;vibe:hasSubgenre owl:inverseOf vibe:hasSubgenre .;+
+P26;vibe:relatedTo owl:inverseOf vibe:relatedTo .;+
+P27;vibe:hasSubgenre owl:equivalentProperty vibe:isSubgenreOf .;-
+P29;vibe:hasSubgenre owl:TransitiveProperty .;-
+P31;vibe:Anime owl:equivalentClass vibe:Artwork .;-

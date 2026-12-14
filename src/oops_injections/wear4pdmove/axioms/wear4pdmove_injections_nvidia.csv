@@ -1,0 +1,20 @@
+:ParkinsonsPatient a owl:Class ; rdfs:label "PD Patient"@en .
+:is a owl:ObjectProperty ., :ParkinsonsPatient :is :PD_Patient .
+:UnconnectedClass a owl:Class .
+:wrongInverse a owl:ObjectProperty ., :hasPersonalHealthRecord owl:inverseOf :wrongInverse .
+:ClassA a owl:Class ; rdfs:subClassOf :ClassB ., :ClassB a owl:Class ; rdfs:subClassOf :ClassA .
+:PatientSmartWatch a owl:Class ; rdfs:subClassOf :Patient , :SmartWatch .
+:HealthyPerson a owl:Class .
+:hasHealthRecord a owl:ObjectProperty ; rdfs:domain :Patient ; rdfs:range :PersonalHealthRecord .
+:hasPersonalHealthRecord rdfs:domain :Doctor .
+:someResource a owl:Thing ., :PD_Patient rdfs:label :someResource .
+:Miscellaneous a owl:Class ., :PD_Patient rdfs:subClassOf :Miscellaneous ., :SmartWatch rdfs:subClassOf :Miscellaneous .
+:patient_movement a owl:Class .
+:hasPart a owl:ObjectProperty ., :RecursiveClass a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty :hasPart ; owl:someValuesFrom :RecursiveClass ] .
+:selfInverse a owl:ObjectProperty ; owl:inverseOf :selfInverse .
+:inverseOfSymmetric a owl:ObjectProperty ., :symmetricProp a owl:SymmetricProperty ; owl:inverseOf :inverseOfSymmetric .
+:hasPersonalHealthRecord owl:equivalentProperty :performs .
+:hasPersonalHealthRecord a owl:SymmetricProperty .
+:hasPersonalHealthRecord a owl:TransitiveProperty .
+:Patient owl:equivalentClass :SmartWatch .
+:SomeClass a owl:Class ; rdfs:subClassOf :UntypedClass .

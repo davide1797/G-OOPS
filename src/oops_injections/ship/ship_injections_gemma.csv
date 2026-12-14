@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P02;ship:EngineAssembly a owl:Class . ship:EngineAssembly rdfs:subClassOf ship:EngineComp .;+
+P03;ship:is a owl:ObjectProperty . ship:is rdfs:label "is" .;+
+P05;ship:badInverse a owl:ObjectProperty . ship:badInverse rdfs:inverseOf sosa:hosts .;-
+P06;ship:EngineComponent rdfs:subClassOf ship:EnginePart .;+
+P06;ship:EnginePart rdfs:subClassOf ship:EngineComponent .;+
+P07;ship:StructuralConfiguration a owl:Class . ship:StructuralConfiguration rdfs:subClassOf ship:Structure .;-
+P10;ship:isPartof a owl:ObjectProperty . ship:isPartof rdfs:label "is part of" .;-
+P12;ship:description a owl:DatatypeProperty . ship:description rdfs:label "description" .;-
+P19;ship:hasStatus rdfs:range ship:AlarmThresholdRange .;-
+P19;ship:hasStatus rdfs:range sosa:FeatureOfInterest .;-
+P20;ship:EngineSensor rdfs:comment "Must always have an associated Device" .;-
+P21;ship:UnknownObject a owl:Class . ship:UnknownObject rdfs:label "Unknown Object" .;-
+P24;ship:AbstractSensor a owl:Class . ship:AbstractSensor rdfs:subClassOf ship:AbstractState .;-
+P24;ship:AbstractState rdfs:subClassOf ship:AbstractSensor .;-
+P25;ship:isSelfInverse a owl:ObjectProperty . ship:isSelfInverse rdfs:inverseOf ship:isSelfInverse .;-
+P26;ship:relationAInverse a owl:ObjectProperty . ship:relationAInverse rdfs:label "inverse relation A" . ship:relationAInverse rdfs:inverseOf ship:relationA .;-
+P27;ship:hasNormalizedValue a owl:ObjectProperty . ship:hasNormalizedValue rdfs:equivalentProperty ship:hasValueRange .;-
+P28;ship:isRelatedByShip a owl:ObjectProperty . ship:isRelatedByShip rdfs:label "is related by ship" . ship:isRelatedByShip owl:SymmetricProperty .;-
+P29;ship:precedes a owl:ObjectProperty . ship:precedes rdfs:label "precedes" . ship:precedes owl:TransitiveProperty .;-
+P31;ship:EngineComponent owl:equivalentClass ship:EnginePart .;-
+P34;ship:MysteryObject a owl:Class .;-

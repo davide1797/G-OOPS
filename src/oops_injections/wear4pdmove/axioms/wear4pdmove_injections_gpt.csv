@@ -1,0 +1,23 @@
+:Human a owl:Class
+:is a owl:ObjectProperty, :Patient :is :Human
+:UnconnectedClass a owl:Class
+:wrongInverse a owl:ObjectProperty, :wrongInverse owl:inverseOf :performs
+:ClassA a owl:Class, :ClassB a owl:Class, :ClassA rdfs:subClassOf :ClassB, :ClassB rdfs:subClassOf :ClassA
+:MixedConcept a owl:Class, :MixedConcept rdfs:subClassOf :Patient, :MixedConcept rdfs:subClassOf :SmartWatch
+:UnannotatedClass a owl:Class
+:untypedProperty a owl:DatatypeProperty
+:DisjointClassA a owl:Class, :DisjointClassB a owl:Class
+:hasAge a owl:DatatypeProperty, :hasAge rdfs:domain :Patient
+:sameAsProp a owl:ObjectProperty, :identicalToProp a owl:ObjectProperty
+:multiDomainProp a owl:ObjectProperty, :multiDomainProp rdfs:domain :Patient, :multiDomainProp rdfs:domain :Doctor
+:Patient rdfs:label :Human
+:MiscClass a owl:Thing
+:different_name a owl:Class
+:RecursiveClass a owl:Class, :RecursiveClass rdfs:subClassOf :RecursiveClass
+:selfInverse a owl:ObjectProperty, :selfInverse owl:inverseOf :selfInverse
+:knows a owl:SymmetricProperty, :knowsInverse a owl:ObjectProperty, :knowsInverse owl:inverseOf :knows
+:propA a owl:ObjectProperty, :propB a owl:ObjectProperty, :propA owl:equivalentObjectProperties :propB
+:symWrong a owl:ObjectProperty, :symWrong owl:symmetricProperty :symWrong
+:transWrong a owl:ObjectProperty, :transWrong owl:transitiveProperty :transWrong
+:EquivalentClass1 a owl:Class, :EquivalentClass2 a owl:Class, :EquivalentClass1 owl:equivalentClass :EquivalentClass2
+:UntypedClass a :SomeThing

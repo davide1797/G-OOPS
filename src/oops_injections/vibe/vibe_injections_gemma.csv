@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;vibe:DesignAesthetic a owl:Class . vibe:DesignAesthetic rdfs:label "Design Aesthetic"@en . vibe:DesignAesthetic rdfs:subClassOf vibe:Aesthetic .;+
+P03;vibe:isAestheticType a owl:ObjectProperty . vibe:isAestheticType rdfs:label "is aesthetic type"@en . vibe:isAestheticType rdfs:domain vibe:Aesthetic . vibe:isAestheticType rdfs:range vibe:Aesthetic .;-
+P05;vibe:isPrerequisiteFor a owl:ObjectProperty . vibe:isPrerequisiteFor rdfs:label "is prerequisite for"@en . vibe:isPrerequisiteFor owl:inverseOf vibe:hasPrerequisite .;-
+P06;vibe:ComplexRole a owl:Class . vibe:ComplexRole rdfs:subClassOf vibe:IconicFigure .;-
+P07;vibe:ArtifactAndFood a owl:Class . vibe:ArtifactAndFood rdfs:label "Artifact and Food"@en . vibe:ArtifactAndFood rdfs:comment "Merging Art and Food into one conceptual category" .;-
+P10;vibe:isAssociatedWithTheme a owl:ObjectProperty . vibe:isAssociatedWithTheme rdfs:label "is associated with theme"@en . vibe:isAssociatedWithTheme rdfs:range vibe:Theme .;-
+P12;vibe:hasMaterialDescription a owl:ObjectProperty . vibe:hasMaterialDescription rdfs:label "has material description"@en . vibe:hasMaterialDescription rdfs:domain vibe:Artwork .;-
+P19;vibe:isPartOfEntity a owl:ObjectProperty . vibe:isPartOfEntity rdfs:label "is part of entity"@en . vibe:isPartOfEntity rdfs:domain vibe:City . vibe:isPartOfEntity rdfs:range vibe:Brand .;-
+P20;vibe:isGeneralized a owl:ObjectProperty . vibe:isGeneralized rdfs:label "is generalized"@en . vibe:isGeneralized owl:comment "This property is symmetric" .;-
+P21;vibe:EphemeralConcept a owl:Class . vibe:EphemeralConcept rdfs:label "Ephemeral Concept"@en . vibe:EphemeralConcept rdfs:comment "A conceptual class with no defined domain or necessary role" .;-
+P24;vibe:RecursiveAesthetic a owl:Class . vibe:RecursiveAesthetic rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty vibe:hasSubgenre . _:b0 owl:minCardinality "1"^^xsd:nonNegativeInteger .;-
+P25;vibe:doublyReversible a owl:ObjectProperty . vibe:doublyReversible owl:inverseOf vibe:doublyReversible .;-
+P26;vibe:isRelatedToReverse a owl:ObjectProperty . vibe:isRelatedToReverse owl:inverseOf vibe:relatedTo .;-
+P27;vibe:hasConceptualMeaning a owl:ObjectProperty . vibe:hasConceptualMeaning owl:equivalentProperty vibe:hasTheme .;-
+P29;vibe:isSupersededByStrongly a owl:ObjectProperty . vibe:isSupersededByStrongly owl:transitive .;-
+P31;vibe:DesignatedAesthetic a owl:Class . vibe:DesignatedAesthetic owl:equivalentClass vibe:Aesthetic .;-

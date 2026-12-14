@@ -1,0 +1,18 @@
+rdfs:seeAlso <http://w3id.org/rml/core/> .,rdfs:subClassOf :ExpressionMap^^xsd:string^+rdfs:label "Expression Map"^^xsd:string^
+rdfs:label "Triples Map"@en ,rdfs:label "Term Map"@en
+rdfs:seeAlso <http://w3id.org/rml/missing/>
+:subject owl:inverseProperty :predicate
+:rdfs:subClassOf :ExpressionMap ,rdfs:subClassOf :SubjectMap
+:rdfs:subClassOf rdfs:Class^,rdfs:subClassOf xsd:string
+rdfs:label "Expression Map"@en^,rdfs:comment "^"^^
+:rdfs:domain :Join
+rdfs:domain rdfs:Class,xsd:string^,rdfs:range rdfs:Class,xsd:string
+:baseIRI a owl:ObjectProperty ;rdfs:domain :TriplesMap ,dcterms:title "base IRI"@en
+:ChildMap,rdf:type :ExpressionMap
+:subject owl:inverseProperty :subject^,rdfs:label "predicate" ,rdfs:label "object"
+:joinCondition owl:inverseOf :joinCondition
+:reference owl:equivalentProperty :template^
+rdfs:subClassOf rdfs:Class^,rdfs:domain xsd:string
+rdfs:label "object" ,rdfs:label "subject"
+rdfs:seeAlso :TriplesMap^,rdfs:label "Triples Map"@en ,rdfs:label "Term Map"@en
+:Anything a owl:Class ;

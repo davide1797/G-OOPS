@@ -1,0 +1,16 @@
+vibe:DesignAesthetic a owl:Class ; rdfs:label "Design Aesthetic"@en ; rdfs:subClassOf vibe:Aesthetic .
+vibe:isAestheticType a owl:ObjectProperty ; rdfs:label "is aesthetic type"@en ; rdfs:domain vibe:Aesthetic ; rdfs:range vibe:Aesthetic .
+vibe:isPrerequisiteFor a owl:ObjectProperty ; rdfs:label "is prerequisite for"@en ; owl:inverseOf vibe:hasPrerequisite .
+vibe:ComplexRole a owl:Class ; rdfs:subClassOf vibe:IconicFigure .
+vibe:ArtifactAndFood a owl:Class ; rdfs:label "Artifact and Food"@en ; rdfs:comment "Merging Art and Food into one conceptual category." .
+vibe:isAssociatedWithTheme a owl:ObjectProperty ; rdfs:label "is associated with theme"@en ; rdfs:range vibe:Theme .
+vibe:hasMaterialDescription a owl:ObjectProperty ; rdfs:label "has material description"@en ; rdfs:domain vibe:Artwork .
+vibe:isPartOfEntity a owl:ObjectProperty ; rdfs:label "is part of entity"@en ; rdfs:domain vibe:City ; rdfs:range vibe:Brand .
+vibe:isGeneralized a owl:ObjectProperty ; rdfs:label "is generalized"@en ; owl:comment "This property is symmetric." .
+vibe:EphemeralConcept a owl:Class ; rdfs:label "Ephemeral Concept"@en ; rdfs:comment "A conceptual class with no defined domain or necessary role." .
+vibe:RecursiveAesthetic a owl:Class ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty vibe:hasSubgenre ; owl:minCardinality "1"^^xsd:nonNegativeInteger ] .
+vibe:doublyReversible a owl:ObjectProperty ; owl:inverseOf vibe:doublyReversible .
+vibe:isRelatedToReverse a owl:ObjectProperty ; owl:inverseOf vibe:relatedTo .
+vibe:hasConceptualMeaning a owl:ObjectProperty ; owl:equivalentProperty vibe:hasTheme .
+vibe:isSupersededByStrongly a owl:ObjectProperty ; owl:transitive .
+vibe:DesignatedAesthetic a owl:Class ; owl:equivalentClass vibe:Aesthetic .

@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:PersonSynonym1 a owl:Class . :PersonSynonym2 a owl:Class . :PersonSynonym1 rdfs:label "Person" . :PersonSynonym2 rdfs:label "Person";+
+P03;"is a owl:ObjectProperty . :Person a owl:Class . :Human a owl:Class . :Person :is :Human";+
+P04;:UnconnectedClass a owl:Class;+
+P05;:parentOf a owl:ObjectProperty . :childOf a owl:ObjectProperty . :parentOf rdfs:inverseOf :childOf;-
+P06;:ClassA a owl:Class . :ClassB a owl:Class . :ClassA rdfs:subclassOf :ClassB . :ClassB rdfs:subclassOf :ClassA;+
+P07;:Person a owl:Class . :City a owl:Class . :Mixed a owl:Class . :Mixed rdfs:subClassOf :Person . :Mixed rdfs:subClassOf :City;-
+P08;:NoAnnotationClass a owl:Class;+
+P12;:hasFeature a owl:ObjectProperty;+
+P19;:hasPart a owl:ObjectProperty . :hasPart rdfs:domain :Vehicle . :hasPart rdfs:domain :Building . :Vehicle a owl:Class . :Building a owl:Class;+
+P20;:misusedProperty a owl:ObjectProperty . :misusedProperty dcterms:creator "John Doe";-
+P21;:Misc a owl:Class;+
+P22;:my_property a owl:ObjectProperty;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:subClassOf :RecursiveClass;+
+P25;:InverseSelf a owl:ObjectProperty . :InverseSelf rdfs:inverseOf :InverseSelf;+
+P26;:symmetricProperty a owl:ObjectProperty . :symmetricProperty owl:SymmetricProperty . :symmetricProperty rdfs:inverseOf :otherProperty . :otherProperty a owl:ObjectProperty;+
+P27;:propA a owl:ObjectProperty . :propB a owl:ObjectProperty . :propA owl:equivalentProperty :propB;-
+P28;:badSym a owl:ObjectProperty . :badSym a owl:SymmetricProperty;-
+P29;:badTrans a owl:ObjectProperty . :badTrans a owl:TransitiveProperty;-
+P31;:ClassX a owl:Class . :ClassY a owl:Class . :ClassX a owl:equivalentClass :ClassY;-
+P34;:UntypedClass rdfs:label "Untyped Class";-

@@ -1,0 +1,16 @@
+vibe:Aesthetic owl:equivalentClass skos:Concept .\nvibe:name owl:equivalentProperty skos:prefLabel .
+vibe:Aesthetic a owl:Class ; rdfs:subClassOf skos:Concept .\nvibe:Artwork owl:sameAs skos:Concept .
+vibe:hasCreator owl:inverseOf vibe:relatedTo .
+vibe:ColorPalette rdfs:subClassOf vibe:Aesthetic .\nvibe:Aesthetic rdfs:subClassOf skos:Concept .
+vibe:Person rdfs:subClassOf skos:Concept .
+vibe:testProperty a owl:ObjectProperty .\nvibe:testProperty2 a owl:DatatypeProperty .
+vibe:testProperty3 a owl:ObjectProperty ; rdfs:range xsd:string .\nvibe:testProperty4 a owl:ObjectProperty ; rdfs:domain skos:Concept .
+vibe:testProperty5 a owl:ObjectProperty ; rdfs:domain skos:Concept , vibe:Aesthetic .\nvibe:testProperty6 a owl:ObjectProperty ; rdfs:range xsd:string , vibe:Aesthetic .
+skos:prefLabel rdfs:comment "This is wrong annotation"@en . vibe:testProperty7 rdfs:label ""@en .
+vibe:CatchAll a owl:Class ; rdfs:subClassOf owl:Thing .
+vibe:ColorPalette rdfs:subClassOf [ a owl:Restriction ; owl:minCardinality "1"^^xsd:nonNegativeInteger ; owl:onProperty vibe:hasColorPalette ] , vibe:ColorPalette .\nvibe:Aesthetic rdfs:subClassOf [ a owl:Restriction ; owl:minCardinality "1"^^xsd:nonNegativeInteger ; owl:onProperty vibe:associatedSubculture ] , vibe:Subculture .
+vibe:testProp owl:inverseOf vibe:testProp .
+vibe:relatedTo owl:inverseOf vibe:relatedTo .
+vibe:hasCreator owl:equivalentProperty vibe:coinedBy .\nvibe:associatedSubculture owl:equivalentProperty vibe:influencedBy .
+vibe:overlapsWith owl:TransitiveProperty , owl:SymmetricProperty .\nvibe:influenced a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:domain vibe:Aesthetic ; rdfs:range vibe:Aesthetic .
+vibe:Artwork owl:equivalentClass skos:Concept .\nvibe:Aesthetic owl:equivalentClass vibe:Subculture .

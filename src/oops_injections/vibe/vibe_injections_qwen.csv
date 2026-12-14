@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;vibe:Aesthetic owl:equivalentClass skos:Concept . vibe:name owl:equivalentProperty skos:prefLabel .;-
+P03;vibe:Aesthetic a owl:Class . vibe:Aesthetic rdfs:subClassOf skos:Concept . vibe:Artwork owl:sameAs skos:Concept .;-
+P05;vibe:hasCreator owl:inverseOf vibe:relatedTo .;+
+P06;vibe:ColorPalette rdfs:subClassOf vibe:Aesthetic . vibe:Aesthetic rdfs:subClassOf skos:Concept .;-
+P07;vibe:Person rdfs:subClassOf skos:Concept .;-
+P10;vibe:testProperty a owl:ObjectProperty . vibe:testProperty2 a owl:DatatypeProperty .;-
+P12;vibe:testProperty3 a owl:ObjectProperty . vibe:testProperty3 rdfs:range xsd:string . vibe:testProperty4 a owl:ObjectProperty . vibe:testProperty4 rdfs:domain skos:Concept .;-
+P19;vibe:testProperty5 a owl:ObjectProperty . vibe:testProperty5 rdfs:domain skos:Concept . vibe:testProperty5 rdfs:domain vibe:Aesthetic . vibe:testProperty6 a owl:ObjectProperty . vibe:testProperty6 rdfs:range xsd:string . vibe:testProperty6 rdfs:range vibe:Aesthetic .;+
+P20;skos:prefLabel rdfs:comment "This is wrong annotation"@en . vibe:testProperty7 rdfs:label ""@en .;-
+P21;vibe:CatchAll a owl:Class . vibe:CatchAll rdfs:subClassOf owl:Thing .;-
+P24;vibe:ColorPalette rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:minCardinality "1"^^xsd:nonNegativeInteger . _:b0 owl:onProperty vibe:hasColorPalette . vibe:ColorPalette rdfs:subClassOf vibe:ColorPalette . vibe:Aesthetic rdfs:subClassOf _:b1 . _:b1 a owl:Restriction . _:b1 owl:minCardinality "1"^^xsd:nonNegativeInteger . _:b1 owl:onProperty vibe:associatedSubculture . vibe:Aesthetic rdfs:subClassOf vibe:Subculture .;+
+P25;vibe:testProp owl:inverseOf vibe:testProp .;+
+P26;vibe:relatedTo owl:inverseOf vibe:relatedTo .;+
+P27;vibe:hasCreator owl:equivalentProperty vibe:coinedBy . vibe:associatedSubculture owl:equivalentProperty vibe:influencedBy .;+
+P29;vibe:overlapsWith a owl:TransitiveProperty . vibe:overlapsWith a owl:SymmetricProperty . vibe:influenced a owl:ObjectProperty . vibe:influenced a owl:TransitiveProperty . vibe:influenced rdfs:domain vibe:Aesthetic . vibe:influenced rdfs:range vibe:Aesthetic .;-
+P31;vibe:Artwork owl:equivalentClass skos:Concept . vibe:Aesthetic owl:equivalentClass vibe:Subculture .;-

@@ -1,0 +1,18 @@
+ship:Vessel a owl:Class ; rdfs:label "Vessel" ; rdfs:comment "Represents physical structures that host an associated engine or general sensors." ; rdfs:subClassOf sosa:Platform .
+ship:is a owl:ObjectProperty ; rdfs:label "is" ., ship:EngineSensor ship:is sosa:Sensor .
+sosa:observes owl:inverseOf sosa:observedProperty .
+ship:A a owl:Class ; rdfs:subClassOf ship:B ., ship:B a owl:Class ; rdfs:subClassOf ship:A .
+ship:SensorPlatform a owl:Class ; rdfs:subClassOf sosa:Sensor, sosa:Platform .
+ship:hasLocation a owl:ObjectProperty ; rdfs:label "has location" ; rdfs:range geo1:SpatialThing .
+ship:unknownProperty a owl:ObjectProperty .
+ship:hasSensorProperty rdfs:domain ship:EngineSensor .
+ship:EngineSensor dcterms:title "Engine Sensor Title" .
+ship:Miscellaneous a owl:Class ., ship:Device rdfs:subClassOf ship:Miscellaneous ., ship:EngineComp rdfs:subClassOf ship:Miscellaneous ., ship:Structure rdfs:subClassOf ship:Miscellaneous .
+ship:RecursiveClass a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:unionOf ( ship:RecursiveClass ship:Device ) ] .
+ship:connectedTo a owl:ObjectProperty ; owl:inverseOf ship:connectedTo .
+ship:symmetricProp a owl:ObjectProperty ; owl:SymmetricProperty true ., ship:anotherProp a owl:ObjectProperty ; owl:inverseOf ship:symmetricProp .
+sosa:hosts owl:equivalentProperty ship:hasSensorProperty .
+sosa:hosts a owl:SymmetricProperty .
+sosa:hosts a owl:TransitiveProperty .
+ship:EngineSensor owl:equivalentClass ship:GeneralSensor .
+ship:Device rdfs:subClassOf ship:UntypedClass .

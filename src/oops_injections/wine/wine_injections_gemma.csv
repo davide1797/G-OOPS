@@ -1,0 +1,13 @@
+﻿Pitfall;Axioms;Correct
+P02;:wines a owl:Class . :wines rdfs:subClassOf :Wine .;-
+P31;:Winery owl:equivalentClass :Region .;-
+P03;:hasType a owl:ObjectProperty . :hasType rdfs:domain :Wine . :hasType rdfs:range owl:Thing . :A is a B a owl:ObjectProperty . :A is a B rdfs:domain :Wine . :A is a B rdfs:range :Wine .;-
+P12;:isVeryGood a owl:ObjectProperty . :isVeryGood rdfs:range owl:Thing .;-
+P10;:hasAFlavor a owl:ObjectProperty . :hasAFlavor rdfs:range :WineFlavor .;-
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;-
+P28;:isAssociatedNotSymmetrically a owl:ObjectProperty . :isAssociatedNotSymmetrically a owl:SymmetricProperty . :isAssociatedNotSymmetrically rdfs:domain :Wine .;-
+P05;:isAssociatedWith a owl:ObjectProperty . :isAssociatedWith owl:inverseOf :hasColor .;-
+P19;:complexProperty a owl:ObjectProperty . :complexProperty rdfs:domain :Wine . :complexProperty rdfs:range :WineBody . :complexProperty also a owl:ObjectProperty . :complexProperty also rdfs:domain :Winery . :complexProperty also rdfs:range :WineColor .;-
+P20;:Wine a owl:Class . :Wine rdfs:label "wine"@en . :Wine rdfs:label "vin"@fr . :Wine rdfs:comment "A comment is here"@fr .;-
+P06;:CycleClassA a owl:Class . :CycleClassA rdfs:subClassOf :CycleClassB . :CycleClassB a owl:Class . :CycleClassB rdfs:subClassOf :CycleClassA .;-
+P34;:UntypedEntity a owl:Class .;-

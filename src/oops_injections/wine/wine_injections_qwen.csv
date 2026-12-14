@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:RedTableWine owl:equivalentClass :RedWine .;+
+P03;:AmericanWine a :CaliforniaWine .;-
+P05;:hasBody owl:inverseOf :hasSugar .;+
+P06;:WhiteWine rdfs:subClassOf :RedWine . :RedWine rdfs:subClassOf :WhiteWine .;+
+P10;:missingDomainProp a owl:ObjectProperty . :missingDomainProp rdfs:range :Region .;-
+P12;:missingRangeProp a owl:ObjectProperty . :missingRangeProp rdfs:domain :Wine .;-
+P19;:hasFlavor rdfs:range :White . :hasFlavor rdfs:range :RedTableWine .;-
+P20;:hasBody a owl:AnnotationProperty .;-
+P22;:US_Region a :Region .;-
+P25;:adjacentRegion owl:inverseOf :adjacentRegion .;-
+P26;:locatedIn a owl:SymmetricProperty . :locatedIn owl:inverseOf :locatedIn .;-
+P27;:hasSugar owl:equivalentProperty :hasFlavor .;-
+P28;:locatedIn a owl:SymmetricProperty .;-
+P31;:RedWine owl:equivalentClass :WhiteWine .;-
+P34;:NewUntypedClass a owl:Class .;-

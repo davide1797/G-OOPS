@@ -1,0 +1,15 @@
+:RedWineSynonym a owl:Class .
+:is a owl:ObjectProperty . , :RedWine :is :Wine .
+:madeFromGrape owl:inverseOf :hasMaker .
+:Wine rdfs:subClassOf :RedWine . , :RedWine rdfs:subClassOf :Wine .
+:hasRegion a owl:ObjectProperty .
+:hasLabel a owl:ObjectProperty , :hasLabel rdfs:range :WineLabel .
+:hasBody rdfs:domain :Region .
+:label a owl:ObjectProperty , :Wine :label "Wine" .
+:wineCategory a owl:Class .
+:hasSame a owl:ObjectProperty , :hasSame owl:inverseOf :hasSame .
+:connectedTo a owl:ObjectProperty , :connectedTo owl:inverseOf :adjacentRegion .
+:hasFlavor owl:equivalentProperty :hasSugar .
+locatedIn a owl:SymmetricProperty .
+:Wine owl:equivalentClass :Region .
+:MysteryWine rdfs:subClassOf :Wine .

@@ -1,0 +1,13 @@
+:RedWineSynonym rdfs:subClassOf :RedWine .
+:is a owl:ObjectProperty .
+:hasMaker owl:inverseOf :madeIntoWine .
+:RedWine rdfs:subClassOf :DryRedWine .
+:hasMaker rdfs:domain :Winery . , :hasMaker rdfs:domain :Wine .
+:RedWine owl:deprecated true .
+:redWine a owl:Class .
+:hasMaker owl:inverseOf :hasMaker .
+:adjacentRegion owl:inverseOf :locatedIn .
+:hasBody owl:equivalentProperty :hasFlavor .
+:hasMaker owl:SymmetricProperty .
+:RedWine owl:equivalentClass :DryWine .
+:NewWine a owl:Class .

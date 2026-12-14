@@ -1,0 +1,20 @@
+:SynonymA a owl:Class ; rdfs:comment "Synonym concept 1"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :SynonymB a owl:Class ; rdfs:comment "Synonym concept 2"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :SynonymA rdfs:subClassOf :SynonymB .
+:isRealConcept a owl:Class ; rdfs:label "isRealConcept"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :ConceptX a owl:Class ; rdfs:label "ConceptX"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :ConceptX :isRealConcept .
+:UnrelatedSource a owl:Class ; rdfs:label "Unrelated Source"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .
+:myWrongRelationship a owl:ObjectProperty ; rdfs:label "My Wrong Relationship"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :myWrongRelationshipInverse a owl:ObjectProperty ; rdfs:label "My Wrong Relationship Inverse"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :myWrongRelationship owl:inverseOf :myWrongRelationshipInverse .
+:CycleClassA a owl:Class ; rdfs:label "Cycle Class A"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :CycleClassB a owl:Class ; rdfs:label "Cycle Class B"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :CycleClassA rdfs:subClassOf :CycleClassB . :CycleClassB rdfs:subClassOf :CycleClassA .
+:BlankNode rdfs:subClassOf :ExpressionMap .
+:missingAnnotationProp a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .
+:missingRangeProp a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .
+:inconsistentDomainProp a owl:ObjectProperty ; rdfs:label "Inconsistent Domain Prop"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :inconsistentRangeProp a owl:ObjectProperty ; rdfs:label "Inconsistent Range Prop"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :inconsistentDomainProp rdfs:domain :TriplesMap ; :inconsistentDomainProp rdfs:domain :Join .
+:TriplesMap rdfs:comment "This class represents a data source, but it also describes the colour scheme."@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .
+:Color a owl:Class ; rdfs:label "Color"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .
+:dataSource a owl:Class ; rdfs:label "DataSource"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :data_source a owl:Class ; rdfs:label "data_source"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :dataSource rdfs:subClassOf :data_source .
+:partOf a owl:ObjectProperty ; rdfs:label "partOf"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :largeComponent a owl:Class ; rdfs:label "Large Component"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :partComponent a owl:Class ; rdfs:label "Part Component"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :largeComponent :partOf :partComponent . :partComponent :partOf :largeComponent .
+:selfInverseProp a owl:ObjectProperty ; rdfs:label "Self Inverse Property"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :selfInverseProp owl:inverseOf :selfInverseProp .
+:isAssociatedWith a owl:ObjectProperty ; rdfs:label "Is Associated With"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :isRelatedInverse a owl:ObjectProperty ; rdfs:label "Is Related Inverse"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :isAssociatedWith owl:inverseOf :isRelatedInverse .
+:predicate a owl:EquivalentProperty :object .
+:canBeMemberOf a owl:ObjectProperty ; rdfs:label "Can Be Member Of"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :canBeMemberOf owl:propertyChainAxiom ( :canBeMemberOf o :isContainedIn ) .
+:isPredecessorOf a owl:ObjectProperty ; rdfs:label "Is Predecessor Of"@en ; rdfs:isDefinedBy <http://w3id.org/rml/core/> . :isPredecessorOf owl:TransitiveProperty .
+:ChildMap owl:equivalentClass :TriplesMap .
+:UnknownMap a owl:Class ; rdfs:isDefinedBy <http://w3id.org/rml/core/> .

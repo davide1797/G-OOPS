@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;ship:Vessel a owl:Class . ship:Vessel rdfs:label "Vessel" . ship:Vessel rdfs:comment "Represents physical structures that host an associated engine or general sensors" . ship:Vessel rdfs:subClassOf sosa:Platform .;-
+P03;ship:is a owl:ObjectProperty . ship:is rdfs:label "is" . , ship:EngineSensor ship:is sosa:Sensor .;+
+P05;sosa:observes owl:inverseOf sosa:observedProperty .;+
+P06;ship:A a owl:Class . ship:A rdfs:subClassOf ship:B . , ship:B a owl:Class . ship:B rdfs:subClassOf ship:A .;-
+P07;ship:SensorPlatform a owl:Class . ship:SensorPlatform rdfs:subClassOf sosa:Sensor . ship:SensorPlatform rdfs:subClassOf sosa:Platform .;-
+P10;ship:hasLocation a owl:ObjectProperty . ship:hasLocation rdfs:label "has location" . ship:hasLocation rdfs:range geo1:SpatialThing .;-
+P12;ship:unknownProperty a owl:ObjectProperty .;-
+P19;ship:hasSensorProperty rdfs:domain ship:EngineSensor .;-
+P20;ship:EngineSensor dcterms:title "Engine Sensor Title" .;-
+P21;ship:Miscellaneous a owl:Class . , ship:Device rdfs:subClassOf ship:Miscellaneous . , ship:EngineComp rdfs:subClassOf ship:Miscellaneous . , ship:Structure rdfs:subClassOf ship:Miscellaneous .;-
+P24;ship:RecursiveClass a owl:Class . ship:RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:unionOf ( ship:RecursiveClass ship:Device ) .;-
+P25;ship:connectedTo a owl:ObjectProperty . ship:connectedTo owl:inverseOf ship:connectedTo .;-
+P26;ship:symmetricProp a owl:ObjectProperty . ship:symmetricProp owl:SymmetricProperty true . , ship:anotherProp a owl:ObjectProperty . ship:anotherProp owl:inverseOf ship:symmetricProp .;-
+P27;sosa:hosts owl:equivalentProperty ship:hasSensorProperty .;-
+P28;sosa:hosts a owl:SymmetricProperty .;-
+P29;sosa:hosts a owl:TransitiveProperty .;-
+P31;ship:EngineSensor owl:equivalentClass ship:GeneralSensor .;-
+P34;ship:Device rdfs:subClassOf ship:UntypedClass .;-

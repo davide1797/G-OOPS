@@ -1,0 +1,16 @@
+vibe:Style a owl:Class ; rdfs:label "Style"@en ; rdfs:comment "A synonym for Aesthetic"@en .
+vibe:is a owl:ObjectProperty ; rdfs:domain vibe:Album ; rdfs:range vibe:MusicWork .,  vibe:Album vibe:is vibe:MusicWork .
+vibe:hasCreator owl:inverseOf vibe:hasRelatedWork .
+vibe:MusicWork rdfs:subClassOf vibe:Album .
+vibe:EdibleMusic a owl:Class ; rdfs:subClassOf vibe:FoodItem, vibe:MusicWork .
+vibe:hasTag a owl:ObjectProperty ; rdfs:range vibe:Motif .
+vibe:hasTag2 a owl:ObjectProperty ; rdfs:domain vibe:Aesthetic .
+vibe:hasColorPalette rdfs:domain vibe:Artwork .
+<https://w3id.org/vibe-ontology> vibe:hasColorPalette "misused annotation" .
+vibe:Miscellaneous a owl:Class ; rdfs:subClassOf vibe:Aesthetic, vibe:Artwork, vibe:Agent .
+vibe:RecursiveClass a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( vibe:RecursiveClass vibe:Aesthetic ) ] .
+vibe:related a owl:ObjectProperty ; owl:inverseOf vibe:related .
+vibe:overlapsWith owl:inverseOf vibe:relatedTo .
+vibe:hasSubgenre owl:equivalentProperty vibe:hasRelatedWork .
+vibe:hasColorPalette a owl:TransitiveProperty .
+vibe:Album owl:equivalentClass vibe:Song .

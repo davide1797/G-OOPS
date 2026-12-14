@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;rtskg:class/rail_transit_station a owl:Class .;-
+P03;rtskg:objectproperty/is a owl:ObjectProperty .;+
+P04;rtskg:class/unconnected a owl:Class .;+
+P05;rtskg:objectproperty/station_area_belongs_to_station owl:inverseOf rtskg:objectproperty/station_belongs_to_line .;+
+P06;rtskg:class/station rdfs:subClassOf rtskg:class/line . , rtskg:class/line rdfs:subClassOf rtskg:class/station .;-
+P07;rtskg:class/station owl:equivalentClass rtskg:class/borough .;-
+P11;-rtskg:class/station owl:disjointWith rtskg:class/road .;+
+P12;rtskg:objectproperty/new_property a owl:ObjectProperty .;-
+P19;rtskg:objectproperty/poi_locates_at_block rdfs:domain rtskg:class/poi . , rtskg:objectproperty/poi_locates_at_block rdfs:domain rtskg:class/station .;-
+P20;rtskg:class/station owl:deprecated true .;-
+P21;rtskg:class/miscellaneous a owl:Class .;+
+P24;rtskg:objectproperty/station_has_parent rdfs:subPropertyOf rtskg:objectproperty/station_has_parent .;+
+P25;rtskg:objectproperty/station_area_locates_at_borough owl:inverseOf rtskg:objectproperty/station_area_locates_at_borough .;+
+P26;rtskg:objectproperty/borough_is_adjacent_to_borough owl:inverseOf rtskg:objectproperty/borough_is_adjacent_to_borough .;+
+P27;rtskg:objectproperty/poi_locates_at_block owl:equivalentProperty rtskg:objectproperty/poi_locates_at_station_area .;+
+P28;rtskg:objectproperty/station_area_belongs_to_station owl:symmetric true .;-
+P29;rtskg:objectproperty/station_belongs_to_line owl:transitive true .;-
+P31;rtskg:class/station owl:equivalentClass rtskg:class/road .;-

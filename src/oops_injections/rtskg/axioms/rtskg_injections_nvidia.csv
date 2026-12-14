@@ -1,0 +1,16 @@
+<https://w3id.org/rtskg/ontology/class/SubwayStation> a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/station> ; rdfs:label "Subway Station"@en .
+<https://w3id.org/rtskg/ontology/objectproperty/is> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/rtskg/ontology/class/station> ; rdfs:range <https://w3id.org/rtskg/ontology/class/line> .
+<https://w3id.org/rtskg/ontology/class/UnconnectedClass> a owl:Class ; rdfs:label "Unconnected Class"@en .
+<https://w3id.org/rtskg/ontology/objectproperty/station_has_station_area> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/station_area_belongs_to_station> ; rdfs:domain <https://w3id.org/rtskg/ontology/class/station_area> ; rdfs:range <https://w3id.org/rtskg/ontology/class/station> .
+<https://w3id.org/rtskg/ontology/class/CycleClass1> a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/CycleClass2> . , + <https://w3id.org/rtskg/ontology/class/CycleClass2> a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/CycleClass1> .
+<https://w3id.org/rtskg/ontology/class/StationRoad> a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/station> , <https://w3id.org/rtskg/ontology/class/road> .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_has_poi_category> rdfs:domain <https://w3id.org/rtskg/ontology/class/road> .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_has_poi_category> rdfs:label <https://w3id.org/rtskg/ontology/class/poi_category> .
+<https://w3id.org/rtskg/ontology/class/Miscellaneous> a owl:Class ; rdfs:label "Miscellaneous"@en .
+<https://w3id.org/rtskg/ontology/objectproperty/hasPart> a owl:ObjectProperty . , + <https://w3id.org/rtskg/ontology/class/RecursiveClass> a owl:Class ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/rtskg/ontology/objectproperty/hasPart> ; owl:someValuesFrom <https://w3id.org/rtskg/ontology/class/RecursiveClass> ] .
+<https://w3id.org/rtskg/ontology/objectproperty/selfInverse> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/selfInverse> .
+<https://w3id.org/rtskg/ontology/objectproperty/borough_is_adjacent_to_borough> a owl:SymmetricProperty . , + <https://w3id.org/rtskg/ontology/objectproperty/borough_is_adjacent_to_borough_inverse> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/borough_is_adjacent_to_borough> .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_has_poi_category> owl:equivalentProperty <https://w3id.org/rtskg/ontology/objectproperty/road_has_road_category> .
+<https://w3id.org/rtskg/ontology/objectproperty/station_belongs_to_line> a owl:SymmetricProperty .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_locates_at_block> a owl:TransitiveProperty .
+<https://w3id.org/rtskg/ontology/class/station> owl:equivalentClass <https://w3id.org/rtskg/ontology/class/road> .

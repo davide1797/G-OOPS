@@ -1,0 +1,17 @@
+<https://w3id.org/rtskg/ontology/class/rail_transit_station> a owl:Class .
+<https://w3id.org/rtskg/ontology/objectproperty/is> a owl:ObjectProperty .
+<https://w3id.org/rtskg/ontology/class/unconnected> a owl:Class .
+<https://w3id.org/rtskg/ontology/objectproperty/station_area_belongs_to_station> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/station_belongs_to_line> .
+<https://w3id.org/rtskg/ontology/class/station> rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/line> . ,  <https://w3id.org/rtskg/ontology/class/line> rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/station> .
+<https://w3id.org/rtskg/ontology/class/station> owl:equivalentClass <https://w3id.org/rtskg/ontology/class/borough> .
+<https://w3id.org/rtskg/ontology/objectproperty/new_property> a owl:ObjectProperty .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_locates_at_block> rdfs:domain <https://w3id.org/rtskg/ontology/class/poi> . ,  <https://w3id.org/rtskg/ontology/objectproperty/poi_locates_at_block> rdfs:domain <https://w3id.org/rtskg/ontology/class/station> .
+<https://w3id.org/rtskg/ontology/class/station> owl:deprecated true .
+<https://w3id.org/rtskg/ontology/class/miscellaneous> a owl:Class .
+<https://w3id.org/rtskg/ontology/objectproperty/station_has_parent> rdfs:subPropertyOf <https://w3id.org/rtskg/ontology/objectproperty/station_has_parent> .
+<https://w3id.org/rtskg/ontology/objectproperty/station_area_locates_at_borough> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/station_area_locates_at_borough> .
+<https://w3id.org/rtskg/ontology/objectproperty/borough_is_adjacent_to_borough> owl:inverseOf <https://w3id.org/rtskg/ontology/objectproperty/borough_is_adjacent_to_borough> .
+<https://w3id.org/rtskg/ontology/objectproperty/poi_locates_at_block> owl:equivalentProperty <https://w3id.org/rtskg/ontology/objectproperty/poi_locates_at_station_area> .
+<https://w3id.org/rtskg/ontology/objectproperty/station_area_belongs_to_station> owl:symmetric true .
+<https://w3id.org/rtskg/ontology/objectproperty/station_belongs_to_line> owl:transitive true .
+<https://w3id.org/rtskg/ontology/class/station> owl:equivalentClass <https://w3id.org/rtskg/ontology/class/road> .

@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:Human a owl:Class .;+
+P03;:is a owl:ObjectProperty . :Patient :is :Human .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:wrongInverse a owl:ObjectProperty . :wrongInverse owl:inverseOf :performs .;-
+P06;:ClassA a owl:Class . :ClassB a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:MixedConcept a owl:Class . :MixedConcept rdfs:subClassOf :Patient . :MixedConcept rdfs:subClassOf :SmartWatch .;-
+P08;:UnannotatedClass a owl:Class .;+
+P10;:untypedProperty a owl:DatatypeProperty .;+
+P11;:DisjointClassA a owl:Class . :DisjointClassB a owl:Class .;+
+P12;:hasAge a owl:DatatypeProperty . :hasAge rdfs:domain :Patient .;-
+P13;:sameAsProp a owl:ObjectProperty . :identicalToProp a owl:ObjectProperty .;+
+P19;:multiDomainProp a owl:ObjectProperty . :multiDomainProp rdfs:domain :Patient . :multiDomainProp rdfs:domain :Doctor .;+
+P20;:Patient rdfs:label :Human .;+
+P21;:MiscClass a owl:Thing .;-
+P22;:different_name a owl:Class .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:subClassOf :RecursiveClass .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;+
+P26;:knows a owl:SymmetricProperty . :knowsInverse a owl:ObjectProperty . :knowsInverse owl:inverseOf :knows .;+
+P27;:propA a owl:ObjectProperty . :propB a owl:ObjectProperty . :propA owl:equivalentObjectProperties :propB .;-
+P28;:symWrong a owl:ObjectProperty . :symWrong owl:symmetricProperty :symWrong .;-
+P29;:transWrong a owl:ObjectProperty . :transWrong owl:transitiveProperty :transWrong .;-
+P31;:EquivalentClass1 a owl:Class . :EquivalentClass2 a owl:Class . :EquivalentClass1 owl:equivalentClass :EquivalentClass2 .;-
+P34;:UntypedClass a :SomeThing .;-

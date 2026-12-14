@@ -1,0 +1,18 @@
+ship:EngineSensorSynonym a owl:Class ; rdfs:label "Engine Sensor" .
+ship:is a owl:ObjectProperty ; rdfs:label "is" , ship:EngineSensor ship:is ship:Sensor .
+ship:hasSensorProperty owl:inverseOf ship:hasSystemCapability .
+ship:Device rdfs:subClassOf ship:EngineComp , ship:EngineComp rdfs:subClassOf ship:Device .
+ship:CombinedPlatform a owl:Class ; rdfs:subClassOf ship:Device , ship:GeneralSensor .
+ship:hasUnspecifiedDomainProperty a owl:ObjectProperty .
+ship:hasUnspecifiedRangeProperty a owl:ObjectProperty ; rdfs:domain ship:Device .
+ship:hasMultipleDomainProperty a owl:ObjectProperty ; rdfs:domain ship:Device ; rdfs:domain ship:Structure .
+ship:hasSensorProperty a owl:AnnotationProperty .
+ship:Misc a owl:Class .
+ship:RecursiveClass a owl:Class ; rdfs:subClassOf ship:RecursiveClass .
+ship:hasSensorProperty owl:inverseOf ship:hasSensorProperty .
+ship:SymmetricProp a owl:ObjectProperty ; owl:SymmetricProperty ; owl:inverseOf ship:SymmetricProp .
+ship:hasSensorProperty owl:equivalentProperty ship:hasSystemCapability .
+sosa:madeObservation owl:SymmetricProperty .
+sosa:madeObservation owl:TransitiveProperty .
+ship:AggregatedObservation owl:equivalentClass ship:AnomalyObservation .
+ex:SomeClass a ex:SomeClass .

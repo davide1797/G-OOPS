@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;wear4pd:DailyDosagePlan rdfs:label "Daily Dosage Plan Synonym"@en . wear4pd:DailyDosagePlanSynonym a owl:NamedIndividual . wear4pd:DailyDosagePlanSynonym a wear4pd:DailyDosagePlan .;-
+P03;wear4pd:Patient is a owl:Class .;-
+P04;wear4pd:OrphanElement a owl:NamedIndividual . wear4pd:OrphanElement rdfs:label "Orphan Element"@en .;+
+P05;wear4pd:wrongInverseProperty1 a owl:ObjectProperty . wear4pd:wrongInverseProperty1 owl:inverseOf :wrongInverseProperty2 .;-
+P06;wear4pd:CycleClassA a owl:Class . wear4pd:CycleClassA rdfs:subClassOf :CycleClassB . wear4pd:CycleClassB a owl:Class . wear4pd:CycleClassB rdfs:subClassOf :CycleClassA .;+
+P07;wear4pd:MixedConcepts a owl:Class . wear4pd:MixedConcepts rdfs:subClassOf mdo:ActivitiesofDailyLiving . wear4pd:MixedConcepts rdfs:subClassOf pmdo:BradykinesiaofUpperLimb .;-
+P08;wear4pd:UnannotatedProperty a owl:DatatypeProperty .;+
+P10;wear4pd:IncompleteObjectProperty a owl:ObjectProperty .;+
+P11;wear4pd:ShouldBeDisjointClass a owl:Class . wear4pd:ShouldBeDisjointClass rdfs:label "Should Be Disjoint"@en .;+
+P12;wear4pd:PropertyWithoutDomainOrRange a owl:DatatypeProperty .;-
+P13;wear4pd:AdditionalEquivalentProp rdfs:domain :PersonalHealthRecord . wear4pd:AdditionalEquivalentProp rdfs:range :PersonalHealthRecord .;+
+P19;wear4pd:MultiDomainProperty a owl:ObjectProperty . wear4pd:MultiDomainProperty rdfs:domain :Patient . wear4pd:MultiDomainProperty rdfs:domain :PD_Patient . wear4pd:MultiDomainProperty rdfs:range mdo:ActivitiesofDailyLiving . wear4pd:MultiDomainProperty rdfs:range pmdo:BradykinesiaofUpperLimb .;+
+P20;wear4pd:AnnotatedDataTypeProperty a owl:DatatypeProperty . wear4pd:AnnotatedDataTypeProperty rdfs:comment "This is incorrectly placed on a datatype property"@en .;+
+P21;wear4pd:MiscellaneousClass a owl:Class . wear4pd:MiscellaneousClass rdfs:label "Miscellaneous Concepts"@en .;+
+P22;wear4pd:InconsistentNaming1 a owl:Class . wear4pd:InconsistentNaming2 a owl:Class .;+
+P24;wear4pd:RecursiveProperty owl:sameAs :RecursiveProperty .;+
+P25;wear4pd:SelfInverseProperty a owl:ObjectProperty . wear4pd:SelfInverseProperty owl:inverseOf :SelfInverseProperty .;+
+P26;wear4pd:SymmetricWithInverse a owl:ObjectProperty . wear4pd:SymmetricWithInverse a owl:symmetric . wear4pd:SymmetricWithInverse owl:inverseOf wear4pd:SymmetricWithInverse .;+
+P27;wear4pd:WrongEquivalentProp1 rdfs:label "Property 1"@en . wear4pd:WrongEquivalentProp1 owl:equivalentProperty :wrongEquivalentProp2 .;-
+P28;wear4pd:AsymmetricProperty a owl:ObjectProperty . wear4pd:AsymmetricProperty rdfs:label "isParentOf"@en . wear4pd:AsymmetricProperty a owl:symmetric .;-
+P29;wear4pd:NonTransitiveProperty a owl:ObjectProperty . wear4pd:NonTransitiveProperty rdfs:label "siblingOf"@en . wear4pd:NonTransitiveProperty a owl:transitive .;-
+P31;wear4pd:WrongEquivalentClass1 rdfs:subClassOf :PersonalHealthRecord . wear4pd:WrongEquivalentClass1 owl:equivalentClass :DailyDosagePlan .;-
+P34;wear4pd:NoTypeClass a owl:NamedIndividual . wear4pd:NoTypeClass a owl:Class .;-

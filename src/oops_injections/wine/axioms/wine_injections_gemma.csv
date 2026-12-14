@@ -1,0 +1,12 @@
+:wines a owl:Class ; rdfs:subClassOf :Wine
+:Winery owl:equivalentClass :Region
+:hasType a owl:ObjectProperty ; rdfs:domain :Wine rdfs:range owl:Thing ; :A is a B a owl:ObjectProperty ; rdfs:domain :Wine rdfs:range :Wine
+:isVeryGood a owl:ObjectProperty ; rdfs:range owl:Thing
+:hasAFlavor a owl:ObjectProperty ; rdfs:range :WineFlavor
+:selfInverse a owl:ObjectProperty ; owl:inverseOf :selfInverse
+:isAssociatedNotSymmetrically a owl:ObjectProperty ; owl:SymmetricProperty ; rdfs:domain :Wine
+:isAssociatedWith a owl:ObjectProperty ; owl:inverseOf :hasColor
+:complexProperty a owl:ObjectProperty ; rdfs:domain :Wine ; rdfs:range :WineBody ; :complexProperty also a owl:ObjectProperty ; rdfs:domain :Winery ; rdfs:range :WineColor
+:Wine a owl:Class ; rdfs:label "wine"@en, "vin"@fr ; rdfs:comment "A comment is here"@fr
+:CycleClassA a owl:Class ; rdfs:subClassOf :CycleClassB; :CycleClassB a owl:Class ; rdfs:subClassOf :CycleClassA
+:UntypedEntity a owl:Class

@@ -1,0 +1,15 @@
+:Vino a owl:Class . :Vino rdfs:subClassOf :Wine .
+:is a owl:ObjectProperty . :RedWine :is :Wine .
+:hasMaker owl:inverseOf :madeFromGrape .
+:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .
+:hasVintage a owl:ObjectProperty . :hasVintage rdfs:range :VintageYear .
+:relatedTo a owl:ObjectProperty .
+:hasMaker rdfs:domain :Wine . :hasMaker rdfs:domain :Vintage .
+:Wine owl:imports <http://example.org> .
+:red_wine a owl:Class . :red_wine rdfs:subClassOf :Wine . :has_maker a owl:ObjectProperty .
+:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .
+:adjacentRegion owl:inverseOf :adjacentRegion .
+:hasMaker owl:equivalentProperty :madeFromGrape .
+:hasMaker a owl:SymmetricProperty .
+:RedWine owl:equivalentClass :WhiteWine .
+:UntypedClass rdfs:subClassOf :Wine .

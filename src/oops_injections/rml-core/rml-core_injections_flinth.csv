@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:IRI owl:equivalentClass :URI .;+
+P03;:is a owl:ObjectProperty .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:childMap owl:inverseOf :parentMap .;-
+P06;:ExpressionMap rdfs:subClassOf :TermMap .;-
+P07;:IRI rdfs:subClassOf :Literal .;-
+P08;:NewClass a owl:Class .;+
+P12;:NewProperty a owl:ObjectProperty .;+
+P19;:subjectMap rdfs:domain :SubjectMap .;-
+P20;:foaf:name a owl:ObjectProperty .;-
+P21;:Misc a owl:Class .;+
+P22;:MyClass a owl:Class .;+
+P24;:TermMap rdfs:subClassOf :TermMap .;+
+P25;:childMap owl:inverseOf :childMap .;+
+P26;:subject a owl:SymmetricProperty . . :subjectMap owl:inverseOf :subjectMap .;+
+P27;:subject owl:equivalentProperty :predicate .;-
+P28;:subject a owl:SymmetricProperty .;-
+P29;:subject a owl:TransitiveProperty .;-
+P31;:TermMap owl:equivalentClass :SubjectMap .;-
+P34;:NewClass rdfs:subClassOf :TermMap .;-

@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;vibe:CoolAesthetic a owl:Class . vibe:CoolAesthetic rdfs:label 'Cool Aesthetic' . vibe:CoolAesthetic rdfs:comment 'Synonym of vibe:Aesthetic';+
+P03;vibe:is a owl:ObjectProperty . vibe:Aesthetic vibe:is vibe:Beauty;+
+P05;vibe:hasCreator owl:inverseOf vibe:hasCreator;-
+P06;vibe:CycleA a owl:Class . vibe:CycleA rdfs:subClassOf vibe:CycleB . vibe:CycleB a owl:Class . vibe:CycleB rdfs:subClassOf vibe:CycleA;+
+P07;vibe:MixedClass a owl:Class . vibe:MixedClass rdfs:subClassOf _:b0 . _:b0 a owl:Class . _:b0 owl:unionOf (vibe:ArtistRole vibe:Platform);-
+P10;vibe:hasFlavor a owl:ObjectProperty . vibe:hasFlavor rdfs:label 'has flavor';-
+P12;vibe:hasOrigin a owl:ObjectProperty . vibe:hasOrigin rdfs:label 'has origin';-
+P19;vibe:hasFeature a owl:ObjectProperty . vibe:hasFeature rdfs:range vibe:Theme . vibe:hasFeature rdfs:domain vibe:Artwork . vibe:hasFeature rdfs:domain vibe:MusicWork;+
+P20;vibe:misannotation a owl:AnnotationProperty . vibe:hasCreator vibe:misannotation vibe:ArtistRole;-
+P21;vibe:DeadClass a owl:Class . vibe:DeadClass rdfs:subClassOf owl:Nothing;-
+P24;vibe:RecursiveAesthetic a owl:Class . vibe:RecursiveAesthetic owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:intersectionOf (vibe:RecursiveAesthetic vibe:MusicWork);+
+P25;vibe:hasSame a owl:ObjectProperty . vibe:hasSame owl:inverseOf vibe:hasSame;+
+P26;vibe:overlapsWith2 a owl:ObjectProperty . vibe:overlapsWith2 owl:inverseOf vibe:overlapsWith;+
+P27;vibe:hasCreator owl:equivalentProperty vibe:hasPrimaryPlatform ;+
+P29;vibe:hasCreator rdf:type owl:TransitiveProperty ;+
+P31;vibe:ArtistRole owl:equivalentClass vibe:Platform .;-

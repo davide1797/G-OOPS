@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;ship:EngineSensorAlt owl:equivalentClass ship:EngineSensor .;+
+P03;-ship:GeneralSensor rdfs:subClassOf sosa:Sensor . ship:GeneralSensor owl:sameAs sosa:ObservableProperty .;-
+P05;ship:hasSensorProperty owl:inverseOf sosa:isObservedBy .;+
+P06;sosa:Platform rdfs:subClassOf ship:EngineComp .;-
+P07;ship:GeneralSensor rdfs:subClassOf foaf:Person .;-
+P10;-sosa:resultTime rdfs:domain sosa:Observation .;+
+P12;-ship:hasSensorProperty rdfs:range ship:SensorProperty .;+
+P19;sosa:hosts rdfs:domain ship:Device .;+
+P20;dc:title rdfs:subClassOf owl:Class .;-
+P21;ship:MiscellaneousConcept a owl:Class .;+
+P24;sosa:Observation rdfs:subClassOf sosa:Observation .;+
+P25;sosa:isHostedBy owl:inverseOf sosa:isHostedBy .;+
+P26;ship:relatedTo owl:inverseOf ship:relatedTo .;-
+P27;ship:hasSensorProperty owl:equivalentProperty sosa:isObservedBy .;-
+P28;sosa:madeObservation owl:symmetricProperty .;+
+P29;sosa:hosts owl:transitiveProperty .;+
+P31;-ship:AlarmThresholdRange owl:disjointWith ship:NormValueRange . ship:AlarmThresholdRange owl:equivalentClass ship:NormValueRange .;-
+P34;ship:PitfallUnconstrainedClass a owl:Class . ship:PitfallUnconstrainedClass rdfs:label "Unconstrained Entity" .;-

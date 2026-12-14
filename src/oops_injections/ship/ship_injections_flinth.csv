@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;ship:MainEngineSensor owl:equivalentClass ship:EngineSensor .;+
+P03;ship:EngineSensor ship:isEngineComponent ship:EngineComp .;-
+P05;sosa:observes owl:inverseOf sosa:madeBySensor .;-
+P06;ship:EngineSensor rdfs:subClassOf ship:EngineComp .;-
+P07;ship:EngineSensor owl:equivalentClass ship:GeneralSensor .;-
+P10;ship:hasComponent a owl:ObjectProperty .;-
+P12;ship:monitors a owl:ObjectProperty .;-
+P19;sosa:hosts rdfs:domain sosa:Platform . sosa:hosts rdfs:domain sosa:Sensor .;-
+P20;ship:EngineSensor foaf:homepage ship:EngineComp .;-
+P21;ship:Miscellaneous a owl:Class .;-
+P24;ship:EngineSensor rdfs:subClassOf ship:EngineSensor .;-
+P25;sosa:hosts owl:inverseOf sosa:hosts .;-
+P26;sosa:hosts a owl:SymmetricProperty . , sosa:hosts owl:inverseOf sosa:hosts .;-
+P27;sosa:hosts owl:equivalentProperty sosa:observes .;-
+P28;sosa:observes a owl:SymmetricProperty .;-
+P29;sosa:hosts a owl:TransitiveProperty .;-
+P31;ship:EngineSensor owl:equivalentClass ship:GeneralSensor .;-
+P34;ship:NewThing rdfs:label "New" .;-

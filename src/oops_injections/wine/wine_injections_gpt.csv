@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:RedWineSynonym a owl:Class .;+
+P03;:is a owl:ObjectProperty . :RedWine :is :Wine .;+
+P05;:madeFromGrape owl:inverseOf :hasMaker .;-
+P06;:Wine rdfs:subClassOf :RedWine . :RedWine rdfs:subClassOf :Wine .;+
+P10;:hasRegion a owl:ObjectProperty .;-
+P12;:hasLabel a owl:ObjectProperty . :hasLabel rdfs:range :WineLabel .;-
+P19;:hasBody rdfs:domain :Region .;-
+P20;:label a owl:ObjectProperty . :Wine :label "Wine" .;-
+P22;:wineCategory a owl:Class .;-
+P25;:hasSame a owl:ObjectProperty . :hasSame owl:inverseOf :hasSame .;-
+P26;:connectedTo a owl:ObjectProperty . :connectedTo owl:inverseOf :adjacentRegion .;-
+P27;:hasFlavor owl:equivalentProperty :hasSugar .;-
+P28;locatedIn a owl:SymmetricProperty .;-
+P31;:Wine owl:equivalentClass :Region .;-
+P34;:MysteryWine rdfs:subClassOf :Wine .;-

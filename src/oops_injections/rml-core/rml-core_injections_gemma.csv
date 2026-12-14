@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:SynonymA a owl:Class . :SynonymA rdfs:comment "Synonym concept 1"@en . :SynonymA rdfs:isDefinedBy :core . :SynonymB a owl:Class . :SynonymB rdfs:comment "Synonym concept 2"@en . :SynonymB rdfs:isDefinedBy :core . :SynonymA rdfs:subClassOf :SynonymB .;+
+P03;:isRealConcept a owl:Class . :isRealConcept rdfs:label "isRealConcept"@en . :isRealConcept rdfs:isDefinedBy :core . :ConceptX a owl:Class . :ConceptX rdfs:label "ConceptX"@en . :ConceptX rdfs:isDefinedBy :core . :ConceptX :isRealConcept .;+
+P04;:UnrelatedSource a owl:Class . :UnrelatedSource rdfs:label "Unrelated Source"@en . :UnrelatedSource rdfs:isDefinedBy :core .;-
+P05;:myWrongRelationship a owl:ObjectProperty . :myWrongRelationship rdfs:label "My Wrong Relationship"@en . :myWrongRelationship rdfs:isDefinedBy :core . :myWrongRelationshipInverse a owl:ObjectProperty . :myWrongRelationshipInverse rdfs:label "My Wrong Relationship Inverse"@en . :myWrongRelationshipInverse rdfs:isDefinedBy :core . :myWrongRelationship owl:inverseOf :myWrongRelationshipInverse .;-
+P06;:CycleClassA a owl:Class . :CycleClassA rdfs:label "Cycle Class A"@en . :CycleClassA rdfs:isDefinedBy :core . :CycleClassB a owl:Class . :CycleClassB rdfs:label "Cycle Class B"@en . :CycleClassB rdfs:isDefinedBy :core . :CycleClassA rdfs:subClassOf :CycleClassB . :CycleClassB rdfs:subClassOf :CycleClassA .;+
+P07;:BlankNode rdfs:subClassOf :ExpressionMap .;-
+P08;:missingAnnotationProp a owl:ObjectProperty . :missingAnnotationProp rdfs:isDefinedBy :core .;+
+P12;:missingRangeProp a owl:ObjectProperty . :missingRangeProp rdfs:isDefinedBy :core .;+
+P19;:inconsistentDomainProp a owl:ObjectProperty . :inconsistentDomainProp rdfs:label "Inconsistent Domain Prop"@en . :inconsistentDomainProp rdfs:isDefinedBy :core . :inconsistentRangeProp a owl:ObjectProperty . :inconsistentRangeProp rdfs:label "Inconsistent Range Prop"@en . :inconsistentRangeProp rdfs:isDefinedBy :core . :inconsistentDomainProp rdfs:domain :TriplesMap . :inconsistentDomainProp rdfs:domain :Join .;+
+P20;:TriplesMap rdfs:comment "This class represents a data source, but it also describes the colour scheme"@en . :TriplesMap rdfs:isDefinedBy :core .;-
+P21;:Color a owl:Class . :Color rdfs:label "Color"@en . :Color rdfs:isDefinedBy :core .;+
+P22;:dataSource a owl:Class . :dataSource rdfs:label "DataSource"@en . :dataSource rdfs:isDefinedBy :core . :data_source a owl:Class . :data_source rdfs:label "data_source"@en . :data_source rdfs:isDefinedBy :core . :dataSource rdfs:subClassOf :data_source .;+
+P24;:partOf a owl:ObjectProperty . :partOf rdfs:label "partOf"@en . :partOf rdfs:isDefinedBy :core . :largeComponent a owl:Class . :largeComponent rdfs:label "Large Component"@en . :largeComponent rdfs:isDefinedBy :core . :partComponent a owl:Class . :partComponent rdfs:label "Part Component"@en . :partComponent rdfs:isDefinedBy :core . :largeComponent :partOf :partComponent . :partComponent :partOf :largeComponent .;+
+P25;:selfInverseProp a owl:ObjectProperty . :selfInverseProp rdfs:label "Self Inverse Property"@en . :selfInverseProp rdfs:isDefinedBy :core . :selfInverseProp owl:inverseOf :selfInverseProp .;+
+P26;:isAssociatedWith a owl:ObjectProperty . :isAssociatedWith rdfs:label "Is Associated With"@en . :isAssociatedWith rdfs:isDefinedBy :core . :isRelatedInverse a owl:ObjectProperty . :isRelatedInverse rdfs:label "Is Related Inverse"@en . :isRelatedInverse rdfs:isDefinedBy :core . :isAssociatedWith owl:inverseOf :isRelatedInverse .;+
+P27;:predicate a owl:EquivalentProperty :object .;-
+P28;:canBeMemberOf a owl:ObjectProperty . :canBeMemberOf rdfs:label "Can Be Member Of"@en . :canBeMemberOf rdfs:isDefinedBy :core . :canBeMemberOf owl:propertyChainAxiom ( :canBeMemberOf o :isContainedIn ) .;-
+P29;:isPredecessorOf a owl:ObjectProperty . :isPredecessorOf rdfs:label "Is Predecessor Of"@en . :isPredecessorOf rdfs:isDefinedBy :core . :isPredecessorOf owl:TransitiveProperty .;-
+P31;:ChildMap owl:equivalentClass :TriplesMap .;-
+P34;:UnknownMap a owl:Class . :UnknownMap rdfs:isDefinedBy :core .;-

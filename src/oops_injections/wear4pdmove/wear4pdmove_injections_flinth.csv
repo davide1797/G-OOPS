@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:PD_Patient owl:equivalentClass :Patient .;+
+P03;:is a owl:ObjectProperty .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:performs owl:inverseOf :hasPersonalHealthRecord .;+
+P06;:PD_Patient rdfs:subClassOf :PD_Patient .;-
+P07;:PD_Patient owl:equivalentClass :Patient .;-
+P08;-:PD_Patient rdfs:label "PD Patient"@en .;+
+P10;-:hasPersonalHealthRecord rdfs:domain :Patient .;+
+P11;-:Patient owl:disjointWith :MedicalPrescription .;+
+P12;-:hasTremor rdfs:range xsd:boolean .;-
+P13;-:hasTremor owl:equivalentProperty :hasRigidity .;+
+P19;:NewProperty rdfs:domain :Patient . :NewProperty rdfs:domain :MedicalPrescription .;+
+P20;:PD_Patient rdfs:label :MedicalPrescription .;+
+P21;:Miscellaneous a owl:Class .;+
+P22;:someNewIndividual a :SomeNewClass .;+
+P24;:performs rdfs:subPropertyOf :performs .;+
+P25;:performs owl:inverseOf :performs .;+
+P26;:hasPersonalHealthRecord owl:SymmetricProperty .;+
+P27;:hasTremor owl:equivalentProperty :hasRigidity .;-
+P28;:hasTremor owl:SymmetricProperty .;+
+P29;:performs owl:TransitiveProperty .;+
+P31;:PD_Patient owl:equivalentClass :MedicalPrescription .;-
+P34;:SomeClass rdfs:label "Untyped Class" .;-

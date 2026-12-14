@@ -1,0 +1,21 @@
+ship:EngineAssembly a owl:Class ; rdfs:subClassOf ship:EngineComp .
+ship:is a owl:ObjectProperty ; rdfs:label "is" .
+ship:badInverse a owl:ObjectProperty ; rdfs:inverseOf sosa:hosts .
+ship:EngineComponent rdfs:subClassOf ship:EnginePart .
+ship:EnginePart rdfs:subClassOf ship:EngineComponent .
+ship:StructuralConfiguration a owl:Class ; rdfs:subClassOf ship:Structure .
+ship:isPartof a owl:ObjectProperty ; rdfs:label "is part of" .
+ship:description a owl:DatatypeProperty ; rdfs:label "description" .
+ship:hasStatus rdfs:range ship:AlarmThresholdRange .
+ship:hasStatus rdfs:range sosa:FeatureOfInterest .
+ship:EngineSensor rdfs:comment "Must always have an associated Device." .
+ship:UnknownObject a owl:Class ; rdfs:label "Unknown Object" .
+ship:AbstractSensor a owl:Class ; rdfs:subClassOf ship:AbstractState .
+ship:AbstractState rdfs:subClassOf ship:AbstractSensor .
+ship:isSelfInverse a owl:ObjectProperty ; rdfs:inverseOf ship:isSelfInverse .
+ship:relationAInverse a owl:ObjectProperty ; rdfs:label "inverse relation A" ; rdfs:inverseOf ship:relationA .
+ship:hasNormalizedValue a owl:ObjectProperty ; rdfs:equivalentProperty ship:hasValueRange .
+ship:isRelatedByShip a owl:ObjectProperty ; rdfs:label "is related by ship" ; owl:SymmetricProperty .
+ship:precedes a owl:ObjectProperty ; rdfs:label "precedes" ; owl:TransitiveProperty .
+ship:EngineComponent owl:equivalentClass ship:EnginePart .
+ship:MysteryObject a owl:Class .

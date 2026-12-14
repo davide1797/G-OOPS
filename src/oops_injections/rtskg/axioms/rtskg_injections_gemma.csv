@@ -1,0 +1,23 @@
+https://w3id.org/rtskg/ontology/class/station_name a owl:Class ; rdfs:label "Station Name"@en .
+https://w3id.org/rtskg/ontology/objectproperty/is_a a owl:ObjectProperty ; rdfs:comment "This property incorrectly suggests an 'is' relationship where subclassing or rdf:type should be used."@en .
+https://w3id.org/rtskg/ontology/class/random_concept a owl:Class ; rdfs:label "Random Concept"@en .
+https://w3id.org/rtskg/ontology/objectproperty/poi_located_at_block_inverse a owl:ObjectProperty ; rdfs:label "is_located_in"@en .
+https://w3id.org/rtskg/ontology/class/CycleConcept1 a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/CycleConcept2> .
+https://w3id.org/rtskg/ontology/class/CycleConcept2 a owl:Class ; rdfs:subClassOf <https://w3id.org/rtskg/ontology/class/CycleConcept1> .
+https://w3id.org/rtskg/ontology/class/mixed_urban_entity a owl:Class ; rdfs:comment "This class inappropriately aggregates diverse concepts (e.g., POIs and administrative boundaries)."@en .
+https://w3id.org/rtskg/ontology/class/fake_administrative_area a owl:Class ; rdfs:label "Fake Area"@en .
+https://w3id.org/rtskg/ontology/objectproperty/undefined_property a owl:ObjectProperty ; rdfs:label "undefined_property"@en .
+https://w3id.org/rtskg/ontology/objectproperty/block_relates_to_borough a owl:ObjectProperty ; rdfs:domain <https://w3id.org/rtskg/ontology/class/block> .
+https://w3id.org/rtskg/ontology/objectproperty/block_relates_to_borough a owl:ObjectProperty ; rdfs:domain <https://w3id.org/rtskg/ontology/class/poi> .
+https://w3id.org/rtskg/ontology/class/incorrect_meaning_class a owl:Class ; rdfs:label "Low Traffic Area"@en ; rdfs:comment "This class is reserved for very low density, quiet areas."@en .
+https://w3id.org/rtskg/ontology/class/TemporaryBridgeClass a owl:Class ; rdfs:comment "Temporary class used during schema evolution; should be deprecated."@en .
+https://w3id.org/rtskg/ontology/objectproperty/circular_property a owl:ObjectProperty ; rdfs:domain <https://w3id.org/rtskg/ontology/class/functional_area> .
+https://w3id.org/rtskg/ontology/objectproperty/circular_propertySubPropertyOfSelfCircularPropertyInverse a owl:ObjectProperty ; rdfs:subPropertyOf <https://w3id.org/rtskg/ontology/objectproperty/circular_property> .
+https://w3id.org/rtskg/ontology/objectproperty/is_related_symmetrically a owl:ObjectProperty ; rdfs:domain <https://w3id.org/rtskg/ontology/class/block> .
+https://w3id.org/rtskg/ontology/objectproperty/is_related_symmetricallySubPropertyOfIsRelatedSymmetricallyInverse a owl:ObjectProperty ; rdfs:subPropertyOf <https://w3id.org/rtskg/ontology/objectproperty/is_related_symmetrically> .
+https://w3id.org/rtskg/ontology/objectproperty/inverse_borough_is_adjacent_to_borough a owl:ObjectProperty ; rdfs:label "Inverse Adj"@en .
+https://w3id.org/rtskg/ontology/objectproperty/inverse_borough_is_adjacent_to_boroughSubPropertyOfItsInverseInverseProperty a owl:ObjectProperty ; rdfs:subPropertyOf <https://w3id.org/rtskg/ontology/objectproperty/inverse_borough_is_adjacent_to_borough> .
+https://w3id.org/rtskg/ontology/objectproperty/misleading_intersection a owl:ObjectProperty ; owl:equivalentProperty <https://w3id.org/rtskg/ontology/objectproperty/road_intersects_borough> .
+https://w3id.org/rtskg/ontology/objectproperty/functional_area_dominates_block a owl:ObjectProperty ; rdfs:subPropertyOf <https://w3id.org/rtskg/ontology/objectproperty/functional_area_dominates_block> .
+https://w3id.org/rtskg/ontology/objectproperty/causes_indirectly a owl:ObjectProperty ; owl:TransitiveProperty .
+https://w3id.org/rtskg/ontology/class/pseudo_boroughOwlEquivalentToBorough a owl:Class ; owl:equivalentClass <https://w3id.org/rtskg/ontology/class/borough> .

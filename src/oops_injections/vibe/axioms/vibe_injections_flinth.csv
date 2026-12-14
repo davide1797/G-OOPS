@@ -1,0 +1,14 @@
+vibe:FashionSynonym a owl:Class .
+vibe:hasSubgenre rdfs:subPropertyOf vibe:isAesthetic .
+vibe:hasSubgenre owl:inverseOf vibe:hasSupergenre .
+vibe:Artwork rdfs:subClassOf vibe:Aesthetic .
+vibe:Fashion owl:equivalentClass vibe:Beauty .
+vibe:hasLocation rdfs:domain vibe:Aesthetic .
+vibe:Aesthetic owl:deprecated true .
+vibe:Miscellaneous a owl:Class .
+vibe:hasTheme rdfs:range vibe:Artwork .
+vibe:hasSubgenre owl:inverseOf vibe:hasSubgenre .
+vibe:relatedTo owl:inverseOf vibe:relatedTo .
+vibe:hasSubgenre owl:equivalentProperty vibe:isSubgenreOf .
+vibe:hasSubgenre owl:TransitiveProperty .
+vibe:Anime owl:equivalentClass vibe:Artwork .

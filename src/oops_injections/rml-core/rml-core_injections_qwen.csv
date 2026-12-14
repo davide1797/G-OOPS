@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:core rdfs:subClassOf :ExpressionMap . :core rdfs:label "Expression Map";-
+P03;rdfs:label "Triples Map"@en . rdfs:label "Term Map"@en;-
+P05;:subject owl:inverseProperty :predicate;-
+P06;:ExpressionMap rdfs:subClassOf :SubjectMap;-
+P07;rdfs:Class rdfs:subClassOf xsd:string;-
+P20;:baseIRI a owl:ObjectProperty . :baseIRI rdfs:domain :TriplesMap . :baseIRI dcterms:title "base IRI"@en;-
+P21;rdfs:Class rdfs:subClassOf xsd:string;-
+P22;:ChildMap rdf:type :ExpressionMap;-
+P24;:ExpressionMap rdfs:subClassOf :TermMap;-
+P25;:subject owl:inverseProperty :subject . :subject rdfs:label "predicate" . :subject rdfs:label "object";-
+P26;:joinCondition owl:inverseOf :joinCondition;-
+P27;:reference owl:equivalentProperty :template;-
+P28;rdfs:Class rdfs:domain xsd:string;-
+P31;:TriplesMap rdfs:label "Triples Map"@en . :TriplesMap rdfs:label "Term Map"@en;-
+P34;:Anything a owl:Class ;- 

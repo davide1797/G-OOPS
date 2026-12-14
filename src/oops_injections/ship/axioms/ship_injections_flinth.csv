@@ -1,0 +1,18 @@
+ship:MainEngineSensor owl:equivalentClass ship:EngineSensor
+ship:EngineSensor ship:isEngineComponent ship:EngineComp
+sosa:observes owl:inverseOf sosa:madeBySensor
+ship:EngineSensor rdfs:subClassOf ship:EngineComp
+ship:EngineSensor owl:equivalentClass ship:GeneralSensor
+ship:hasComponent a owl:ObjectProperty
+ship:monitors a owl:ObjectProperty
+sosa:hosts rdfs:domain sosa:Platform , sosa:Sensor
+ship:EngineSensor foaf:homepage ship:EngineComp
+ship:Miscellaneous a owl:Class
+ship:EngineSensor rdfs:subClassOf ship:EngineSensor
+sosa:hosts owl:inverseOf sosa:hosts
+sosa:hosts a owl:SymmetricProperty , + sosa:hosts owl:inverseOf sosa:hosts
+sosa:hosts owl:equivalentProperty sosa:observes
+sosa:observes a owl:SymmetricProperty
+sosa:hosts a owl:TransitiveProperty
+ship:EngineSensor owl:equivalentClass ship:GeneralSensor
+ship:NewThing rdfs:label "New"

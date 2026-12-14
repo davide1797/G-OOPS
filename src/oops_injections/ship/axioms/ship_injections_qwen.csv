@@ -1,0 +1,14 @@
+ship:EngineSensorAlt owl:equivalentClass ship:EngineSensor .
+ship:hasSensorProperty owl:inverseOf sosa:isObservedBy .
+sosa:Platform rdfs:subClassOf ship:EngineComp .
+ship:GeneralSensor rdfs:subClassOf foaf:Person .
+sosa:hosts rdfs:domain ship:Device .
+dc:title rdfs:subClassOf owl:Class .
+ship:MiscellaneousConcept a owl:Class .
+sosa:Observation rdfs:subClassOf sosa:Observation .
+sosa:isHostedBy owl:inverseOf sosa:isHostedBy .
+ship:relatedTo owl:inverseOf ship:relatedTo .
+ship:hasSensorProperty owl:equivalentProperty sosa:isObservedBy .
+sosa:madeObservation owl:symmetricProperty .
+sosa:hosts owl:transitiveProperty .
+ship:PitfallUnconstrainedClass a owl:Class ; rdfs:label "Unconstrained Entity" .

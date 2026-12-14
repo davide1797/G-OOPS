@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:ParkinsonsPatient a owl:Class . :ParkinsonsPatient rdfs:label "PD Patient"@en .;+
+P03;:is a owl:ObjectProperty . :ParkinsonsPatient :is :PD_Patient .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:wrongInverse a owl:ObjectProperty . :hasPersonalHealthRecord owl:inverseOf :wrongInverse .;-
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:PatientSmartWatch a owl:Class . :PatientSmartWatch rdfs:subClassOf :Patient . :PatientSmartWatch rdfs:subClassOf :SmartWatch .;-
+P08;-:PD_Patient rdfs:label "PD Patient"@en .;+
+P10;-:hasPersonalHealthRecord rdfs:domain :Patient .;+
+P11;:HealthyPerson a owl:Class .;+
+P12;-:hasPersonalHealthRecord rdfs:range :PersonalHealthRecord .;-
+P13;:hasHealthRecord a owl:ObjectProperty . :hasHealthRecord rdfs:domain :Patient . :hasHealthRecord rdfs:range :PersonalHealthRecord .;+
+P19;:hasPersonalHealthRecord rdfs:domain :Doctor .;+
+P20;:someResource a owl:Thing . :PD_Patient rdfs:label :someResource .;+
+P21;:Miscellaneous a owl:Class . :PD_Patient rdfs:subClassOf :Miscellaneous . :SmartWatch rdfs:subClassOf :Miscellaneous .;+
+P22;:patient_movement a owl:Class .;+
+P24;:hasPart a owl:ObjectProperty . :RecursiveClass a owl:Class . :RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasPart . _:b0 owl:someValuesFrom :RecursiveClass .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;+
+P26;:inverseOfSymmetric a owl:ObjectProperty . :symmetricProp a owl:SymmetricProperty . :symmetricProp owl:inverseOf :inverseOfSymmetric .;+
+P27;:hasPersonalHealthRecord owl:equivalentProperty :performs .;+
+P28;:hasPersonalHealthRecord a owl:SymmetricProperty .;+
+P29;:hasPersonalHealthRecord a owl:TransitiveProperty .;+
+P31;:Patient owl:equivalentClass :SmartWatch .;-
+P34;:SomeClass a owl:Class . :SomeClass rdfs:subClassOf :UntypedClass .;-

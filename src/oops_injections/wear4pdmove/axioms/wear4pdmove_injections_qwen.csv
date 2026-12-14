@@ -1,0 +1,23 @@
+<http://w3id.org/Wear4PDmove/onto#DailyDosagePlan> rdfs:label "Daily Dosage Plan Synonym"@en ; <http://w3id.org/Wear4PDmove/onto#DailyDosagePlanSynonym> a owl:NamedIndividual ,<http://w3id.org/Wear4PDmove/onto#DailyDosagePlan>.
+<http://w3id.org/Wear4PDmove/onto#Patient> is a owl:Class .
+<http://w3id.org/Wear4PDmove/onto#OrphanElement> a owl:NamedIndividual ; rdfs:label "Orphan Element"@en .
+<http://w3id.org/Wear4PDmove/onto#wrongInverseProperty1> a owl:ObjectProperty ; owl:inverseOf :wrongInverseProperty2 .
+<http://w3id.org/Wear4PDmove/onto#CycleClassA> a owl:Class ; rdfs:subClassOf :CycleClassB .<http://w3id.org/Wear4PDmove/onto#CycleClassB> a owl:Class ; rdfs:subClassOf :CycleClassA.
+<http://w3id.org/Wear4PDmove/onto#MixedConcepts> a owl:Class ; rdfs:subClassOf <http://www.case.edu/MDO#ActivitiesofDailyLiving>,<http://www.case.edu/PMDO#BradykinesiaofUpperLimb>.
+<http://w3id.org/Wear4PDmove/onto#UnannotatedProperty> a owl:DatatypeProperty .
+<http://w3id.org/Wear4PDmove/onto#IncompleteObjectProperty> a owl:ObjectProperty .
+<http://w3id.org/Wear4PDmove/onto#ShouldBeDisjointClass> a owl:Class ; rdfs:label "Should Be Disjoint"@en .
+<http://w3id.org/Wear4PDmove/onto#PropertyWithoutDomainOrRange> a owl:DatatypeProperty .
+<http://w3id.org/Wear4PDmove/onto#AdditionalEquivalentProp> rdfs:domain :PersonalHealthRecord ; rdfs:range :PersonalHealthRecord.
+<http://w3id.org/Wear4PDmove/onto#MultiDomainProperty> a owl:ObjectProperty ; rdfs:domain :Patient, :PD_Patient ; rdfs:range <http://www.case.edu/MDO#ActivitiesofDailyLiving>, <http://www.case.edu/PMDO#BradykinesiaofUpperLimb>.
+<http://w3id.org/Wear4PDmove/onto#AnnotatedDataTypeProperty> a owl:DatatypeProperty ; rdfs:comment "This is incorrectly placed on a datatype property"@en .
+<http://w3id.org/Wear4PDmove/onto#MiscellaneousClass> a owl:Class ; rdfs:label "Miscellaneous Concepts"@en.
+<http://w3id.org/Wear4PDmove/onto#InconsistentNaming1> a owl:Class .<http://w3id.org/Wear4PDmove/onto#InconsistentNaming2> a owl:Class.
+<http://w3id.org/Wear4PDmove/onto#RecursiveProperty> owl:sameAs :RecursiveProperty.
+<http://w3id.org/Wear4PDmove/onto#SelfInverseProperty> a owl:ObjectProperty ; owl:inverseOf :SelfInverseProperty.
+<http://w3id.org/Wear4PDmove/onto#SymmetricWithInverse> a owl:ObjectProperty ; owl:symmetric, owl:inverseOf <http://w3id.org/Wear4PDmove/onto#SymmetricWithInverse>.
+<http://w3id.org/Wear4PDmove/onto#WrongEquivalentProp1> rdfs:label "Property 1"@en ;owl:equivalentProperty :wrongEquivalentProp2.
+<http://w3id.org/Wear4PDmove/onto#AsymmetricProperty> a owl:ObjectProperty ; rdfs:label "isParentOf"@en ; owl:symmetric .
+<http://w3id.org/Wear4PDmove/onto#NonTransitiveProperty> a owl:ObjectProperty ; rdfs:label "siblingOf"@en ; owl:transitive.
+<http://w3id.org/Wear4PDmove/onto#WrongEquivalentClass1> rdfs:subClassOf :PersonalHealthRecord ;owl:equivalentClass :DailyDosagePlan.
+<http://w3id.org/Wear4PDmove/onto#NoTypeClass> a owl:NamedIndividual, owl:Class .

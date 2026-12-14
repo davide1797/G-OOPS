@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:RedWineSynonym rdfs:subClassOf :RedWine .;-
+P03;:is a owl:ObjectProperty .;+
+P05;:hasMaker owl:inverseOf :madeIntoWine .;+
+P06;:RedWine rdfs:subClassOf :DryRedWine .;-
+P10;-:adjacentRegion rdfs:domain :Region .;-
+P12;-:hasBody rdfs:range :WineBody .;-
+P19;:hasMaker rdfs:domain :Winery . :hasMaker rdfs:domain :Wine .;-
+P20;:RedWine owl:deprecated true .;-
+P22;:redWine a owl:Class .;-
+P25;:hasMaker owl:inverseOf :hasMaker .;-
+P26;:adjacentRegion owl:inverseOf :locatedIn .;-
+P27;:hasBody owl:equivalentProperty :hasFlavor .;-
+P28;:hasMaker owl:SymmetricProperty .;-
+P31;:RedWine owl:equivalentClass :DryWine .;-
+P34;:NewWine a owl:Class .;-

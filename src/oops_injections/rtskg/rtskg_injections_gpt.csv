@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;rtskg:class/StationSynonym a owl:Class . rtskg:class/StationSynonym rdfs:label "Station Synonym"@en . rtskg:class/StationSynonym rdfs:subClassOf rtskg:class/station .;-
+P03;rtskg:objectproperty/is a owl:ObjectProperty . rtskg:objectproperty/is rdfs:label "is"@en . rtskg:class/line rtskg:objectproperty/is rtskg:class/station .;+
+P04;rtskg:class/UnconnectedClass a owl:Class . rtskg:class/UnconnectedClass rdfs:label "Unconnected Class"@en .;+
+P05;rtskg:objectproperty/block_locates_at_borough_wrongInverse a owl:ObjectProperty . rtskg:objectproperty/block_locates_at_borough_wrongInverse rdfs:label "block_locates_at_borough_wrongInverse" . rtskg:objectproperty/block_locates_at_borough_wrongInverse owl:inverseOf rtskg:objectproperty/road_intersects_borough .;-
+P06;rtskg:class/CycleClassA a owl:Class . rtskg:class/CycleClassA rdfs:label "Cycle Class A"@en . rtskg:class/CycleClassA rdfs:subClassOf rtskg:class/CycleClassB . rtskg:class/CycleClassB a owl:Class . rtskg:class/CycleClassB rdfs:label "Cycle Class B"@en . rtskg:class/CycleClassB rdfs:subClassOf rtskg:class/CycleClassA .;+
+P07;rtskg:class/MixedPOIRoad a owl:Class . rtskg:class/MixedPOIRoad rdfs:label "Mixed POI and Road"@en . rtskg:class/MixedPOIRoad rdfs:subClassOf rtskg:class/poi . rtskg:class/MixedPOIRoad rdfs:subClassOf rtskg:class/road .;-
+P11;rtskg:class/StationBlock a owl:Class . rtskg:class/StationBlock rdfs:label "Station Block"@en . rtskg:class/StationBlock rdfs:subClassOf rtskg:class/station . rtskg:class/StationBlock rdfs:subClassOf rtskg:class/block .;+
+P12;rtskg:objectproperty/unannotated_property a owl:ObjectProperty . rtskg:objectproperty/unannotated_property rdfs:label "Unannotated Property"@en .;-
+P19;rtskg:objectproperty/multi_domain_property a owl:ObjectProperty . rtskg:objectproperty/multi_domain_property rdfs:label "Multi-Domain Property"@en . rtskg:objectproperty/multi_domain_property rdfs:domain rtskg:class/poi . rtskg:objectproperty/multi_domain_property rdfs:domain rtskg:class/road .;+
+P20;rtskg:objectproperty/misused_annotation a owl:ObjectProperty . rtskg:objectproperty/misused_annotation rdfs:label rtskg:class/poi .;-
+P21;rtskg:class/MiscellaneousClass a owl:Class . rtskg:class/MiscellaneousClass rdfs:label "Miscellaneous Class"@en .;+
+P24;rtskg:class/RecursiveClass a owl:Class . rtskg:class/RecursiveClass rdfs:subClassOf rtskg:class/RecursiveClass .;+
+P25;rtskg:objectproperty/selfInverseProp a owl:ObjectProperty . rtskg:objectproperty/selfInverseProp rdfs:label "Self Inverse Property"@en . rtskg:objectproperty/selfInverseProp owl:inverseOf rtskg:objectproperty/selfInverseProp .;+
+P26;rtskg:objectproperty/adjacentProp a owl:ObjectProperty . rtskg:objectproperty/adjacentProp rdfs:label "Adjacent Property"@en . rtskg:objectproperty/adjacentProp a owl:SymmetricProperty . rtskg:objectproperty/adjacentProp owl:inverseOf rtskg:objectproperty/block_locates_at_borough .;-
+P27;rtskg:objectproperty/poi_has_poi_category owl:equivalentProperty rtskg:objectproperty/road_has_road_category .;-
+P28;rtskg:objectproperty/poi_locates_at_block a owl:SymmetricProperty .;-
+P29;rtskg:objectproperty/block_locates_at_borough a owl:TransitiveProperty .;-
+P31;rtskg:class/station owl:equivalentClass rtskg:class/poi .;-

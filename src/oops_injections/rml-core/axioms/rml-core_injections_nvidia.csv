@@ -1,0 +1,20 @@
+:TriplesMapSynonym a owl:Class ; owl:equivalentClass :TriplesMap .
+:is a owl:ObjectProperty ; rdfs:domain :ChildMap ; rdfs:range :ExpressionMap ., + :ChildMap :is :ExpressionMap .
+:UnconnectedClass a owl:Class .
+:childMap owl:inverseOf :parentMap .
+:ClassA a owl:Class ; rdfs:subClassOf :ClassB ., + :ClassB a owl:Class ; rdfs:subClassOf :ClassA .
+:SubjectObjectMap a owl:Class ; rdfs:subClassOf :SubjectMap, :ObjectMap .
+:UnannotatedClass a owl:Class .
+:propertyWithoutDomainRange a owl:ObjectProperty .
+:child rdfs:domain :TriplesMap .
+:SomeClass a owl:Class ; dcterms:title :SomeURI ., + :SomeURI a owl:NamedIndividual .
+:Miscellaneous a owl:Class .
+:my_class a owl:Class .
+:recursiveProp a owl:ObjectProperty ; rdfs:subPropertyOf :recursiveProp .
+:selfInverse a owl:ObjectProperty ; owl:inverseOf :selfInverse .
+:symProp a owl:SymmetricProperty ; owl:inverseOf :anotherProp ., + :anotherProp a owl:ObjectProperty .
+:child owl:equivalentProperty :parent .
+:child a owl:SymmetricProperty .
+:child a owl:TransitiveProperty .
+:SubjectMap owl:equivalentClass :ObjectMap .
+:UntypedClass rdfs:subClassOf :TriplesMap .

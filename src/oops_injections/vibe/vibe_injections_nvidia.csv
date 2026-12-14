@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;vibe:Style a owl:Class . vibe:Style rdfs:label "Style"@en . vibe:Style rdfs:comment "A synonym for Aesthetic"@en .;+
+P03;vibe:is a owl:ObjectProperty . vibe:is rdfs:domain vibe:Album . vibe:is rdfs:range vibe:MusicWork . vibe:Album vibe:is vibe:MusicWork .;+
+P05;vibe:hasCreator owl:inverseOf vibe:hasRelatedWork .;-
+P06;vibe:MusicWork rdfs:subClassOf vibe:Album .;+
+P07;vibe:EdibleMusic a owl:Class . vibe:EdibleMusic rdfs:subClassOf vibe:FoodItem . vibe:EdibleMusic rdfs:subClassOf vibe:MusicWork .;-
+P10;vibe:hasTag a owl:ObjectProperty . vibe:hasTag rdfs:range vibe:Motif .;-
+P12;vibe:hasTag2 a owl:ObjectProperty . vibe:hasTag2 rdfs:domain vibe:Aesthetic .;-
+P19;vibe:hasColorPalette rdfs:domain vibe:Artwork .;+
+P20;:vibe vibe:hasColorPalette "misused annotation" .;-
+P21;vibe:Miscellaneous a owl:Class . vibe:Miscellaneous rdfs:subClassOf vibe:Aesthetic . vibe:Miscellaneous rdfs:subClassOf vibe:Artwork . vibe:Miscellaneous rdfs:subClassOf vibe:Agent .;+
+P24;vibe:RecursiveClass a owl:Class . vibe:RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:intersectionOf (vibe:RecursiveClass vibe:Aesthetic) .;+
+P25;vibe:related a owl:ObjectProperty . vibe:related owl:inverseOf vibe:related .;+
+P26;vibe:overlapsWith owl:inverseOf vibe:relatedTo .;+
+P27;vibe:hasSubgenre owl:equivalentProperty vibe:hasRelatedWork .;+
+P29;vibe:hasColorPalette a owl:TransitiveProperty .;+
+P31;vibe:Album owl:equivalentClass vibe:Song .;-

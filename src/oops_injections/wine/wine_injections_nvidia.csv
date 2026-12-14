@@ -1,0 +1,16 @@
+﻿Pitfall;Axioms;Correct
+P02;:Vino a owl:Class . :Vino rdfs:subClassOf :Wine .;+
+P03;:is a owl:ObjectProperty . :RedWine :is :Wine .;+
+P05;:hasMaker owl:inverseOf :madeFromGrape .;+
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P10;:hasVintage a owl:ObjectProperty . :hasVintage rdfs:range :VintageYear .;-
+P12;:relatedTo a owl:ObjectProperty .;-
+P19;:hasMaker rdfs:domain :Wine . :hasMaker rdfs:domain :Vintage .;-
+P20;:Wine owl:imports <http://exampleorg> .;-
+P22;:red_wine a owl:Class . :red_wine rdfs:subClassOf :Wine . :has_maker a owl:ObjectProperty .;-
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;-
+P26;:adjacentRegion owl:inverseOf :adjacentRegion .;-
+P27;:hasMaker owl:equivalentProperty :madeFromGrape .;-
+P28;:hasMaker a owl:SymmetricProperty .;-
+P31;:RedWine owl:equivalentClass :WhiteWine .;-
+P34;:UntypedClass rdfs:subClassOf :Wine .;-

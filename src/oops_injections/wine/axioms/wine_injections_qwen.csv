@@ -1,0 +1,15 @@
+:RedTableWine owl:equivalentClass :RedWine .
+:AmericanWine a :CaliforniaWine .
+:hasBody owl:inverseOf :hasSugar .
+:WhiteWine rdfs:subClassOf :RedWine .,:RedWine rdfs:subClassOf :WhiteWine .
+:missingDomainProp a owl:ObjectProperty ; rdfs:range :Region .
+:missingRangeProp a owl:ObjectProperty ; rdfs:domain :Wine .
+:hasFlavor rdfs:range :White .,:hasFlavor rdfs:range :RedTableWine .
+:hasBody owl:AnnotationProperty .
+:US_Region a :Region .
+:adjacentRegion owl:inverseOf :adjacentRegion .
+:locatedIn owl:SymmetricProperty .,:locatedIn owl:inverseOf :locatedIn .
+:hasSugar owl:equivalentProperty :hasFlavor .
+:locatedIn owl:SymmetricProperty .
+:RedWine owl:equivalentClass :WhiteWine .
+:NewUntypedClass a owl:Class .

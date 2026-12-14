@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;ship:EngineSensorSynonym a owl:Class . ship:EngineSensorSynonym rdfs:label "Engine Sensor" .;+
+P03;ship:is a owl:ObjectProperty . ship:is rdfs:label "is" . , ship:EngineSensor ship:is ship:Sensor .;+
+P05;ship:hasSensorProperty owl:inverseOf ship:hasSystemCapability .;-
+P06;ship:Device rdfs:subClassOf ship:EngineComp . ship:EngineComp rdfs:subClassOf ship:Device .;-
+P07;ship:CombinedPlatform a owl:Class . ship:CombinedPlatform rdfs:subClassOf ship:Device . ship:CombinedPlatform rdfs:subClassOf ship:GeneralSensor .;-
+P10;ship:hasUnspecifiedDomainProperty a owl:ObjectProperty .;-
+P12;ship:hasUnspecifiedRangeProperty a owl:ObjectProperty . ship:hasUnspecifiedRangeProperty rdfs:domain ship:Device .;-
+P19;ship:hasMultipleDomainProperty a owl:ObjectProperty . ship:hasMultipleDomainProperty rdfs:domain ship:Device . ship:hasMultipleDomainProperty rdfs:domain ship:Structure .;+
+P20;ship:hasSensorProperty a owl:AnnotationProperty .;-
+P21;ship:Misc a owl:Class .;+
+P24;ship:RecursiveClass a owl:Class . ship:RecursiveClass rdfs:subClassOf ship:RecursiveClass .;+
+P25;ship:hasSensorProperty owl:inverseOf ship:hasSensorProperty .;+
+P26;ship:SymmetricProp a owl:ObjectProperty . ship:SymmetricProp owl:SymmetricProperty . ship:SymmetricProp owl:inverseOf ship:SymmetricProp .;+
+P27;ship:hasSensorProperty owl:equivalentProperty ship:hasSystemCapability .;-
+P28;sosa:madeObservation owl:SymmetricProperty .;+
+P29;sosa:madeObservation owl:TransitiveProperty .;+
+P31;ship:AggregatedObservation owl:equivalentClass ship:AnomalyObservation .;-
+P34;ex:SomeClass a ex:SomeClass .;-

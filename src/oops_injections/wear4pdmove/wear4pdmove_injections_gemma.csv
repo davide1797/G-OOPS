@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:HumanoidMachine a owl:Class . :HumanoidMachine rdfs:label "Humanoid Machine"@en . :HumanoidMachine rdfs:comment "A robot that resembles a human, which is functionally similar to a person" . :RobotEquivalent a owl:Class . :RobotEquivalent rdfs:label "Robot Equivalent"@en . :RobotEquivalent rdfs:comment "Alternative naming for a sophisticated robot" . :RobotEquivalent rdfs:subClassOf :HumanoidMachine .;+
+P03;:ChildOfIndividual a owl:NamedIndividual . :ChildOfIndividual rdfs:label "IsChild Of"@en . :ChildOfIndividual rdfs:comment "This individual instance is the result of a parent-child relationship, rather than a subclass definition" .;-
+P04;:RandomNoiseEvent a owl:Class . :RandomNoiseEvent rdfs:label "Random Noise Event"@en . :RandomNoiseEvent rdfs:comment "This event is unrelated to PD symptoms or daily activities" . :UnusedProperty a owl:ObjectProperty . :UnusedProperty rdfs:label "Unused Property"@en .;+
+P05;:IsParentOfInverse a owl:ObjectProperty . :IsParentOfInverse rdfs:label "Inverse Parent Property"@en . :IsParentOfInverse owl:inverseOf :HasSymptom .;-
+P06;:BadCycleClassA a owl:Class . :BadCycleClassA rdfs:label "Cycle A"@en . :BadCycleClassB a owl:Class . :BadCycleClassB rdfs:label "Cycle B"@en . :BadCycleClassA rdfs:subClassOf :BadCycleClassB . :BadCycleClassB rdfs:subClassOf :BadCycleClassA .;+
+P07;:HybridPatientMachine a owl:Class . :HybridPatientMachine rdfs:label "Hybrid Patient Machine"@en . :HybridPatientMachine rdfs:comment "This class refers to both human patients and medical machines" . :HybridPatientMachine rdfs:subClassOf :Patient . :HybridPatientMachine rdfs:subClassOf :saref4wear/Machine .;-
+P08;:MysterySensor a owl:NamedIndividual . :MysterySensor rdfs:label "MysterySensor"@en . :MysterySensor sosa:observes :UnknownObservation .;+
+P10;:HasUnknownRange a owl:ObjectProperty . :HasUnknownRange rdfs:label "Has Unknown Range"@en . :HasUnknownRange rdfs:range xsd:decimal .;+
+P11;:LivingBeing a owl:Class . :LivingBeing rdfs:label "Living Being"@en . :NonLivingObject a owl:Class . :NonLivingObject rdfs:label "Non-Living Object"@en . :LivingBeing rdfs:subClassOf :Patient . :NonLivingObject rdfs:subClassOf :SmartWatch .;+
+P12;:HasNoRange a owl:ObjectProperty . :HasNoRange rdfs:label "Has No Range Property"@en . :HasNoRange rdfs:domain :PersonalHealthRecord .;-
+P13;:ReportsStatus a owl:ObjectProperty . :ReportsStatus rdfs:label "Reports Status"@en . :ProvidesStatus a owl:ObjectProperty . :ProvidesStatus rdfs:label "Provides Status"@en .;+
+P19;:DomainContradictoryProperty a owl:ObjectProperty . :DomainContradictoryProperty rdfs:label "Contradictory Domain Property"@en . :DomainContradictoryProperty rdfs:domain :Patient . :DomainContradictoryProperty rdfs:domain :SmartWatch .;+
+P20;:IrrelevantAction a owl:NamedIndividual . :IrrelevantAction rdfs:label "Irrelevant Action"@en . :IrrelevantAction rdfs:comment "This activity is related to extreme weather conditions" .;+
+P21;:StorageContainer a owl:Class . :StorageContainer rdfs:label "Storage Container"@en . :StorageContainer rdfs:comment "A random class used to group unrelated entities" .;-
+P22;:patientID_ID a owl:DatatypeProperty . :patientID_ID rdfs:label "patient ID"@en . :patientID_ID rdfs:range xsd:string . :PatientId a owl:DatatypeProperty . :PatientId rdfs:label "Patient ID"@en . :PatientId rdfs:range xsd:integer .;+
+P24;:AscendingState a owl:Class . :AscendingState rdfs:label "Ascending State"@en . :BaseState a owl:Class . :BaseState rdfs:label "Base State"@en . :AscendingState rdfs:subClassOf :BaseState . :BaseState rdfs:subClassOf :AscendingState .;+
+P25;:SelfInverseProperty a owl:ObjectProperty . :SelfInverseProperty rdfs:label "Self Inverse Property"@en . :SelfInverseProperty owl:inverseOf :SelfInverseProperty .;+
+P26;:IsRelatedToA a owl:ObjectProperty . :IsRelatedToA rdfs:label "Is Related To A"@en . :IsRelatedToB a owl:ObjectProperty . :IsRelatedToB rdfs:label "Is Related To B"@en . :IsRelatedToA owl:inverseOf :IsRelatedToB .;-
+P27;:HasPhysicalSymptoms a owl:ObjectProperty . :HasPhysicalSymptoms rdfs:label "Has Physical Symptoms"@en . :HasCognitiveSymptoms a owl:ObjectProperty . :HasCognitiveSymptoms rdfs:label "Has Cognitive Symptoms"@en . :HasPhysicalSymptoms owl:equivalentProperty :HasCognitiveSymptoms .;-
+P28;:IsSupervisorOf a owl:ObjectProperty . :IsSupervisorOf rdfs:label "Is Supervisor Of"@en . :IsSupervisorOf owl:inverseOf :IsSuperviseeOf .;-
+P29;:IsFriendOf a owl:ObjectProperty . :IsFriendOf rdfs:label "Is Friend Of"@en . :IsFriendOf owl:propertyChainAxiom :IsFriendOf . :IsFriendOf rdfs:subPropertyOf owl:TransitiveProperty .;-
+P31;:ChildPatient a owl:Class . :ChildPatient rdfs:label "Child Patient"@en . :ElderPatient a owl:Class . :ElderPatient rdfs:label "Elder Patient"@en . :ChildPatient owl:equivalentClass :ElderPatient .;-
+P34;:GhostEntity a owl:Class .;-

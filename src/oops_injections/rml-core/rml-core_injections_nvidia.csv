@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correct
+P02;:TriplesMapSynonym a owl:Class . :TriplesMapSynonym owl:equivalentClass :TriplesMap .;+
+P03;:is a owl:ObjectProperty . :is rdfs:domain :ChildMap . :is rdfs:range :ExpressionMap . , :ChildMap :is :ExpressionMap .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:childMap owl:inverseOf :parentMap .;-
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . , :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:SubjectObjectMap a owl:Class . :SubjectObjectMap rdfs:subClassOf :SubjectMap . :SubjectObjectMap rdfs:subClassOf :ObjectMap .;-
+P08;:UnannotatedClass a owl:Class .;+
+P12;:propertyWithoutDomainRange a owl:ObjectProperty .;+
+P19;:child rdfs:domain :TriplesMap .;-
+P20;:SomeClass a owl:Class . :SomeClass dcterms:title :SomeURI . , :SomeURI a owl:NamedIndividual .;-
+P21;:Miscellaneous a owl:Class .;+
+P22;:my_class a owl:Class .;+
+P24;:recursiveProp a owl:ObjectProperty . :recursiveProp rdfs:subPropertyOf :recursiveProp .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;+
+P26;:symProp a owl:SymmetricProperty . :symProp owl:inverseOf :anotherProp . , :anotherProp a owl:ObjectProperty .;+
+P27;:child owl:equivalentProperty :parent .;-
+P28;:child a owl:SymmetricProperty .;-
+P29;:child a owl:TransitiveProperty .;-
+P31;:SubjectMap owl:equivalentClass :ObjectMap .;-
+P34;:UntypedClass rdfs:subClassOf :TriplesMap .;-

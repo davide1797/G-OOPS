@@ -1,0 +1,18 @@
+﻿Pitfall;Axioms;Correct
+P02;rtskg:class/SubwayStation a owl:Class . rtskg:class/SubwayStation rdfs:subClassOf rtskg:class/station . rtskg:class/SubwayStation rdfs:label "Subway Station"@en .;+
+P03;rtskg:objectproperty/is a owl:ObjectProperty . rtskg:objectproperty/is rdfs:domain rtskg:class/station . rtskg:objectproperty/is rdfs:range rtskg:class/line .;+
+P04;rtskg:class/UnconnectedClass a owl:Class . rtskg:class/UnconnectedClass rdfs:label "Unconnected Class"@en .;+
+P05;rtskg:objectproperty/station_has_station_area a owl:ObjectProperty . rtskg:objectproperty/station_has_station_area owl:inverseOf rtskg:objectproperty/station_area_belongs_to_station . rtskg:objectproperty/station_has_station_area rdfs:domain rtskg:class/station_area . rtskg:objectproperty/station_has_station_area rdfs:range rtskg:class/station .;+
+P06;rtskg:class/CycleClass1 a owl:Class . rtskg:class/CycleClass1 rdfs:subClassOf rtskg:class/CycleClass2 . , rtskg:class/CycleClass2 a owl:Class . rtskg:class/CycleClass2 rdfs:subClassOf rtskg:class/CycleClass1 .;+
+P07;rtskg:class/StationRoad a owl:Class . rtskg:class/StationRoad rdfs:subClassOf rtskg:class/station . rtskg:class/StationRoad rdfs:subClassOf rtskg:class/road .;-
+P12;-rtskg:objectproperty/poi_has_poi_category rdfs:domain rtskg:class/poi .;+
+P19;rtskg:objectproperty/poi_has_poi_category rdfs:domain rtskg:class/road .;+
+P20;rtskg:objectproperty/poi_has_poi_category rdfs:label rtskg:class/poi_category .;-
+P21;rtskg:class/Miscellaneous a owl:Class . rtskg:class/Miscellaneous rdfs:label "Miscellaneous"@en .;+
+P24;rtskg:objectproperty/hasPart a owl:ObjectProperty . , rtskg:class/RecursiveClass a owl:Class . rtskg:class/RecursiveClass rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty rtskg:objectproperty/hasPart . _:b0 owl:someValuesFrom rtskg:class/RecursiveClass .;+
+P25;rtskg:objectproperty/selfInverse a owl:ObjectProperty . rtskg:objectproperty/selfInverse owl:inverseOf rtskg:objectproperty/selfInverse .;+
+P26;rtskg:objectproperty/borough_is_adjacent_to_borough a owl:SymmetricProperty . , rtskg:objectproperty/borough_is_adjacent_to_borough_inverse a owl:ObjectProperty . rtskg:objectproperty/borough_is_adjacent_to_borough_inverse owl:inverseOf rtskg:objectproperty/borough_is_adjacent_to_borough .;+
+P27;rtskg:objectproperty/poi_has_poi_category owl:equivalentProperty rtskg:objectproperty/road_has_road_category .;+
+P28;rtskg:objectproperty/station_belongs_to_line a owl:SymmetricProperty .;+
+P29;rtskg:objectproperty/poi_locates_at_block a owl:TransitiveProperty .;+
+P31;rtskg:class/station owl:equivalentClass rtskg:class/road .;-
