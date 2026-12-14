@@ -1,84 +1,85 @@
-Code;CQ;Query
-CQ1;Which ontologies are stored in the knowledge base?;"SELECT ?ontology
+Code;CQ;QueryCQ1;Which ontologies are stored in the knowledge base?;"SELECT ?ontology
 WHERE {
     ?ontology a :Ontology .
-}"
-CQ2;Which ontology was evaluated in a given scan?;"SELECT ?ontology
+}"CQ2;Which ontology was evaluated in a given scan?;"SELECT DISTINCT ?ontology
 WHERE {
-    :given_scan a :Scan ;
-                :evaluates ?ontology .
-    ?ontology a :Ontology .
-}"
-CQ3;Which scans have been performed, and when did they end?;"SELECT ?scan ?endTime
+  ?scan_iri :scans ?ontology .
+}"CQ3;Which scans have been performed, and when did they end?;"SELECT DISTINCT ?scan ?endedAt
 WHERE {
-    ?scan a :Scan .
-    OPTIONAL {
-        ?scan prov:endedAtTime ?endTime .
-    }
-}"
-CQ4;Which pitfalls have been detected in a given scan?;"SELECT ?scan ?pitfall
+  ?scan a er:Evaluation .
+  OPTIONAL {
+    ?scan prov:endedAtTime ?endedAt .
+  }
+}
+ORDER BY ?endedAt"CQ4;Which pitfalls have been detected in a given scan?;"SELECT DISTINCT ?presence ?code ?description
 WHERE {
-    given_scan a :Scan ;
-          :contains ?pitfall .
-}"
-CQ5;How many pitfalls have been detected in a given scan?;"SELECT  (COUNT(DISTINCT ?pitfall) AS ?pitfallCount)
+  ?scan_iri :contains ?presence .
+  OPTIONAL { ?presence :pitfallCode ?code . }
+  OPTIONAL { ?presence :pitfallDescription ?description . }
+}"CQ5;How many pitfalls have been detected in a given scan?;"SELECT (COUNT(DISTINCT ?presence) AS ?pitfallCount)
 WHERE {
-    given_scan a :Scan ;
-          :contains ?pitfall .
-}"
-CQ6;Which native pitfalls have been detected?;"SELECT ?pitfall
+  ?scan_iri :contains ?presence .
+}"CQ6;Which native pitfalls have been detected?;"SELECT DISTINCT ?scan ?presence ?code ?description
 WHERE {
-    ?pitfall a :NativePitfall .
-}"
-CQ7;Which generated pitfalls have been identified?;"SELECT ?pitfall
+  ?scan :contains ?presence .
+  ?presence a :NativePitfallPresence .
+  OPTIONAL { ?presence :pitfallCode ?code . }
+  OPTIONAL { ?presence :pitfallDescription ?description . }
+}"CQ7;Which generated pitfalls have been identified?;"SELECT DISTINCT ?scan ?presence ?code ?description
 WHERE {
-    ?pitfall a :GeneratedPitfall .
-}"
-CQ8;What are the codes and descriptions of the detected pitfalls?;"SELECT ?pitfall ?code ?description
+  ?scan :contains ?presence .
+  ?presence a :GeneratedPitfallPresence .
+  OPTIONAL { ?presence :pitfallCode ?code . }
+  OPTIONAL { ?presence :pitfallDescription ?description . }
+}"CQ8;What are the codes and descriptions of the detected pitfalls?;"SELECT DISTINCT ?presence ?code ?description
 WHERE {
-    ?pitfall a :Pitfall .
-    OPTIONAL { ?pitfall :pitfallCode ?code . }
-    OPTIONAL { ?pitfall :pitfallDescription ?description . }
-}"
-CQ9;Which classes/predicates are involved in the detected pitfalls?;"SELECT ?concept
+  ?scan :contains ?presence .
+  OPTIONAL { ?presence :pitfallCode ?code . }
+  OPTIONAL { ?presence :pitfallDescription ?description . }
+}"CQ9;Which classes/predicates are involved in the detected pitfalls?;"SELECT DISTINCT ?presence ?element ?elementType ?name
 WHERE {
-    given_pitfall a :Pitfall ;
-             :involves ?concept .
-}"
-CQ10;Which corrections are available, and what do they include?;"SELECT ?correction ?includedElement
-WHERE {
-    ?correction a :Correction ;
-                :includes ?includedElement .
-}"
-CQ11;Which corrections have been classified as positive or negative?;"SELECT ?correction ?type
-WHERE {
-    {
-        ?correction a :PositiveCorrection .
-        BIND(""Positive"" AS ?type)
-    }
-    UNION
-    {
-        ?correction a :NegativeCorrection .
-        BIND(""Negative"" AS ?type)
-    }
-}"
-CQ12;Which corrections solve a given pitfall?;"SELECT ?correction 
-WHERE {
-    ?correction :subject ?given_pitfall ;
-                 a :PositiveCorrection.
-}"
-CQ13;Which prompt was used to generate a given correction?;"SELECT ?interaction ?prompt
-WHERE {
-    given_correction prov:wasGeneratedBy ?interaction .
-    ?interaction :partOf ?prompt .
-    ?prompt a :Prompt .
-}"
-CQ14;Which scan detected a particular pitfall in a given ontology?;"SELECT DISTINCT ?scan ?pitfall given_ontology
-WHERE {
-    ?scan a :Scan ;
-          :contains ?pitfall ;
-          :evaluates given_ontology .
+  ?scan :contains ?presence .
+  ?presence :involves ?element .
 
-    given_ontology a :Ontology .
-    ?pitfall a :Pitfall .
+  OPTIONAL {
+    ?element a ?elementType .
+    VALUES ?elementType { :Class :Predicate }
+  }
+
+  OPTIONAL { ?element ns1:term_name ?name . }
+}"CQ10;Which corrections are available, and what do they include?;"SELECT DISTINCT ?correction ?statement ?subject ?predicate ?object ?isSubtracted
+WHERE {
+  ?correction a :Correction .
+
+  OPTIONAL {
+    ?correction :includes ?statement .
+    OPTIONAL { ?statement rdf:subject ?subject . }
+    OPTIONAL { ?statement rdf:predicate ?predicate . }
+    OPTIONAL { ?statement rdf:object ?object . }
+    OPTIONAL { ?statement :isSubtracted ?isSubtracted . }
+  }
+}"CQ11;Which corrections have been classified as positive or negative?;"SELECT DISTINCT ?correction ?classification
+WHERE {
+  {
+    ?correction a :PositiveCorrection .
+    BIND(""positive"" AS ?classification)
+  }
+  UNION
+  {
+    ?correction a :NegativeCorrection .
+    BIND(""negative"" AS ?classification)
+  }
+}"CQ12;Which corrections solve a given pitfall?;"SELECT DISTINCT ?correction
+WHERE {
+  ?correction a :Correction ;
+              dcterms:subject ?pitfall_iri .
+}"CQ13;Which prompt was used to generate a given correction?;"SELECT DISTINCT ?prompt
+WHERE {
+  ?correction_iri prov:wasGeneratedBy ?prompt .
+  ?prompt a :Prompt .
+}"CQ14;Which scan detected a particular pitfall in a given ontology?;"SELECT DISTINCT ?scan
+WHERE {
+  ?scan a er:Evaluation ;
+        :scans ?ontology_iri ;
+        :contains ?pitfall_presence_iri .
 }"
