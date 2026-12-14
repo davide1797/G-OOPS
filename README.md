@@ -18,8 +18,8 @@ G-OOPS is a knowledge graph for OOPS! analysis. This resource has been construct
 A static [evaluation](https://github.com/davide1797/G-OOPS/tree/main/ontology/evaluation) has been assessed by evaluating the following aspects:
 - [answers](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/CQs.csv) to the competency questions,
 - the correct information distribution measured by [OntoMetrics](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/ontometrics.md),
-- the avoidance of conceptual pitfalls measured by [OOPS](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/OOPS!.pdf),
-- the respect for the FAIR principles measured by [FOOPS](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/FOOPS!.pdf).
+- the avoidance of conceptual pitfalls measured by [OOPS!](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/OOPS!.pdf),
+- the respect for the FAIR principles measured by [FOOPS!](https://github.com/davide1797/G-OOPS/blob/main/ontology/evaluation/FOOPS!.pdf).
 
 ## Content
 
