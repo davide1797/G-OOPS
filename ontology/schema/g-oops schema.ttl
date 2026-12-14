@@ -1,0 +1,486 @@
+@prefix : <http://www.semanticweb.org/g-oops#> .
+@prefix ns1: <https://xmlns.com/foaf/spec/#> .
+@prefix ns3: <https://vocab.methodandstructure.com/ibis#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl1: <https://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@base <http://www.semanticweb.org/g-oops#> .
+
+<http://www.semanticweb.org/g-oops> rdf:type owl:Ontology ;
+                                     dcterms:created "\"2026-11-01\"" ;
+                                     dcterms:creator "Davide Di Pierro et al." ;
+                                     dcterms:issued "\"2026-12-17\"" ;
+                                     dcterms:license "https://creativecommons.org/licenses/by/4.0/deed.en" ;
+                                     dcterms:title "G-OOPS" ;
+                                     vann:preferredNamespacePrefix "g-oops" ;
+                                     vann:preferredNamespaceUri "http://www.semanticweb.org/g-oops/" ;
+                                     rdfs:comment "Ontology for OOPS pitfalls analysis of ontologies." ;
+                                     owl:versionInfo 1.0 .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+dcterms:issued rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#category
+prov:category rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#component
+prov:component rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#constraints
+prov:constraints rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#definition
+prov:definition rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#dm
+prov:dm rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/ns/prov#n
+prov:n rdf:type owl:AnnotationProperty .
+
+
+###  https://www.w3.org/2002/07/owl#versionIRI
+owl1:versionIRI rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://purl.org/dc/terms/hasPart
+dcterms:hasPart rdf:type owl:ObjectProperty ;
+                owl:inverseOf dcterms:isPartOf ;
+                rdfs:comment "This property is intended to be used with non-literal values. This property is an inverse property of Is Part Of." ;
+                rdfs:label "Has Part" ;
+                prov:definition "A related resource that is included either physically or logically in the described resource." .
+
+
+###  http://purl.org/dc/terms/isPartOf
+dcterms:isPartOf rdf:type owl:ObjectProperty ;
+                 rdfs:comment "This property is intended to be used with non-literal values. This property is an inverse property of Has Part." ;
+                 rdfs:label "Is Part Of" ;
+                 prov:definition "A related resource in which the described resource is physically or logically included." .
+
+
+###  http://purl.org/dc/terms/subject
+dcterms:subject rdf:type owl:ObjectProperty ;
+                rdfs:comment "Recommended practice is to refer to the subject with a URI. If this is not possible or feasible, a literal value that identifies the subject may be provided. Both should preferably refer to a subject in a controlled vocabulary." ;
+                rdfs:label "Subject" ;
+                skos:definition "A topic of the resource." .
+
+
+###  http://www.semanticweb.org/g-oops#contains
+:contains rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          owl:inverseOf :isContained ;
+          rdfs:domain <http://purl.org/net/EvaluationResult#Evaluation> ;
+          rdfs:range :PitfallPresence ;
+          rdfs:comment "Relation of the presence of a pitfall in a scan." ;
+          rdfs:label "contains" .
+
+
+###  http://www.semanticweb.org/g-oops#evaluatedBy
+:evaluatedBy rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             owl:inverseOf :evaluates ;
+             rdfs:domain :Correction ;
+             rdfs:range :Oracle ;
+             rdfs:comment "Inverse of evaluates." ;
+             rdfs:label "evaluated by" .
+
+
+###  http://www.semanticweb.org/g-oops#evaluates
+:evaluates rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           rdf:type owl:FunctionalProperty ;
+           rdfs:domain :Oracle ;
+           rdfs:range :Correction ;
+           rdfs:comment "Relation expressing the evaluator of a correction." ;
+           rdfs:label "evaluates" .
+
+
+###  http://www.semanticweb.org/g-oops#includes
+:includes rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          owl:inverseOf :isIncluded ;
+          rdfs:domain :Correction ;
+          rdfs:range rdf:Statement ;
+          rdfs:comment "Relation expressing the presence of a statement in a correction." ;
+          rdfs:label "includes" .
+
+
+###  http://www.semanticweb.org/g-oops#involves
+:involves rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          owl:inverseOf :isInvolved ;
+          rdfs:domain :PitfallPresence ;
+          rdfs:range :OntologyElement ;
+          rdfs:comment "Relation expressing the mentioning of a concept in a detected pitfall." ;
+          rdfs:label "involves" .
+
+
+###  http://www.semanticweb.org/g-oops#isContained
+:isContained rdf:type owl:ObjectProperty ;
+             rdfs:domain :PitfallPresence ;
+             rdfs:range <http://purl.org/net/EvaluationResult#Evaluation> ;
+             rdfs:comment "Inverse of contains." ;
+             rdfs:label "is contained" .
+
+
+###  http://www.semanticweb.org/g-oops#isIncluded
+:isIncluded rdf:type owl:ObjectProperty ;
+            rdfs:domain rdf:Statement ;
+            rdfs:range :Correction ;
+            rdfs:comment "Inverse of includes." ;
+            rdfs:label "is included" .
+
+
+###  http://www.semanticweb.org/g-oops#isInvolved
+:isInvolved rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            rdfs:domain :OntologyElement ;
+            rdfs:range :PitfallPresence ;
+            rdfs:comment "Inverse of involves." ;
+            rdfs:label "is involved" .
+
+
+###  http://www.semanticweb.org/g-oops#scannedBy
+:scannedBy rdf:type owl:ObjectProperty ;
+           owl:inverseOf :scans ;
+           rdfs:domain :Ontology ;
+           rdfs:range <http://purl.org/net/EvaluationResult#Evaluation> ;
+           rdfs:comment "Inverse of scans." ;
+           rdfs:label "scanned by" .
+
+
+###  http://www.semanticweb.org/g-oops#scans
+:scans rdf:type owl:ObjectProperty ;
+       rdfs:domain <http://purl.org/net/EvaluationResult#Evaluation> ;
+       rdfs:range :Ontology ;
+       rdfs:comment "Scanning property of an ontology for OOPS pitfall." ;
+       rdfs:label "scans" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+rdf:object rdf:type owl:ObjectProperty ;
+           rdfs:domain rdf:Statement ;
+           rdfs:comment "The object of the subject RDF statement." ;
+           rdfs:isDefinedBy rdf: ;
+           rdfs:label "object" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+rdf:predicate rdf:type owl:ObjectProperty ;
+              rdfs:domain rdf:Statement ;
+              rdfs:comment "The predicate of the subject RDF statement." ;
+              rdfs:isDefinedBy rdf: ;
+              rdfs:label "predicate" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+rdf:subject rdf:type owl:ObjectProperty ;
+            rdfs:domain rdf:Statement ;
+            rdfs:comment "The subject of the subject RDF statement." ;
+            rdfs:isDefinedBy rdf: ;
+            rdfs:label "subject" .
+
+
+###  http://www.w3.org/ns/prov#wasAttributedTo
+prov:wasAttributedTo rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.w3.org/ns/prov#wasGeneratedBy
+prov:wasGeneratedBy rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://vocab.methodandstructure.com/ibis#concern-of
+ns3:concern-of rdf:type owl:ObjectProperty ;
+               owl:inverseOf ns3:concerns ;
+               rdfs:range skos:Concept .
+
+
+###  https://vocab.methodandstructure.com/ibis#concerns
+ns3:concerns rdf:type owl:ObjectProperty ;
+             rdfs:domain skos:Concept .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://purl.org/dc/terms/description
+dcterms:description rdf:type owl:DatatypeProperty ;
+                    rdfs:comment "Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource." ;
+                    rdfs:label "Description" ;
+                    prov:definition "An account of the resource." .
+
+
+###  http://www.semanticweb.org/g-oops#isSubtracted
+:isSubtracted rdf:type owl:DatatypeProperty ;
+              rdfs:domain rdf:Statement ;
+              rdfs:range xsd:boolean ;
+              rdfs:comment "Information about whether the correction concers addiction or subtraction of axioms." ;
+              rdfs:label "isSubtracted" .
+
+
+###  http://www.semanticweb.org/g-oops#pitfallCode
+:pitfallCode rdf:type owl:DatatypeProperty ;
+             rdfs:domain :PitfallPresence ;
+             rdfs:range xsd:int ;
+             rdfs:comment "Code of the pitfall." ;
+             rdfs:label "pitfall code" .
+
+
+###  http://www.semanticweb.org/g-oops#pitfallDescription
+:pitfallDescription rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :PitfallPresence ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Description associated with the pitfall." ;
+                    rdfs:label "pitfall description" .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:DatatypeProperty ;
+                rdfs:range xsd:string .
+
+
+###  http://www.w3.org/ns/prov#endedAtTime
+prov:endedAtTime rdf:type owl:DatatypeProperty ;
+                 rdfs:domain prov:Activity ;
+                 rdfs:range xsd:dateTime ;
+                 rdfs:label "endedAtTime" ;
+                 prov:definition "End is when an activity is deemed to have been ended by an entity, known as trigger. The activity no longer exists after its end. Any usage, generation, or invalidation involving an activity precedes the activity's end. An end may refer to a trigger entity that terminated the activity, or to an activity, known as ender that generated the trigger." .
+
+
+###  https://xmlns.com/foaf/spec/#term_name
+ns1:term_name rdf:type owl:DatatypeProperty ;
+              rdfs:domain owl:Thing ;
+              rdfs:range xsd:string ;
+              rdfs:comment "The name of something is a simple textual string." ;
+              rdfs:label "name" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://purl.org/net/EvaluationResult#Evaluation
+<http://purl.org/net/EvaluationResult#Evaluation> rdf:type owl:Class ;
+                                                  rdfs:subClassOf prov:Activity ;
+                                                  rdfs:comment "Evaluation. A process of quality measurement." ;
+                                                  rdfs:label "Evaluation" .
+
+
+###  http://purl.org/net/EvaluationResult#EvaluationSubject
+<http://purl.org/net/EvaluationResult#EvaluationSubject> rdf:type owl:Class ;
+                                                         owl:disjointWith prov:Activity ;
+                                                         rdfs:label "EvaluationSubject" ;
+                                                         prov:definition "Evaluation subject is any product, service or action (e.g., Seat Ibiza, Chrome, corn crops) that is evaluated in an evaluation process." .
+
+
+###  http://www.semanticweb.org/g-oops#Class
+:Class rdf:type owl:Class ;
+       rdfs:subClassOf :OntologyElement ;
+       rdfs:comment "Class of an ontology." ;
+       rdfs:label "Class" .
+
+
+###  http://www.semanticweb.org/g-oops#Correction
+:Correction rdf:type owl:Class ;
+            rdfs:comment "Set of axioms to solve an OOPS pitfall." ;
+            rdfs:label "Correction" .
+
+
+###  http://www.semanticweb.org/g-oops#GeneratedPitfallPresence
+:GeneratedPitfallPresence rdf:type owl:Class ;
+                          rdfs:subClassOf :PitfallPresence ;
+                          rdfs:comment "Pitfall of an ontology that has been generated by an agent." ;
+                          rdfs:label "Generated Pitfall Presence" .
+
+
+###  http://www.semanticweb.org/g-oops#Interaction
+:Interaction rdf:type owl:Class ;
+             rdfs:subClassOf prov:Activity ;
+             rdfs:comment "Interaction between humans and agents or between agents." ;
+             rdfs:label "Interaction" .
+
+
+###  http://www.semanticweb.org/g-oops#LanguageModel
+:LanguageModel rdf:type owl:Class ;
+               rdfs:subClassOf prov:SoftwareAgent ;
+               rdfs:comment "Deep Learning architecture based on transformers." ;
+               rdfs:label "Language Model" .
+
+
+###  http://www.semanticweb.org/g-oops#NativePitfallPresence
+:NativePitfallPresence rdf:type owl:Class ;
+                       rdfs:subClassOf :PitfallPresence ;
+                       rdfs:comment "Pitfall present in an ontology." ;
+                       rdfs:label "Native Pitfall Presence" .
+
+
+###  http://www.semanticweb.org/g-oops#NegativeCorrection
+:NegativeCorrection rdf:type owl:Class ;
+                    rdfs:subClassOf :Correction ;
+                    rdfs:comment "Wrong correction." ;
+                    rdfs:label "Negative Correction" .
+
+
+###  http://www.semanticweb.org/g-oops#Ontology
+:Ontology rdf:type owl:Class ;
+          rdfs:subClassOf <http://purl.org/net/EvaluationResult#EvaluationSubject> ;
+          rdfs:comment "An ontology, in this case interpreted as the A-Box." ;
+          rdfs:label "Ontology" .
+
+
+###  http://www.semanticweb.org/g-oops#OntologyElement
+:OntologyElement rdf:type owl:Class ;
+                 rdfs:subClassOf skos:Concept ;
+                 rdfs:comment "Ontology element." ;
+                 rdfs:label "Ontology Element" .
+
+
+###  http://www.semanticweb.org/g-oops#Oracle
+:Oracle rdf:type owl:Class ;
+        rdfs:comment "Evaluator of OOPS pitfalls." ;
+        rdfs:label "Oracle" .
+
+
+###  http://www.semanticweb.org/g-oops#Pitfall
+:Pitfall rdf:type owl:Class ;
+         rdfs:subClassOf skos:Concept ;
+         rdfs:comment "OOPS pitfall." ;
+         rdfs:label "Pitfall" .
+
+
+###  http://www.semanticweb.org/g-oops#PitfallPresence
+:PitfallPresence rdf:type owl:Class ;
+                 rdfs:subClassOf skos:Concept ;
+                 rdfs:comment "Detected OOPS pitfall in a scan." ;
+                 rdfs:label "Pitfall Presence" .
+
+
+###  http://www.semanticweb.org/g-oops#PositiveCorrection
+:PositiveCorrection rdf:type owl:Class ;
+                    rdfs:subClassOf :Correction ;
+                    rdfs:comment "Correct correction." ;
+                    rdfs:label "Positive Correction" .
+
+
+###  http://www.semanticweb.org/g-oops#Predicate
+:Predicate rdf:type owl:Class ;
+           rdfs:subClassOf :OntologyElement ;
+           rdfs:comment "Object property of an ontology." ;
+           rdfs:label "Predicate" .
+
+
+###  http://www.semanticweb.org/g-oops#Prompt
+:Prompt rdf:type owl:Class ;
+        rdfs:subClassOf skos:Concept ;
+        rdfs:comment "Prompt for Large Language Model." ;
+        rdfs:label "Prompt" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement
+rdf:Statement rdf:type owl:Class ;
+              rdfs:subClassOf skos:Concept ;
+              rdfs:comment "The class of RDF statements." ;
+              rdfs:isDefinedBy rdf: ;
+              rdfs:label "Statement" .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+skos:Concept rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+             rdfs:label "Concept"@en ;
+             skos:definition "An idea or notion; a unit of thought."@en .
+
+
+###  http://www.w3.org/ns/prov#Activity
+prov:Activity rdf:type owl:Class ;
+              rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+              rdfs:label "Activity" ;
+              prov:category "starting-point" ;
+              prov:component "entities-activities" ;
+              prov:constraints "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig"^^xsd:anyURI ;
+              prov:definition "An activity is something that occurs over a period of time and acts upon or with entities; it may include consuming, processing, transforming, modifying, relocating, using, or generating entities." ;
+              prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-Activity"^^xsd:anyURI ;
+              prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Activity"^^xsd:anyURI .
+
+
+###  http://www.w3.org/ns/prov#Agent
+prov:Agent rdf:type owl:Class ;
+           rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+           rdfs:label "Agent" ;
+           prov:category "starting-point" ;
+           prov:component "agents-responsibility" ;
+           prov:definition "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity. "@en ;
+           prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-agent"^^xsd:anyURI ;
+           prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Agent"^^xsd:anyURI .
+
+
+###  http://www.w3.org/ns/prov#SoftwareAgent
+prov:SoftwareAgent rdf:type owl:Class ;
+                   rdfs:subClassOf prov:Agent ;
+                   rdfs:label "Software Agent" ;
+                   prov:definition "A software agent is running software." .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+owl:versionInfo rdfs:comment """An owl:versionInfo statement generally has as its object a string giving information about this version, for example RCS/CVS keywords. This statement does not contribute to the logical meaning of the ontology other than that given by the RDF(S) model theory.
+
+Although this property is typically used to make statements about ontologies, it may be applied to any OWL construct. For example, one could attach a owl:versionInfo statement to an OWL class.""" ;
+                rdfs:label "versionInfo" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
