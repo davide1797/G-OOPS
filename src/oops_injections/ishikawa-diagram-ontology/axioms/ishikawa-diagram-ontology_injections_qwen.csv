@@ -1,0 +1,17 @@
+rdfs:seeAlso <https://w3id.org/ishikawa-diagram-ontology#Effect> .;rdfs:seeAlso <https://w3id.org/ishikawa-diagram-ontology#Cause> .
+<http://www.w3.org/2000/01/rdf-schema#is> a owl:ObjectProperty ; <https://w3id.org/ishikawa-diagram-ontology#Effect> rdfs:domain :Cause .
+:factor owl:inverseOf :model .
+<https://w3id.org/ishikawa-diagram-ontology#Factor> rdfs:subClassOf <http://www.w3.org/ns/oa#SpecificResource> ;<http://www.w3.org/ns/oa#SpecificResource> rdfs:subClassOf <https://w3id.org/ishikawa-diagram-ontology#Factor> .
+<https://w3id.org/ishikawa-diagram-ontology#Effect> rdfs:subClassOf <http://www.w3.org/ns/oa#Annotation> .
+<http://www.w3.org/ns/ma-ont#locator> rdfs:domain prov:Entity ;<http://www.w3.org/ns/ma-ont#locator> rdfs:range xsd:string .
+<https://w3id.org/ishikawa-diagram-ontology#Effect> opla-sd:entityPositionX 1.0 e+01 ;<https://w3id.org/ishikawa-diagram-ontology#Effect> foaf:name "Test Entity"@en .
+<https://w3id.org/ishikawa-diagram-ontology#Miscellaneous> a owl:Class ;rdfs:comment "A catch-all concept for everything"@en .
+<http://www.w3.org/ns/oa#annotation> a owl:ObjectProperty .
+<https://w3id.org/ishikawa-diagram-ontology#CauseEffect> rdfs:subClassOf <https://w3id.org/ishikawa-diagram-ontology#CauseEffect> .
+<http://www.w3.org/ns/oa#hasTarget> owl:inverseOf <http://www.w3.org/ns/oa#hasTarget> .
+<http://www.w3.org/ns/oa#highlighting> rdfs:symmetric ;owl:inverseOf <http://www.w3.org/ns/oa#highlighting> .
+:caused owl:equivalentProperty :effect .
+<http://www.w3.org/ns/oa#hasSource> rdfs:domain <http://www.w3.org/ns/oa#Annotation> ;<http://www.w3.org/ns/oa#hasSource> rdfs:range <http://www.w3.org/ns/oa#ResourceSelection> ;owl:inverseOf <http://www.w3.org/ns/oa#hasSelector> .
+<http://www.w3.org/ns/prov#influencedBy> owl:transitive ;rdfs:subPropertyOf <http://www.w3.org/ns/prov#wasInfluencedBy> .
+<https://w3id.org/ishikawa-diagram-ontology#RootCause> rdfs:equivalentClass <https://w3id.org/ishikawa-diagram-ontology#Problem> .
+<https://w3id.org/ishikawa-diagram-ontology#UndefinedEntity> a owl:Class ;rdfs:comment "No type or superclass defined"@en .

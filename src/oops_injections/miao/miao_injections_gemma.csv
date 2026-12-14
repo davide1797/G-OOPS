@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P02;miao:PseudoMentalIllness a owl:Class . miao:PseudoMentalIllness rdfs:comment "A near synonym of MentalIllness, lacking strict ontological alignment" .;+
+P03;miao:Run rdfs:comment "This run is a type of Mental Illness" .;-
+P05;miao:PseudoCaused a owl:ObjectProperty . miao:PseudoCaused owl:inverseOf miao:MentalIllness .;-
+P06;miao:ManualMentalIllnessesDetection rdfs:subClassOf miao:MentalIllness .;-
+P07;miao:MentalIllness rdfs:subClassOf _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty miao:hasHardwareState . _:b0 owl:someValuesFrom miao:DeviceReading .;-
+P10;miao:isObservedBy a owl:ObjectProperty . miao:isObservedBy rdfs:comment "This property has no defined range" . miao:isObservedBy rdfs:domain mls:Data .;-
+P11;miao:PseudoDetection a owl:Class .;+
+P12;miao:hasSourceFile a owl:ObjectProperty . miao:hasSourceFile rdfs:comment "This property lacks a defined range" . miao:hasSourceFile rdfs:domain mls:Data .;-
+P13;miao:belongsToSet a owl:ObjectProperty .;+
+P19;miao:hasMentalIllness owl:inverseOf miao:isAssociatedTo .;-
+P20;miao:AutomaticMentalIllnessesDetection dcterms:title "This is a classification, not a title" .;-
+P21;miao:UnrelatedDataBucket a owl:Class . miao:UnrelatedDataBucket rdfs:comment "A class defined without strict domain or conceptual purpose" .;-
+P22;miao:MixedCaseConcepts a owl:Class .;+
+P24;miao:MentalIllness rdfs:subClassOf _:b1 . _:b1 a owl:Restriction . _:b1 owl:onProperty miao:hasSelfReportedIllness . _:b1 owl:someValuesFrom miao:MentalIllness .;+
+P25;miao:isSelfInverse a owl:ObjectProperty . miao:isSelfInverse owl:inverseOf miao:isSelfInverse .;+
+P26;miao:isAssociatedWith a owl:ObjectProperty . miao:isAssociatedWith owl:inverseOf miao:isDissociatedFrom .;-
+P27;miao:isSimilarTo owl:equivalentProperty miao:hasMentalIllness .;-
+P28;miao:isChildOf a owl:ObjectProperty . miao:isChildOf owl:SymmetricProperty true .;-
+P29;miao:isCausedBy a owl:ObjectProperty . miao:isCausedBy owl:TransitiveProperty true .;-
+P31;miao:MentalIllnessesSchema owl:equivalentClass miao:MentalIllness .;-
+P34;miao:AnotherArbitraryClass a owl:Class .;-

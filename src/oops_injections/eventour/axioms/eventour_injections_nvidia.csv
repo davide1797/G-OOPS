@@ -1,0 +1,19 @@
+evt:Seating a owl:Class . evt:Seating owl:equivalentClass evt:Bench .
+evt:is a owl:ObjectProperty . evt:Bench evt:is evt:StreetFurniture .
+evt:hasCurationLabel owl:inverseOf evt:hasEventourRole .
+evt:UrbanThing rdfs:subClassOf evt:PhysicalAsset .
+evt:Tree rdfs:subClassOf evt:Bench .
+evt:Bench rdfs:comment "Disjointness with Tree is missing" .
+evt:testProperty a owl:ObjectProperty .
+evt:hasCurationLabel rdfs:domain evt:UrbanEntity .
+evt:Bench owl:versionInfo "1.0" .
+evt:Miscellaneous a owl:Class . evt:Miscellaneous rdfs:subClassOf evt:UrbanThing .
+evt:bench_class a owl:Class . evt:bench_class rdfs:subClassOf evt:StreetFurniture .
+evt:hasPart a owl:ObjectProperty . evt:RecursiveClass a owl:Class . evt:RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty evt:hasPart . _:b0 owl:someValuesFrom evt:RecursiveClass .
+evt:connectedTo a owl:ObjectProperty . evt:connectedTo owl:inverseOf evt:connectedTo .
+evt:adjacentTo a owl:ObjectProperty . evt:adjacentTo a owl:SymmetricProperty . evt:adjacentTo owl:inverseOf evt:adjacentTo .
+evt:hasCurationLabel owl:equivalentProperty evt:hasEventourRole .
+evt:hasCurationLabel a owl:SymmetricProperty .
+evt:hasCurationLabel a owl:TransitiveProperty .
+evt:Bench owl:equivalentClass evt:Tree .
+evt:UntypedClass rdfs:subClassOf evt:UrbanThing .

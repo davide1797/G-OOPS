@@ -1,0 +1,19 @@
+evt:SynonymA a owl:Class,evt:SynonymB a owl:Class,evt:SynonymA owl:equivalentClass evt:SynonymB
+evt:isA a owl:ObjectProperty,evt:isA rdfs:domain evt:UrbanEntity,evt:isA rdfs:range evt:UrbanThing
+evt:hasLocationRecord a owl:ObjectProperty,evt:isRelatedToLocation a owl:ObjectProperty,evt:isRelatedToLocation owl:inverseOf evt:hasLocationRecord
+evt:CycleAlpha a owl:Class,evt:CycleBeta a owl:Class,evt:CycleAlpha rdfs:subClassOf evt:CycleBeta,evt:CycleBeta rdfs:subClassOf evt:CycleAlpha
+evt:MegaEntity a owl:Class,evt:MegaEntity rdfs:subClassOf evt:UrbanThing
+evt:HazardousZone a owl:Class,evt:HazardousZone rdfs:subClassOf evt:AdministrativeArea,evt:AdministrativeArea owl:disjointWith evt:HazardousZone
+evt:hasStatusData a owl:ObjectProperty
+evt:conflictingProp a owl:ObjectProperty,evt:conflictingProp rdfs:domain evt:Facility,evt:conflictingProp rdfs:range evt:ParkingFacility
+evt:Mislabeling a owl:ObjectProperty,evt:Mislabeling rdfs:domain evt:UrbanPlace,evt:Mislabeling rdfs:range evt:UrbanPlace,evt:Mislabeling rdfs:comment "This property is generic",evt:Mislabeling rdfs:label "VERY_BAD_LABEL_CASE"
+evt:TrivialPlaceholder a owl:Class
+evt:INCONSISTENT_CLASS_NAME a owl:Class
+evt:SelfSubClass a owl:Class,evt:SelfSubClass rdfs:subClassOf evt:SelfSubClass
+evt:SelfInverseProp a owl:ObjectProperty,evt:SelfInverseProp owl:inverseOf evt:SelfInverseProp
+evt:isRelatedToFamily a owl:ObjectProperty,evt:isRelatedToFamily owl:inverseOf evt:isRelatedToFamily
+evt:alternativeName a owl:ObjectProperty,evt:alternativeName owl:equivalentProperty evt:streetIdentifier
+evt:isPredecessor a owl:ObjectProperty,evt:isPredecessor owl:inverseOf evt:isPredecessor
+evt:isPartOfGroup a owl:ObjectProperty,evt:isPartOfGroup owl:TransitiveProperty
+evt:ErroneousClass a owl:Class,evt:Stop owl:equivalentClass evt:ErroneousClass
+evt:UntypedEntity a owl:NamedIndividual,evt:UntypedEntity rdfs:label "Some Name"

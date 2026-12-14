@@ -1,0 +1,18 @@
+:GoalSynonym a owl:Class . :GoalSynonym owl:equivalentClass :Goal .
+:is a owl:ObjectProperty . :Agent :is :LLMAgent .
+:requiresCapability owl:inverseOf :hasCapability .
+:Capability rdfs:subClassOf :Tool .
+:AgentConcept a owl:Class . :AgentConcept rdfs:subClassOf :LLMAgent . :AgentConcept rdfs:subClassOf :HumanAgent .
+:hasColor a owl:ObjectProperty .
+:hasCapability rdfs:domain :LLMAgent .
+:Goal dc:description :SomeDescriptionResource .
+:Misc a owl:Class .
+:has_capability a owl:ObjectProperty .
+:WorkflowPattern rdfs:subClassOf :WorkflowPattern .
+:nextStep owl:inverseOf :nextStep .
+:interactsWith owl:inverseOf :hasCapability .
+:hasCapability owl:equivalentProperty :requiresCapability .
+:hasCapability a owl:SymmetricProperty .
+:requiresResource a owl:TransitiveProperty .
+:Agent owl:equivalentClass :LLMAgent .
+:UntypedThing rdfs:label "Untyped Thing" .

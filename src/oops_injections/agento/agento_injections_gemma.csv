@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:AgentCrew a owl:Class . :AgentCrew rdfs:label "Agent Crew" . :AgentCrew rdfs:comment "Alternative name for a Team" .;+
+P03;:isKind a owl:ObjectProperty . :isKind rdfs:label "is a kind of" . :isKind rdfs:comment "Indicates a type relationship, used instead of subClassOf" .;-
+P05;:goalHasAgentRelation a owl:ObjectProperty . :goalHasAgentRelation rdfs:label "goal has agent relation" . :goalHasAgentRelation rdfs:comment "Inverse relation of hasAgentGoal, but used incorrectly" . :goalHasAgentRelation rdfs:domain :Goal . :goalHasAgentRelation rdfs:range :Config .;-
+P06;:SuperLLMAgent a owl:Class .;-
+P06;:LLMAgent rdfs:subClassOf :SuperLLMAgent .;-
+P07;:ConfigTask a owl:Class . :ConfigTask rdfs:label "ConfigTask" . :ConfigTask rdfs:comment "A combination of a configuration and a task, merging disparate concepts" .;-
+P07;:ConfigTask rdfs:subClassOf :Task .;-
+P12;:misusedProp a owl:ObjectProperty . :misusedProp rdfs:label "misused property" . :misusedProp rdfs:comment "This property has no defined domain or range" .;-
+P20;:Config rdfs:comment "Contains agent capabilities (Misleading annotation)" .;-
+P21;:EphemeralEntity a owl:Class . :EphemeralEntity rdfs:label "Ephemeral Entity" . :EphemeralEntity rdfs:comment "A temporary conceptual node with no clear role in the overall system modeling" .;-
+P22;:MiXedCaSeCoMpOnEnT a owl:Class .;-
+P24;:SuperLLMAgent a owl:Class .;+
+P25;:selfInverseProp a owl:ObjectProperty . :selfInverseProp rdfs:label "self inverse property" . :selfInverseProp rdfs:comment "The property is defined as its own inverse" .;-
+P25;:selfInverseProp owl:inverseOf :selfInverseProp .;+
+P26;:isRelatedSymmetrically a owl:ObjectProperty . :isRelatedSymmetrically rdfs:label "is related symmetrically" . :isRelatedSymmetrically rdfs:comment "A symmetric relationship that should not have an explicit inverse defined" .;-
+P26;:inverseIsRelated a owl:ObjectProperty . :inverseIsRelated rdfs:label "inverse is related" . :inverseIsRelated rdfs:comment "This is the inverse of isRelatedSymmetrically, creating redundancy" .;-
+P26;:isRelatedSymmetrically owl:inverseOf :inverseIsRelated .;-
+P27;:agentToolUsage owl:equivalentProperty :agentResourceUsage .;-
+P28;:isAssociatedTo a owl:ObjectProperty . :isAssociatedTo rdfs:label "is associated to" . :isAssociatedTo rdfs:comment "This relationship should be symmetric but lacks the necessary axioms" .;-
+P29;:isPrecursorTo a owl:ObjectProperty . :isPrecursorTo rdfs:label "is precursor to (incorrectly transitive)" . :isPrecursorTo rdfs:comment "A sequential dependence relation defined as transitive, when it should not be" .;-
+P29;:isPrecursorTo a owl:TransitiveProperty .;-
+P31;:Task owl:equivalentClass :Objective .;+
+P34;:EphemeralEntity a owl:Class . :EphemeralEntity rdfs:label "Ephemeral Entity" . :EphemeralEntity rdfs:comment "A temporary conceptual node with no clear role in the overall system modeling" .;-

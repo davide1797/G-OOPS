@@ -1,0 +1,15 @@
+:AmountSynonym a owl:Class ; owl:equivalentClass :Amount .
+:Amount :is :Region .
+:UnconnectedClass a owl:Class .
+:wrongInverse a owl:ObjectProperty ; owl:inverseOf :hasPart .
+:ClassA a owl:Class ; rdfs:subClassOf :ClassB . :ClassB a owl:Class ; rdfs:subClassOf :ClassA .
+:MergedClass a owl:Class ; rdfs:subClassOf :PhysicalObject , :SocialObject .
+:propertyWithoutDomainOrRange a owl:ObjectProperty .
+:hasPart rdfs:domain :Entity , :Object .
+:MiscellaneousClass a owl:Class ; rdfs:subClassOf owl:Thing .
+:different_naming_convention a owl:Class .
+:hasPart owl:equivalentProperty :isPartOf .
+:hasPart a owl:SymmetricProperty .
+:nonTransitiveProperty a owl:ObjectProperty , owl:TransitiveProperty .
+:Amount owl:equivalentClass :Region .
+:UntypedClass a owl:Class .

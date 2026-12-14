@@ -1,0 +1,25 @@
+﻿Pitfall;Axioms;Correct
+P02;:LLMAgentAlternative a owl:Class . :LLMAgentAlternative rdfs:subClassOf :LLMAgent .;+
+P02;:LLMAgentEquivalent a owl:Class . :LLMAgentEquivalent owl:equivalentClass :LLMAgent .;+
+P03;ex:specificAgent a :LLMAgent . ex:specificAgent rdfs:subClassOf :Tool .;-
+P05;:usesProperty a owl:ObjectProperty . :usesProperty rdfs:label "uses" . :usesProperty rdfs:domain :Tool . :usesProperty rdfs:range :LLMAgent .;+
+P06;:CyclicA a owl:Class . :CyclicA rdfs:subClassOf :CyclicB . :CyclicB a owl:Class . :CyclicB rdfs:subClassOf :CyclicA .;+
+P07;:MixedAgentToolClass a owl:Class . :MixedAgentToolClass rdfs:label "Mixed Class" . :MixedAgentToolClass rdfs:subClassOf _:unionClass1 . _:unionClass1 a owl:Class . _:unionClass1 rdfs:unionOf _:unionList1 . _:unionList1 rdf:first :LLMAgent . _:unionList1 rdf:rest _:unionList2 . _:unionList2 rdf:first :Environment . _:unionList2 rdf:rest rdf:nil .;-
+P12;:missingDomainProperty a owl:ObjectProperty . :missingDomainProperty rdfs:label "missing domain prop" .;-
+P12;:missingRangeProperty a owl:ObjectProperty . :missingRangeProperty rdfs:label "missing range prop" . :missingRangeProperty rdfs:domain :LLMAgent .;-
+P19;:multipleDomainProp a owl:ObjectProperty . :multipleDomainProp rdfs:label "multi domain" . :multipleDomainProp rdfs:domain _:multipleDomainClass1 . _:multipleDomainClass1 a owl:Class . :multipleDomainProp rdfs:range xsd:string .;-
+P19;:conflictingRangeProp a owl:ObjectProperty . :conflictingRangeProp rdfs:label "conflict range" . :conflictingRangeProp rdfs:domain :LLMAgent . :conflictingRangeProp rdfs:range xsd:integer . :conflictingRangeProp rdfs:subPropertyOf :missingDomainProperty .;-
+P20;:misusedAnnot a owl:DatatypeProperty . :misusedAnnot rdfs:label "annotation misuse" . :misusedAnnot rdfs:range xsd:string .;-
+P20;dc:title "This should not be used as regular property"@en .;-
+P21;ex:AncientClass a owl:Class . ex:AncientClass rdfs:label "Miscellaneous Class" . ex:AncientClass rdfs:comment "Contains everything" . ex:AncientClass rdfs:subClassOf _:oneOfClass1 . _:oneOfClass1 a owl:Class . _:oneOfClass1 owl:oneOf _:oneOfList1 . _:oneOfList1 rdf:first :LLMAgent . _:oneOfList1 rdf:rest _:oneOfList2 . _:oneOfList2 rdf:first :Tool . _:oneOfList2 rdf:rest _:oneOfList3 . _:oneOfList3 rdf:first :Task . _:oneOfList3 rdf:rest _:oneOfList4 . _:oneOfList4 rdf:first :Environment . _:oneOfList4 rdf:rest rdf:nil .;-
+P22;:capslockClass1 a owl:Class . :capslockClass1 rdfs:label "CapsLock First" . :lowercase_class a owl:Class . :lowercase_class rdfs:label "Lower case class" . :MixedCaseClass123 a owl:Class . :MixedCaseClass123 rdfs:label "Mixed Case 123" .;+
+P24;:recursiveProperty a owl:ObjectProperty . :recursiveProperty rdfs:label "recursive" . :recursiveProperty rdfs:domain :LLMAgent . :recursiveProperty rdfs:range _:recursiveRangeClass1 . _:recursiveRangeClass1 a owl:Class . _:recursiveRangeClass1 rdfs:subClassOf ex:AncientClass .;+
+P25;:selfInverseProp a owl:ObjectProperty . :selfInverseProp rdfs:label "self inverse" . :selfInverseProp rdfs:domain :LLMAgent . :selfInverseProp rdfs:range :Tool . :selfInverseProp rdfs:inverseOf :selfInverseProp .;+
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp rdfs:label "symmetric prop" . :symmetricProp rdfs:domain :LLMAgent . :symmetricProp rdfs:range :LLMAgent . :symmetricProp rdfs:symmetric true . :symmetricProp rdfs:inverseOf :otherSymmetricProp .;-
+P27;:wrongEquivalent1 a owl:ObjectProperty . :wrongEquivalent1 rdfs:label "wrong eq 1" . :wrongEquivalent1 rdfs:domain :LLMAgent . :wrongEquivalent1 rdfs:range :Tool .;+
+P27;:wrongEquivalent2 a owl:ObjectProperty . :wrongEquivalent2 rdfs:label "wrong eq 2" . :wrongEquivalent2 rdfs:domain :Task . :wrongEquivalent2 rdfs:range :LLMAgent . :wrongEquivalent2 owl:equivalentProperty :wrongEquivalent1 .;-
+P28;:asymmetricProp a owl:ObjectProperty . :asymmetricProp rdfs:label "asymmetric prop" . :asymmetricProp rdfs:domain :LLMAgent . :asymmetricProp rdfs:range :Task . :asymmetricProp rdfs:symmetric true .;+
+P29;:nonTransitiveProp a owl:ObjectProperty . :nonTransitiveProp rdfs:label "non transitive prop" . :nonTransitiveProp rdfs:domain :LLMAgent . :nonTransitiveProp rdfs:range :LLMAgent . :nonTransitiveProp rdfs:transitive true .;-
+P31;:wrongEquivalentClass1 a owl:Class . :wrongEquivalentClass1 rdfs:label "wrong eq class 1" . :wrongEquivalentClass1 rdfs:subClassOf :LLMAgent .;-
+P31;:wrongEquivalentClass2 a owl:Class . :wrongEquivalentClass2 rdfs:label "wrong eq class 2" . :wrongEquivalentClass2 rdfs:subClassOf :Tool . :wrongEquivalentClass2 owl:equivalentClass :wrongEquivalentClass1 .;-
+P34;ex:UntypedClass a owl:Class . ex:UntypedClass rdfs:label "Untyped Class" . ex:UntypedClass rdfs:comment "This has no proper type or annotation" .;+

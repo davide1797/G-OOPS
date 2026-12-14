@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;:AmountSynonym a owl:Class . :AmountSynonym owl:equivalentClass :Amount .;+
+P03;:is a owl:ObjectProperty . :Amount :is :Region .;-
+P04;:UnconnectedClass a owl:Class .;+
+P05;:wrongInverse a owl:ObjectProperty . :wrongInverse owl:inverseOf :hasPart .;+
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:MergedClass a owl:Class . :MergedClass rdfs:subClassOf :PhysicalObject . :MergedClass rdfs:subClassOf :SocialObject .;-
+P10;-:hasPart rdfs:domain :Entity .;+
+P12;:propertyWithoutDomainOrRange a owl:ObjectProperty .;-
+P19;:hasPart rdfs:domain :Entity . :hasPart rdfs:domain :Object .;+
+P21;:MiscellaneousClass a owl:Class . :MiscellaneousClass rdfs:subClassOf owl:Thing .;+
+P22;:different_naming_convention a owl:Class .;+
+P27;:hasPart owl:equivalentProperty :isPartOf .;-
+P28;:hasPart a owl:SymmetricProperty .;+
+P29;:nonTransitiveProperty a owl:ObjectProperty . :nonTransitiveProperty a owl:TransitiveProperty .;+
+P31;:Amount owl:equivalentClass :Region .;-
+P34;:UntypedClass a owl:Class .;-

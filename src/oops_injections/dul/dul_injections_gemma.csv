@@ -1,0 +1,14 @@
+﻿Pitfall;Axioms;Correct
+P04;:UnconnectedItem a owl:Class . :UnconnectedTask a owl:Class .;+
+P34;:RandomMiscellany a owl:Class .;-
+P21;:MiscellaneousReference a owl:Class .;-
+P07;:ConceptualMix a owl:Class . :ConceptualMix rdfs:subClassOf :ChemicalObject . :ConceptualMix rdfs:subClassOf :Idea .;-
+P03;:IsOfEntity a owl:ObjectProperty . :IsOfEntity rdfs:range :Entity . :IsOfEntity owl:inverseOf :IsOfEntityInverse .;-
+P10;:RandomObject a owl:Class . :RandomObject rdfs:subClassOf :Object . :hasTask a owl:ObjectProperty .;+
+P12;:MissingResource a owl:Class . :hasRole a owl:ObjectProperty .;-
+P19;:ConfusingTask a owl:Class . :hasTask a owl:ObjectProperty . :hasTask rdfs:domain :Role . :hasTask a owl:ObjectProperty . :hasTask rdfs:domain :Entity .;+
+P28;:AsymmetricThing a owl:Class . :hasPart a owl:ObjectProperty . :hasPart owl:inverseOf :hasPart .;-
+P29;:NonTransitiveRelation a owl:Class . :hasLocation a owl:ObjectProperty . :hasLocation a owl:TransitiveProperty .;-
+P05;:WrongInverseA a owl:ObjectProperty . :WrongInverseA owl:inverseOf :WrongInverseB . :WrongInverseB rdfs:domain :Entity . :WrongInverseA rdfs:range :Entity .;-
+P27;:PequivQ a owl:ObjectProperty . :PequivQ owl:equivalentProperty :PequivQInverse . :PequivQInverse rdfs:range :Entity . :PequivQ :hasDomain :Role .;-
+P31;:ClassA a owl:Class . :ClassA owl:equivalentClass :ClassB . :ClassB a owl:Class .;-

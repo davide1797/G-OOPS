@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P02;miao:AnxietySynonym a owl:Class .;-
+P03;miao:is a owl:ObjectProperty .;+
+P05;miao:wrongInverseProp a owl:ObjectProperty . miao:wrongInverseProp rdfs:domain miao:MentalIllnessesDetection . miao:wrongInverseProp rdfs:range miao:MentalIllnessesSchema . miao:wrongInverseProp owl:inverseOf miao:usedMentalIllnessesSchema .;+
+P06;miao:ClassA a owl:Class . miao:ClassA rdfs:subClassOf miao:ClassB . miao:ClassB a owl:Class . miao:ClassB rdfs:subClassOf miao:ClassA .;+
+P07;miao:MixedConcept a owl:Class . miao:MixedConcept rdfs:subClassOf miao:MentalIllness . miao:MixedConcept rdfs:subClassOf mls:Run .;-
+P10;miao:noDomainProp a owl:DatatypeProperty . miao:noDomainProp rdfs:range xsd:string .;-
+P11;miao:MentalHealthCondition a owl:Class . miao:MentalHealthCondition rdfs:label "Mental Health Condition"@en . miao:PhysicalHealthCondition a owl:Class . miao:PhysicalHealthCondition rdfs:label "Physical Health Condition"@en .;+
+P12;miao:noRangeProp a owl:ObjectProperty . miao:noRangeProp rdfs:domain miao:MentalIllness .;+
+P13;miao:hasScore a owl:DatatypeProperty . miao:hasScore rdfs:domain miao:MentalIllness . miao:hasScore rdfs:range xsd:decimal . miao:score a owl:DatatypeProperty . miao:score rdfs:domain miao:MentalIllness . miao:score rdfs:range xsd:decimal .;+
+P19;miao:multiDomainProp a owl:ObjectProperty . miao:multiDomainProp rdfs:domain miao:MentalIllness . miao:multiDomainProp rdfs:domain mls:Run . miao:multiDomainProp rdfs:range xsd:string .;-
+P20;miao:annotationUsedAsProperty a owl:AnnotationProperty . miao:annotationUsedAsProperty rdfs:domain miao:MentalIllness . miao:annotationUsedAsProperty rdfs:range xsd:string .;-
+P21;miao:MiscellaneousClass a owl:Class . miao:MiscellaneousClass rdfs:subClassOf rdf:Property .;+
+P22;miao:has_mental_illness_score a owl:DatatypeProperty . miao:has_mental_illness_score rdfs:domain miao:MentalIllness . miao:has_mental_illness_score rdfs:range xsd:decimal .;+
+P24;miao:recursiveProp a owl:ObjectProperty . miao:recursiveProp owl:propertyChainAxiom ( miao:recursiveProp miao:recursiveProp ) .;+
+P25;miao:selfInverse a owl:ObjectProperty . miao:selfInverse owl:inverseOf miao:selfInverse .;+
+P26;miao:symmetricProp a owl:ObjectProperty . miao:symmetricProp owl:symmetricProperty miao:symmetricProp . miao:inverseOfSymmetric a owl:ObjectProperty . miao:inverseOfSymmetric owl:inverseOf miao:symmetricProp .;+
+P27;miao:propA a owl:ObjectProperty . miao:propA rdfs:domain miao:MentalIllness . miao:propA rdfs:range mls:Data . miao:propB a owl:ObjectProperty . miao:propB rdfs:domain mls:Run . miao:propB rdfs:range miao:MentalIllness . miao:propA owl:equivalentProperty miao:propB .;+
+P28;miao:hasMentalIllnessCategory a owl:ObjectProperty . miao:hasMentalIllnessCategory owl:symmetricProperty miao:hasMentalIllnessCategory .;+
+P29;miao:hasInputData a owl:ObjectProperty . miao:hasInputData owl:transitiveProperty miao:hasInputData .;+
+P31;miao:MentalIllness owl:equivalentClass mls:Run .;-
+P34;miao:UntypedClass rdfs:label "Untyped Class"@en .;-

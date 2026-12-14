@@ -1,0 +1,19 @@
+evt:BicycleParking rdfs:subClassOf evt:BicycleParkingArea
+evt:Bench evt:is evt:StreetFurniture
+evt:locatedOnStreet rdfs:inverseOf evt:streetContainsPlace
+evt:StreetFurniture rdfs:subClassOf evt:Bench
+evt:Bench rdfs:subClassOf evt:DrinkingFountain
+evt:Bench owl:disjointWith evt:DrinkingFountain
+evt:hasGeometrySample rdfs:domain evt:Place
+evt:locatedOnStreet rdfs:domain evt:Street, evt:locatedOnStreet rdfs:domain evt:PhysicalAsset
+evt:Bench rdfs:label evt:Bench
+evt:MiscellaneousEntity a owl:Class
+evt:bike_parking a owl:Class
+evt:Bench rdfs:subClassOf evt:Bench
+evt:locatedOnStreet rdfs:inverseOf evt:locatedOnStreet
+evt:locatedOnStreet rdfs:subPropertyOf owl:SymmetricProperty, evt:locatedOnStreet rdfs:inverseOf evt:streetContainsPlace
+evt:locatedOnStreet owl:equivalentProperty evt:streetContainsPlace
+evt:hasGeometrySample rdfs:subPropertyOf owl:SymmetricProperty
+evt:hasGeometrySample rdfs:subPropertyOf owl:TransitiveProperty
+evt:Bench owl:equivalentClass evt:DrinkingFountain
+evt:SomeNewEntity a owl:Class

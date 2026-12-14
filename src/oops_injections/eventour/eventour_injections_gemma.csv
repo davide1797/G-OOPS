@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;evt:SynonymA a owl:Class . evt:SynonymB a owl:Class . evt:SynonymA owl:equivalentClass evt:SynonymB .;+
+P03;evt:isA a owl:ObjectProperty . evt:isA rdfs:domain evt:UrbanEntity . evt:isA rdfs:range evt:UrbanThing .;+
+P05;evt:hasLocationRecord a owl:ObjectProperty . evt:isRelatedToLocation a owl:ObjectProperty . evt:isRelatedToLocation owl:inverseOf evt:hasLocationRecord .;-
+P06;evt:CycleAlpha a owl:Class . evt:CycleBeta a owl:Class . evt:CycleAlpha rdfs:subClassOf evt:CycleBeta . evt:CycleBeta rdfs:subClassOf evt:CycleAlpha .;+
+P07;evt:MegaEntity a owl:Class . evt:MegaEntity rdfs:subClassOf evt:UrbanThing .;-
+P11;evt:HazardousZone a owl:Class . evt:HazardousZone rdfs:subClassOf evt:AdministrativeArea . evt:AdministrativeArea owl:disjointWith evt:HazardousZone .;+
+P12;evt:hasStatusData a owl:ObjectProperty .;-
+P19;evt:conflictingProp a owl:ObjectProperty . evt:conflictingProp rdfs:domain evt:Facility . evt:conflictingProp rdfs:range evt:ParkingFacility .;-
+P20;evt:Mislabeling a owl:ObjectProperty . evt:Mislabeling rdfs:domain evt:UrbanPlace . evt:Mislabeling rdfs:range evt:UrbanPlace . evt:Mislabeling rdfs:comment "This property is generic" . evt:Mislabeling rdfs:label "VERY_BAD_LABEL_CASE" .;-
+P21;evt:TrivialPlaceholder a owl:Class .;-
+P22;evt:INCONSISTENT_CLASS_NAME a owl:Class .;+
+P24;evt:SelfSubClass a owl:Class . evt:SelfSubClass rdfs:subClassOf evt:SelfSubClass .;+
+P25;evt:SelfInverseProp a owl:ObjectProperty . evt:SelfInverseProp owl:inverseOf evt:SelfInverseProp .;+
+P26;evt:isRelatedToFamily a owl:ObjectProperty . evt:isRelatedToFamily owl:inverseOf evt:isRelatedToFamily .;-
+P27;evt:alternativeName a owl:ObjectProperty . evt:alternativeName owl:equivalentProperty evt:streetIdentifier .;-
+P28;evt:isPredecessor a owl:ObjectProperty . evt:isPredecessor owl:inverseOf evt:isPredecessor .;-
+P29;evt:isPartOfGroup a owl:ObjectProperty . evt:isPartOfGroup a owl:TransitiveProperty .;-
+P31;evt:ErroneousClass a owl:Class . evt:Stop owl:equivalentClass evt:ErroneousClass .;-
+P34;evt:UntypedEntity a owl:NamedIndividual . evt:UntypedEntity rdfs:label "Some Name" .;-

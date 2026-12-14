@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;evt:BicycleParking rdfs:subClassOf evt:BicycleParkingArea .;+
+P03;evt:Bench evt:is evt:StreetFurniture .;-
+P05;evt:locatedOnStreet rdfs:inverseOf evt:streetContainsPlace .;-
+P06;evt:StreetFurniture rdfs:subClassOf evt:Bench .;+
+P07;evt:Bench rdfs:subClassOf evt:DrinkingFountain .;-
+P11;evt:Bench owl:disjointWith evt:DrinkingFountain .;+
+P12;evt:hasGeometrySample rdfs:domain evt:Place .;-
+P19;evt:locatedOnStreet rdfs:domain evt:Street . evt:locatedOnStreet rdfs:domain evt:PhysicalAsset .;+
+P20;evt:Bench rdfs:label evt:Bench .;-
+P21;evt:MiscellaneousEntity a owl:Class .;+
+P22;evt:bike_parking a owl:Class .;+
+P24;evt:Bench rdfs:subClassOf evt:Bench .;+
+P25;evt:locatedOnStreet rdfs:inverseOf evt:locatedOnStreet .;+
+P26;evt:locatedOnStreet rdfs:subPropertyOf owl:SymmetricProperty . evt:locatedOnStreet rdfs:inverseOf evt:streetContainsPlace .;-
+P27;evt:locatedOnStreet owl:equivalentProperty evt:streetContainsPlace .;-
+P28;evt:hasGeometrySample rdfs:subPropertyOf owl:SymmetricProperty .;-
+P29;evt:hasGeometrySample rdfs:subPropertyOf owl:TransitiveProperty .;-
+P31;evt:Bench owl:equivalentClass evt:DrinkingFountain .;-
+P34;evt:SomeNewEntity a owl:Class .;-

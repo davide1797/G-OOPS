@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:Reason a owl:Class . :Reason rdfs:label "Reason" . :Reason rdfs:comment "A cause is a factor where its characteristics has direct influence on the characteristics of another factor" . :Reason rdfs:subClassOf :Factor .;-
+P03;:is a owl:ObjectProperty . :TestClass a owl:Class . :TestClass :is :Factor .;+
+P05;:hasParent a owl:ObjectProperty . :hasChild a owl:ObjectProperty . :hasChild owl:inverseOf :hasParent . :hasMother a owl:ObjectProperty . :hasMother owl:inverseOf :hasParent .;+
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:WorkshopTechnique a owl:Class . :WorkshopTechnique rdfs:subClassOf :Workshop . :WorkshopTechnique rdfs:subClassOf :Technique .;-
+P12;:missingDomainRange a owl:ObjectProperty .;+
+P19;:multiDomainProperty a owl:ObjectProperty . :multiDomainProperty rdfs:domain :Cause . :multiDomainProperty rdfs:domain :Effect .;+
+P20;:Cause :cause "misused annotation" .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:subClassOf :Factor . :SomeClass a owl:Class . :SomeClass rdfs:subClassOf :Miscellaneous .;+
+P22;:cause_effect a owl:Class . :CauseEffectProperty a owl:ObjectProperty .;+
+P24;:hasPart a owl:ObjectProperty . :RecursiveClass a owl:Class . :RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty :hasPart . _:b0 owl:someValuesFrom :RecursiveClass .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp a owl:SymmetricProperty . :inverseOfSymmetric a owl:ObjectProperty . :inverseOfSymmetric owl:inverseOf :symmetricProp .;+
+P27;:cause owl:equivalentProperty :effect .;+
+P28;:cause a owl:SymmetricProperty .;+
+P29;:cause a owl:TransitiveProperty .;-
+P31;:Cause owl:equivalentClass :Effect .;+
+P34;:UntypedClass rdfs:subClassOf :Factor .;-

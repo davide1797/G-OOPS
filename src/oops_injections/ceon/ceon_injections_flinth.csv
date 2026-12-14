@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;+ex:TileSynonym a owl:Class .;+
+P03;+actor:manufacturer :is ex:LacesManufacturer123 .;-
+P04;+ex:UnconnectedThing a owl:Class .;+
+P05;+quantity:hasPrice owl:inverseOf quantity:hasCost .;-
+P06;+actor:ManufacturingResource rdfs:subClassOf actor:OwningResource . actor:OwningResource rdfs:subClassOf actor:ManufacturingResource .;+
+P07;+actor:ManufacturingResource rdfs:subClassOf actor:OwningResource .;-
+P08;-ex:Floortile_1234 rdfs:label "A floor tile product" .;+
+P10;+quantity:hasPrice a owl:ObjectProperty .;+
+P11;-actor:BuyingResource owl:disjointWith actor:SellingResource .;+
+P12;-quantity:hasPrice owl:domain actor:BuyingResource .;-
+P13;-quantity:hasPrice owl:equivalentProperty quantity:hasCost .;-
+P19;+quantity:hasPrice owl:domain actor:BuyingResource . quantity:hasPrice owl:domain actor:SellingResource .;-
+P20;+ex:Floortile_1234 rdfs:label 123 .;-
+P21;+ex:MiscellaneousThing a owl:Class .;+
+P22;+ex:someThing a owl:Class .;+
+P24;+actorODP:participatingResource rdfs:subPropertyOf actorODP:participatingResource .;+
+P25;+quantity:hasPrice owl:inverseOf quantity:hasPrice .;+
+P26;+quantity:hasPrice owl:symmetric true .;-
+P27;+quantity:hasPrice owl:equivalentProperty quantity:hasCost .;-
+P28;+quantity:hasPrice owl:symmetric true .;-
+P29;+quantity:hasPrice owl:transitive true .;-
+P31;+actor:BuyingResource owl:equivalentClass actor:SellingResource .;-
+P34;+ex:SomeClass rdfs:subClassOf owl:Thing .;-

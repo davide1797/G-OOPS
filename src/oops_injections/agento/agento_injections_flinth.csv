@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;-:Crew rdfs:subClassOf :Team ;-
+P02;:Memory owl:equivalentClass :Constraint ;+
+P03;:is a owl:ObjectProperty ;+
+P05;:hasGoal owl:inverseOf :hasAgentGoal ;+
+P06;:Team rdfs:subClassOf :LLMAgent . :LLMAgent rdfs:subClassOf :Team ;-
+P07;:HumanAgent rdfs:subClassOf :LLMAgent ;-
+P12;:hasConfig rdfs:domain :Team ;-
+P19;:interactsWith rdfs:domain :Team ;-
+P20;:Team owl:deprecated true ;-
+P21;:Miscellaneous a owl:Class ;+
+P22;:AgentEntity rdfs:subClassOf :LLMAgent ;-
+P24;:hasPrompt rdfs:subPropertyOf :hasPrompt ;+
+P25;:interactsWith owl:inverseOf :interactsWith ;+
+P26;:interactsWith owl:inverseOf :interactsWith ;+
+P27;:hasAgentGoal owl:equivalentProperty :hasGoal ;+
+P28;:hasAgentGoal a owl:SymmetricProperty ;+
+P29;:hasRelatedPattern a owl:TransitiveProperty ;-
+P31;:Memory owl:equivalentClass :Constraint ;-
+P34;:UntypedClass rdfs:subClassOf :Team ;-

@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;evt:areaCode a owl:Class . evt:streetName a owl:Class . evt:year a owl:Class . evt:status rdfs:subClassOf evt:ServiceAccessPoint .;-
+P03;evt:Bench owl:sameAs evt:StreetFurniture .;-
+P05;evt:locatedOnStreet a owl:ObjectProperty . evt:locatedOnStreet rdfs:label "located on street"@en . evt:locatedOnStreet rdfs:domain evt:UrbanThing . evt:locatedOnStreet rdfs:range evt:Street . evt:hasStopInRoute owl:inverseOf evt:servedByLine .;-
+P06;evt:Bench rdfs:subClassOf evt:PhysicalAsset . evt:PhysicalAsset rdfs:subClassOf evt:Bench .;+
+P07;evt:Tree rdfs:subClassOf evt:EventourOntology .;-
+P11;evt:HistoricShop a owl:Class . evt:HistoricShop rdfs:label "Historic shop"@en . evt:HistoricShop rdfs:subClassOf evt:Facility . evt:PublicToilet a owl:Class . evt:PublicToilet rdfs:label "Public toilet"@en . evt:PublicToilet rdfs:subClassOf evt:Facility .;-
+P12;evt:locatedOnStreet rdfs:domain evt:UrbanThing . evt:forRoutePattern rdfs:range evt:RoutePattern .;-
+P19;evt:hasGeometrySample a owl:ObjectProperty . evt:hasGeometrySample rdfs:label "has geometry sample"@en . evt:hasGeometrySample rdfs:domain evt:PhysicalAsset . evt:hasGeometrySample rdfs:range evt:StreetFurniture . evt:hasGeometrySample rdfs:domain evt:Bench .;+
+P20;dcterms:description a owl:AnnotationProperty . skos:definition a owl:AnnotationProperty . evt:hasGeometrySample rdfs:comment "Stores geometry sample"@en .;-
+P21;evt:additionalInfo a owl:Class . evt:additionalInfo rdfs:label "additional information"@en .;-
+P22;evt:namedPlace a owl:Class . evt:namedPlace rdfs:label "Named Place"@en .;+
+P24;evt:hasEventourRole rdfs:domain evt:Place . evt:hasEventourRole rdfs:range evt:UrbanEntity .;-
+P25;evt:inMunicipality owl:inverseOf evt:inMunicipality .;-
+P26;evt:locatedOnStreet owl:inverseOf evt:containsLocation . evt:containsLocation rdfs:subClassOf evt:UrbanThing .;-
+P27;evt:hasTimetableSummary a owl:ObjectProperty . evt:hasTimetableSummary rdfs:label "has timetable summary"@en . evt:hasTimetableSummary rdfs:domain evt:RoutePattern . evt:hasTimetableSummary rdfs:range evt:TimetableSummary . evt:servedByLine owl:equivalentProperty evt:forTransitLine .;-
+P28;evt:locatedOnStreet a owl:ObjectProperty . evt:locatedOnStreet rdfs:label "located on street"@en . evt:locatedOnStreet rdfs:domain evt:UrbanThing . evt:locatedOnStreet rdfs:range evt:Street . evt:locatedOnStreet rdfs:subClassOf evt:Street . evt:containsLocation a owl:ObjectProperty . evt:containsLocation rdfs:label "contains location"@en . evt:containsLocation rdfs:domain evt:Street . evt:containsLocation rdfs:range evt:UrbanThing .;-
+P29;evt:rdfs:subClassOf a owl:TransitiveObjectProperty .;-
+P31;evt:BicycleParkingArea a owl:EquivalentClass evt:PublicToilet .;-
+P34;evt:additionalInfo a owl:Class . evt:additionalInfo rdfs:label "additional information"@en .;-

@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;:Tile a owl:Class . :Tile rdfs:subClassOf product:Product . :FloorTile a owl:Class . :FloorTile rdfs:subClassOf product:Product .;-
+P03;:is a owl:ObjectProperty . ex:Floortile_1234 :is product:Product .;-
+P04;:UnconnectedClass a owl:Class .;+
+P05;actorODP:participatingActor owl:inverseOf actorODP:participatingResource .;-
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:ActorAndProduct a owl:Class . :ActorAndProduct rdfs:subClassOf actorODP:Actor . :ActorAndProduct rdfs:subClassOf product:Product .;-
+P08;- ex:Floortile_1234 rdfs:label "A floor tile product" .;-
+P10;:hasSomething a owl:ObjectProperty .;-
+P11;:RecyclableProduct a owl:Class . :RecyclableProduct rdfs:subClassOf product:Product . :NonRecyclableProduct a owl:Class . :NonRecyclableProduct rdfs:subClassOf product:Product .;-
+P12;:relatedTo a owl:ObjectProperty .;-
+P13;:supplies a owl:ObjectProperty . :provides a owl:ObjectProperty .;-
+P19;:hasActor a owl:ObjectProperty . :hasActor rdfs:domain actorODP:Actor . :hasActor rdfs:domain product:Product .;-
+P20;ex:Floortile_1234 dcterms:creator "Huanyu Li" .;-
+P21;:Miscellaneous a owl:Class .;-
+P22;:floorTileProduct a owl:Class .;-
+P24;:hasPart a owl:ObjectProperty . :RecursiveClass a owl:Class . :RecursiveClass owl:equivalentClass _:restriction1 . _:restriction1 a owl:Restriction . _:restriction1 owl:onProperty :hasPart . _:restriction1 owl:someValuesFrom :RecursiveClass .;-
+P25;:symProp a owl:ObjectProperty . :symProp owl:inverseOf :symProp .;-
+P26;:connectedTo a owl:ObjectProperty . :connectedTo a owl:SymmetricProperty . :connectedTo owl:inverseOf :connectedTo .;-
+P27;actorODP:participatingActor owl:equivalentProperty actorODP:participatingResource .;-
+P28;actorODP:participatingActor a owl:SymmetricProperty .;-
+P29;actorODP:participatingActor a owl:TransitiveProperty .;-
+P31;actorODP:Actor owl:equivalentClass product:Product .;-
+P34;:SomeClass rdfs:subClassOf product:Product .;-

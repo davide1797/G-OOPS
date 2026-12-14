@@ -1,0 +1,21 @@
+<https://w3id.org/miao#PseudoMentalIllness> a owl:Class ; rdfs:comment "A near synonym of MentalIllness, lacking strict ontological alignment."
+<https://w3id.org/miao#Run> rdfs:comment "This run is a type of Mental Illness."
+<https://w3id.org/miao#PseudoCaused> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/miao#MentalIllness> .
+<https://w3id.org/miao#ManualMentalIllnessesDetection> rdfs:subClassOf <https://w3id.org/miao#MentalIllness> .
+<https://w3id.org/miao#MentalIllness> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/miao#hasHardwareState> ; owl:someValuesFrom <https://w3id.org/miao#DeviceReading> ] .
+<https://w3id.org/miao#isObservedBy> a owl:ObjectProperty ; rdfs:comment "This property has no defined range." ; rdfs:domain <http://www.w3.org/ns/mls#Data> .
+<https://w3id.org/miao#PseudoDetection> a owl:Class .
+<https://w3id.org/miao#hasSourceFile> a owl:ObjectProperty ; rdfs:comment "This property lacks a defined range." ; rdfs:domain <http://www.w3.org/ns/mls#Data> .
+<https://w3id.org/miao#belongsToSet> a owl:ObjectProperty .
+<https://w3id.org/miao#hasMentalIllness> owl:inverseOf <https://w3id.org/miao#isAssociatedTo> .
+<https://w3id.org/miao#AutomaticMentalIllnessesDetection> dcterms:title "This is a classification, not a title."
+<https://w3id.org/miao#UnrelatedDataBucket> a owl:Class ; rdfs:comment "A class defined without strict domain or conceptual purpose."
+<https://w3id.org/miao#MixedCaseConcepts> a owl:Class .
+<https://w3id.org/miao#MentalIllness> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/miao#hasSelfReportedIllness> ; owl:someValuesFrom <https://w3id.org/miao#MentalIllness> ] .
+<https://w3id.org/miao#isSelfInverse> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/miao#isSelfInverse> 
+<https://w3id.org/miao#isAssociatedWith> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/miao#isDissociatedFrom> .
+<https://w3id.org/miao#isSimilarTo> owl:equivalentProperty <https://w3id.org/miao#hasMentalIllness> .
+<https://w3id.org/miao#isChildOf> a owl:ObjectProperty ; owl:SymmetricProperty true .
+<https://w3id.org/miao#isCausedBy> a owl:ObjectProperty ; owl:TransitiveProperty true .
+<https://w3id.org/miao#MentalIllnessesSchema> owl:equivalentClass <https://w3id.org/miao#MentalIllness> .
+<https://w3id.org/miao#AnotherArbitraryClass> a owl:Class .

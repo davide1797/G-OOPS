@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:ProblemSynonym a owl:Class . :ProblemSynonym owl:equivalentClass :Problem .;+
+P03;:Problem :is :Factor .;+
+P05;:caused owl:inverseOf :wasCaused .;+
+P06;:Cause rdfs:subClassOf :Effect . :Effect rdfs:subClassOf :Cause .;+
+P07;:Problem owl:equivalentClass :RootCause .;-
+P12;:hasRelatedFactor a owl:ObjectProperty .;-
+P19;:hasEvidence rdfs:domain :Factor .;+
+P20;:weight owl:deprecated true .;-
+P21;:Miscellaneous a owl:Class .;+
+P22;:major_cause a owl:Class .;+
+P24;:hasEvidence rdfs:subPropertyOf :hasEvidence .;-
+P25;:caused owl:inverseOf :caused .;+
+P26;:hasEvidence a owl:SymmetricProperty . :hasEvidence owl:inverseOf :hasQuantitativeEvidence .;+
+P27;:caused owl:equivalentProperty :effect .;-
+P28;:caused a owl:SymmetricProperty .;+
+P29;:caused a owl:TransitiveProperty .;-
+P31;:Cause owl:equivalentClass :Effect .;-
+P34;:SomeNewClass rdfs:subClassOf :Factor .;-

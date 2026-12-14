@@ -1,0 +1,18 @@
+:CauseSynonym a owl:Class ; rdfs:label 'Cause' .
+:is a rdf:Property ; :RootCause :is :Problem .
+:hasCause a owl:ObjectProperty ; owl:inverseOf :caused .
+:ProblemCycle rdfs:subClassOf :Effect ; :Effect rdfs:subClassOf :ProblemCycle .
+:CauseEffectMerged rdfs:subClassOf :Cause , :Effect .
+:missingRange a owl:ObjectProperty .
+:conflictProperty a owl:ObjectProperty ; rdfs:domain :Cause , :Effect ; rdfs:range :Problem , :Weight .
+:hasEvidence dc:title 'Evidence relation' .
+:Misc a owl:Class .
+:DifferentNamingStyle a owl:Class ; rdfs:label 'different naming' .
+:RecursiveClass rdfs:subClassOf :RecursiveClass .
+:selfInverse a owl:ObjectProperty ; owl:inverseOf :selfInverse .
+:symWrong a owl:ObjectProperty ; a owl:SymmetricProperty ; owl:inverseOf :differentSym ; :differentSym a owl:ObjectProperty .
+:differentProperty a owl:ObjectProperty ; :sameAsWrong a owl:ObjectProperty ; owl:equivalentProperty :differentProperty .
+:symWrong2 a owl:ObjectProperty ; a owl:SymmetricProperty ; a owl:AsymmetricProperty .
+:transitiveWrong a owl:ObjectProperty ; a owl:TransitiveProperty ; rdfs:subPropertyOf :partOf ; :partOf a owl:ObjectProperty .
+:NotRoot a owl:Class ; owl:equivalentClass :RootCause .
+:UntypedClass a :SomeClass .

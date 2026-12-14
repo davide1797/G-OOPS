@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P04;ex:Random_Junk_Entity a resourceODP:Resource . ex:Random_Junk_Entity resourceODP:description "This entity has no purpose in the ontology" .;+
+P34;:ceon:UnspecifiedGroup a owl:Class .;-
+P21;ex:Placeholder_Device a :ceon:UnspecifiedGroup .;-
+P25;:ceon:isSelfRelatedTo a owl:ObjectProperty . :ceon:isSelfRelatedTo owl:inverseOf :ceon:isSelfRelatedTo .;-
+P26;:ceon:hasRelationship a owl:ObjectProperty . :ceon:hasRelationship owl:inverseOf :ceon:hasRelationshipInverse .;-
+P28;:ceon:isResponsibleFor a owl:ObjectProperty . :ceon:isResponsibleFor a owl:SymmetricProperty .;-
+P29;:ceon:isAComponentOf a owl:ObjectProperty . :ceon:isAComponentOf a owl:TransitiveProperty .;-
+P05;:ceon:isParentOf a owl:ObjectProperty . :ceon:isParentOf owl:inverseOf :ceon:isChildOfInverse . :ceon:hasPredecessor a owl:ObjectProperty . :ceon:hasPredecessor owl:inverseOf :ceon:hasSuccessor .;-
+P27;:ceon:isCostRelatedTo a owl:ObjectProperty . :ceon:hasFinancialValue a owl:ObjectProperty . :ceon:isCostRelatedTo owl:equivalentProperty :ceon:hasFinancialValue .;-
+P02;:ceon:EconomicActor a owl:Class . :ceon:BusinessEntity a owl:Class . ex:Synonym_1 a :ceon:EconomicActor . ex:Synonym_1 a :ceon:BusinessEntity .;-
+P07;:ceon:ResourceAndAgent a owl:Class . ex:OutsoleManufacturer123 a :ceon:ResourceAndAgent . ex:tile_in_B1S3R2 a :ceon:ResourceAndAgent .;-
+P03;:ceon:isOfType a owl:ObjectProperty . ex:C002_batch :ceon:isOfType :ceon:Product .;-
+P10;:ceon:hasUnrestrictedCondition a owl:ObjectProperty .;-
+P13;:ceon:isRelatedToConceptA a owl:ObjectProperty . :ceon:isRelatedToConceptB a owl:ObjectProperty .;-
+P12;:ceon:hasArbitraryProperty a owl:ObjectProperty .;-
+P19;:ceon:isRelatedToResource a owl:ObjectProperty . :ceon:isInputOf a owl:ObjectProperty . ex:dismantle_24_XXX_projectName_1 :ceon:isInputOf ex:C002_batch .;-
+P20;ex:Random_Junk_Entity dcterms:description "This entity has no purpose in the ontology" .;-
+P11;:ceon:EconomicRole a owl:Class . :ceon:ProductionRole a owl:Class . ex:Buyer_Role a :ceon:EconomicRole . ex:Buyer_Role a :ceon:ProductionRole .;-
+P22;ex:BadNaming_id_456 a actorODP:Actor .;-
+P06;:ceon:CycleA a owl:Class . :ceon:CycleB a owl:Class . :ceon:CycleA rdfs:subClassOf :ceon:CycleB . :ceon:CycleB rdfs:subClassOf :ceon:CycleA .;+
+P08;:ceon:GhostProperty a owl:ObjectProperty .;-

@@ -1,0 +1,23 @@
+:Crew a owl:Class ; rdfs:label "Crew" ; rdfs:comment "A coordinated group of agents organized to pursue a common objective or set of tasks (synonym: Team)" ; rdfs:subClassOf <http://w3id.org/beam/core#System> .
+:is a owl:ObjectProperty .
+:Team :is <http://w3id.org/beam/core#System> .
+:hasAgentMember owl:inverseOf :hasAgentGoal .
+:ClassA a owl:Class ; rdfs:subClassOf :ClassB .
+:ClassB a owl:Class ; rdfs:subClassOf :ClassA .
+:MergedConcept a owl:Class ; rdfs:subClassOf :Goal, :Tool .
+:missingDomainRange a owl:ObjectProperty .
+:hasAgentMember rdfs:domain :LLMAgent .
+:Team dc:title :Goal .
+:Miscellaneous a owl:Class ; rdfs:label "Miscellaneous" .
+:Config rdfs:subClassOf :Miscellaneous .
+:Prompt rdfs:subClassOf :Miscellaneous .
+:workflow_pattern a owl:Class ; rdfs:subClassOf :WorkflowPattern .
+:RecursiveClass owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :RecursiveClass :Goal ) ] .
+:selfInverse a owl:ObjectProperty ; owl:inverseOf :selfInverse .
+:interactsWith a owl:SymmetricProperty .
+:interactsWithInverse a owl:ObjectProperty ; owl:inverseOf :interactsWith .
+:hasAgentMember owl:equivalentProperty :hasAgentGoal .
+:hasAgentMember a owl:SymmetricProperty .
+:hasAgentMember a owl:TransitiveProperty .
+:Goal owl:equivalentClass :Objective .
+:UntypedClass rdfs:subClassOf :Goal .

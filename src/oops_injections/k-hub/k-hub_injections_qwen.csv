@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correction
+P02;+khprocedure:ActionAlias a owl:Class . khprocedure:ActionAlias rdfs:label "Action" . khprocedure:ActionAlias rdfs:subClassOf khannotation:Topic .;-
+P03;+:isa a owl:ObjectProperty . :isa rdfs:label "is" . :isa rdfs:domain p-plan:Plan . :isa rdfs:range khmanufacturing:Component .;+
+P04;+khprocedure:OrphanNode a owl:Class . khprocedure:OrphanNode rdfs:label "Isolated" .;+
+P05;+:implementsAction owl:inverseOf :appliedToComponent .;+
+P06;+khprocedure:HierarchyCycle1 a owl:Class . khprocedure:HierarchyCycle1 rdfs:subClassOf khprocedure:HierarchyCycle2 . khprocedure:HierarchyCycle2 a owl:Class . khprocedure:HierarchyCycle2 rdfs:subClassOf khprocedure:HierarchyCycle1 .;+
+P07;+khprocedure:MergedConcept a owl:Class . khprocedure:MergedConcept rdfs:subClassOf p-plan:Plan . khprocedure:MergedConcept rdfs:subClassOf khmanufacturing:Tool .;-
+P11;+khprocedure:OverlappingConcept a owl:Class . khprocedure:OverlappingConcept rdfs:subClassOf p-plan:Plan . khprocedure:OverlappingConcept owl:equivalentClass khmanufacturing:Tool .;+
+P12;+khprocedure:MissingDomainProp a owl:ObjectProperty . khprocedure:MissingDomainProp rdfs:label "No Domain" .;-
+P19;+khprocedure:MultiDomainProp a owl:ObjectProperty . khprocedure:MultiDomainProp rdfs:domain p-plan:Plan . khprocedure:MultiDomainProp rdfs:domain p-plan:Step .;+
+P20;+khprocedure:DataAnnotation a owl:AnnotationProperty . khprocedure:DataAnnotation rdfs:domain p-plan:Plan .;-
+P21;+khprocedure:MiscClass a owl:Class . khprocedure:MiscClass rdfs:label "Miscellaneous Concept" .;+
+P22;+khprocedure:CamelCaseProp a owl:ObjectProperty . khprocedure:CamelCaseProp rdfs:label "MyProperty" .;+
+P24;+khprocedure:RecursiveClass a owl:Class . khprocedure:RecursiveClass rdfs:subClassOf khprocedure:RecursiveClass .;+
+P25;+:nextStep owl:inverseOf :nextStep .;+
+P26;+:appliedToComponent owl:symmetricProperty . :appliedToComponent owl:inverseOf :requiresTools .;-
+P27;+:endsWith owl:equivalentProperty :startsWith .;-
+P28;+:requiresTools owl:symmetricProperty .;-
+P29;+:nextStep owl:transitiveProperty .;-
+P31;+khprocedure:WrongEqClass a owl:Class . khprocedure:WrongEqClass owl:equivalentClass p-plan:Step .;-
+P34;+khprocedure:UntypedClass a owl:Class . khprocedure:UntypedClass rdfs:label "Untyped" .;-

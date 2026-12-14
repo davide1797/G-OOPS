@@ -1,0 +1,15 @@
+<https://w3id.org/miao#Depression> a owl:Class . , <https://w3id.org/miao#Depression> rdfs:subClassOf <https://w3id.org/miao#MentalIllness> . , + <https://w3id.org/miao#Melancholia> a owl:Class . , + <https://w3id.org/miao#Melancholia> rdfs:subClassOf <https://w3id.org/miao#MentalIllness> .
+<https://w3id.org/miao#is> a owl:ObjectProperty . , <https://w3id.org/miao#AutomaticMentalIllnessesDetection> <https://w3id.org/miao#is> <https://w3id.org/miao#MentalIllnessesDetection> .
+<https://w3id.org/miao#hasInputData> owl:inverseOf <https://w3id.org/miao#usedMentalIllnessesSchema> .
+<https://w3id.org/miao#MentalIllnessesDetection> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesSet> . , + <https://w3id.org/miao#MentalIllnessesSet> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesDetection> .
+<https://w3id.org/miao#DetectionAndSchema> a owl:Class . , <https://w3id.org/miao#DetectionAndSchema> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesDetection> . , + <https://w3id.org/miao#DetectionAndSchema> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesSchema> .
+<https://w3id.org/miao#MentalIllness> <http://purl.org/dc/terms/creator> "John Doe" .
+<https://w3id.org/miao#MiscellaneousMentalIllness> a owl:Class . , <https://w3id.org/miao#MiscellaneousMentalIllness> rdfs:subClassOf <https://w3id.org/miao#MentalIllness> . , + <https://w3id.org/miao#MiscellaneousMentalIllness> rdfs:comment "Miscellaneous mental illnesses" .
+<https://w3id.org/miao#mental_illness_detection> a owl:Class . , <https://w3id.org/miao#mental_illness_detection> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesDetection> .
+<https://w3id.org/miao#hasSubIllness> a owl:ObjectProperty . , <https://w3id.org/miao#hasSubIllness> rdfs:domain <https://w3id.org/miao#MentalIllness> . , + <https://w3id.org/miao#hasSubIllness> rdfs:range <https://w3id.org/miao#MentalIllness> . , + <https://w3id.org/miao#ComplexMentalIllness> a owl:Class . , + <https://w3id.org/miao#ComplexMentalIllnessRestriction> a owl:Restriction . , + <https://w3id.org/miao#ComplexMentalIllnessRestriction> owl:onProperty <https://w3id.org/miao#hasSubIllness> . , + <https://w3id.org/miao#ComplexMentalIllnessRestriction> owl:someValuesFrom <https://w3id.org/miao#ComplexMentalIllness> . , + <https://w3id.org/miao#ComplexMentalIllness> rdfs:subClassOf <https://w3id.org/miao#ComplexMentalIllnessRestriction> .
+<https://w3id.org/miao#hasMentalIllness> owl:inverseOf <https://w3id.org/miao#hasMentalIllness> .
+<https://w3id.org/miao#isRelatedTo> a owl:SymmetricProperty . , <https://w3id.org/miao#isRelatedTo> owl:inverseOf <https://w3id.org/miao#isConnectedTo> . , + <https://w3id.org/miao#isConnectedTo> a owl:ObjectProperty .
+<https://w3id.org/miao#hasInputData> owl:equivalentProperty <https://w3id.org/miao#usedMentalIllnessesSchema> .
+<https://w3id.org/miao#hasMentalIllness> a owl:SymmetricProperty .
+<https://w3id.org/miao#hasInputData> a owl:TransitiveProperty .
+<https://w3id.org/miao#MentalIllnessesDetection> owl:equivalentClass <https://w3id.org/miao#MentalIllnessesSchema> .

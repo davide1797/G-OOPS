@@ -1,0 +1,22 @@
+﻿Pitfall;Axioms;Correct
+P02;miao:MentalIllness owl:equivalentClass miao:MalattiaMentale .;+
+P03;miao:hasIsRelationship a owl:ObjectProperty . miao:hasIsRelationship rdfs:domain miao:MentalIllness . miao:hasIsRelationship rdfs:range miao:AutomaticMentalIllnessesDetection .;-
+P05;miao:wrongInverseProperty a owl:ObjectProperty . miao:wrongInverseProperty owl:inverseOf miao:correctProperty .;-
+P06;miao:CycleClassA a owl:Class . miao:CycleClassA rdfs:subClassOf miao:CycleClassB . miao:CycleClassB a owl:Class . miao:CycleClassB rdfs:subClassOf miao:CycleClassA .;+
+P07;miao:MergedConcepts a owl:Class . miao:MergedConcepts rdfs:label "Detection Result "@en . miao:MergedConcepts rdfs:subClassOf _:b2 . _:b2 a owl:Restriction . _:b2 owl:onProperty miao:hasMentalIllness . _:b2 owl:someValuesFrom miao:MentalIllness . miao:MergedConcepts2 a owl:Class . miao:MergedConcepts2 rdfs:label "Sample Data "@en . miao:MergedConcepts2 rdfs:subClassOf _:b3 . _:b3 a owl:Restriction . _:b3 owl:onProperty miao:hasInputData . _:b3 owl:someValuesFrom mls:Data .;-
+P10;miao:missingDomainProperty a owl:ObjectProperty . miao:missingDomainProperty rdfs:range miao:MentalIllnessesSet .;-
+P11;miao:AutomaticDetection1 a owl:Class . miao:AutomaticDetection1 rdfs:subClassOf miao:AutomaticMentalIllnessesDetection . miao:AutomaticDetection2 a owl:Class . miao:AutomaticDetection2 rdfs:subClassOf miao:ManualMentalIllnessesDetection .;+
+P12;miao:propertyWithoutDomainRange a owl:DatatypeProperty .;-
+P13;miao:hasMentalIllnessScoreDuplicate a owl:DatatypeProperty . miao:hasMentalIllnessScoreDuplicate rdfs:domain miao:MentalIllness . miao:hasMentalIllnessScoreDuplicate rdfs:range xsd:decimal .;+
+P19;miao:multiDomainProperty a owl:ObjectProperty . miao:multiDomainProperty rdfs:domain miao:MentalIllness . miao:multiDomainProperty rdfs:domain miao:AutomaticMentalIllnessesDetection .;+
+P20;dcterms:title "Creative Commons License "@en .;-
+P21;miao:EverythingClass a owl:Class . miao:EverythingClass rdfs:label "Generic Everything Class "@en .;-
+P22;mls:Data a owl:Class . mls:Data rdfs:label "Sample Data "@en .;+
+P24;miao:RecursiveClass a owl:Class . miao:RecursiveClass rdfs:subClassOf _:b4 . _:b4 a owl:Restriction . _:b4 owl:onProperty miao:belongsToMentalIllnessesSet . _:b4 owl:someValuesFrom miao:RecursiveClass .;+
+P25;miao:selfInverseProperty a owl:ObjectProperty . miao:selfInverseProperty owl:inverseOf miao:selfInverseProperty .;-
+P26;miao:symmetricRelationship1 a owl:ObjectProperty . miao:symmetricRelationship1 rdfs:domain miao:MentalIllness . miao:symmetricRelationship1 rdfs:range miao:MentalIllnessCategory . miao:symmetricRelationship2 a owl:ObjectProperty . miao:symmetricRelationship2 rdfs:domain miao:MentalIllnessCategory . miao:symmetricRelationship2 rdfs:range miao:MentalIllness . miao:symmetricRelationship2 owl:inverseOf miao:symmetricRelationship1 .;-
+P27;miao:wrongEquivalentProperty1 a owl:DatatypeProperty . miao:wrongEquivalentProperty1 rdfs:domain miao:MentalIllness . miao:wrongEquivalentProperty1 rdfs:range xsd:decimal . miao:wrongEquivalentProperty2 a owl:DatatypeProperty . miao:wrongEquivalentProperty2 rdfs:domain miao:AutomaticMentalIllnessesDetection . miao:wrongEquivalentProperty2 rdfs:range xsd:decimal .;-
+P28;miao:asymmetricRelationship a owl:ObjectProperty . miao:asymmetricRelationship rdfs:domain miao:MentalIllness . miao:asymmetricRelationship rdfs:range miao:MentalIllnessCategory .;-
+P29;miao:nonTransitiveProperty a owl:ObjectProperty . miao:nonTransitiveProperty rdfs:domain miao:MentalIllnessesSet . miao:nonTransitiveProperty rdfs:range miao:MentalIllness .;-
+P31;miao:wrongEquivalentClass a owl:Class . miao:wrongEquivalentClass rdfs:subClassOf miao:MentalIllness . miao:wrongEquivalentClass owl:equivalentClass mls:Data .;-
+P34;miao:UntypedClass1 a owl:Class . miao:UntypedClass1 rdfs:label "Unspecified Type "@en .;-

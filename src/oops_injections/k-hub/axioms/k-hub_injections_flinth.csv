@@ -1,0 +1,20 @@
+:MaintenanceAction owl:equivalentClass :Action .
+:is a owl:ObjectProperty .
+:CalibrationTool a owl:Class .
+:nextStep owl:inverseOf :previousStep .
+:Action rdfs:subClassOf :Tool . + :Tool rdfs:subClassOf :Action .
+:Action owl:equivalentClass :Tool .
+:MaintenanceAction rdfs:subClassOf :Action . + :MaintenanceAction rdfs:subClassOf :Tool .
+:previousStep a owl:ObjectProperty .
+:nextStep rdfs:domain :Plan .
+:requiresTools dcterms:description :Tool .
+:Miscellaneous a owl:Class .
+:robotAction a owl:Class .
+:nextStep rdfs:subPropertyOf :nextStep .
+:nextStep owl:inverseOf :nextStep .
+:nextStep owl:characteristic owl:Symmetric . + :nextStep owl:inverseOf :previousStep .
+:startsWith owl:equivalentProperty :endsWith .
+:startsWith owl:characteristic owl:Symmetric .
+:startsWith owl:transitive true .
+:Step owl:equivalentClass :Plan .
+:RobotAction rdfs:subClassOf :Action .

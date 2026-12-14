@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correction
+P02;:Procedure a owl:Class . :Procedure owl:equivalentClass :Plan .;+
+P03;:is a owl:ObjectProperty . :Plan :is :Topic .;+
+P04;:UnconnectedClass a owl:Class .;+
+P05;:startsWith owl:inverseOf :endsWith .;+
+P06;khannotation:Topic rdfs:subClassOf p-plan:Plan .;+
+P07;:ActionTool a owl:Class . khmanufacturing:Action rdfs:subClassOf :ActionTool . khmanufacturing:Tool rdfs:subClassOf :ActionTool .;-
+P11;: a owl:Ontology . : rdfs:comment "Pitfall P11: Missing disjointness" .;-
+P12;-:appliedToComponent rdfs:domain p-plan:Plan .;-
+P19;+:appliedToComponent rdfs:domain p-plan:Step .;+
+P20;+dc:title a owl:Class .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:subClassOf khannotation:Topic . p-plan:Plan rdfs:subClassOf :Miscellaneous .;+
+P22;:badNamingConvention a owl:Class .;+
+P24;:Plan owl:equivalentClass _:b0 . _:b0 a owl:Class . _:b0 owl:unionOf ( :Plan :Action ) .;+
+P25;:nextStep owl:inverseOf :nextStep .;+
+P26;:nextStep a owl:SymmetricProperty . :previousStep a owl:ObjectProperty . :previousStep owl:inverseOf :nextStep .;+
+P27;:startsWith owl:equivalentProperty :endsWith .;-
+P28;:appliedToComponent a owl:SymmetricProperty .;+
+P29;:appliedToComponent a owl:TransitiveProperty .;+
+P31;khmanufacturing:Action owl:equivalentClass khmanufacturing:Tool .;+
+P34;:UntypedClass rdfs:subClassOf khannotation:Topic .;+

@@ -1,0 +1,13 @@
+:UnconnectedItem a owl:Class ., :UnconnectedTask a owl:Class .
+:RandomMiscellany a owl:Class .
+:MiscellaneousReference a owl:Class .
+:ConceptualMix a owl:Class ; rdfs:subClassOf :ChemicalObject, :Idea .
+:IsOfEntity inverseOf :IsOfEntityInverse .
+:RandomObject hasTask a owl:ObjectProperty .
+:MissingResource hasRole a owl:ObjectProperty .
+:ConfusingTask hasTask a owl:ObjectProperty ; rdfs:domain :Role .,:ConfusingTask hasTask a owl:ObjectProperty ; rdfs:domain :Entity .
+:AsymmetricThing hasPart a owl:ObjectProperty ; owl:inverseOf :hasPart .
+:NonTransitiveRelation hasLocation a owl:ObjectProperty ; owl:TransitiveProperty .
+:WrongInverseA a owl:ObjectProperty ; owl:inverseOf :WrongInverseB .,:WrongInverseB rdfs:domain :Entity .,:WrongInverseA rdfs:range :Entity .
+:PequivQ a owl:ObjectProperty ; owl:equivalentProperty :PequivQInverse .,:PequivQInverse rdfs:range :Entity .,:PequivQ hasDomain :Role .
+:ClassA a owl:Class ; owl:equivalentClass :ClassB .,:ClassB a owl:Class .

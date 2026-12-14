@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;miao:Depression a owl:Class . miao:Depression rdfs:subClassOf miao:MentalIllness . miao:Melancholia a owl:Class . miao:Melancholia rdfs:subClassOf miao:MentalIllness .;-
+P03;miao:is a owl:ObjectProperty . miao:AutomaticMentalIllnessesDetection miao:is miao:MentalIllnessesDetection .;+
+P05;miao:hasInputData owl:inverseOf miao:usedMentalIllnessesSchema .;-
+P06;miao:MentalIllnessesDetection rdfs:subClassOf miao:MentalIllnessesSet . miao:MentalIllnessesSet rdfs:subClassOf miao:MentalIllnessesDetection .;-
+P07;miao:DetectionAndSchema a owl:Class . miao:DetectionAndSchema rdfs:subClassOf miao:MentalIllnessesDetection . miao:DetectionAndSchema rdfs:subClassOf miao:MentalIllnessesSchema .;-
+P10;-miao:hasMentalIllness rdfs:domain miao:MentalIllnessesSet .;+
+P12;-miao:hasMentalIllness rdfs:range miao:MentalIllness .;+
+P20;miao:MentalIllness dcterms:creator "John Doe" .;-
+P21;miao:MiscellaneousMentalIllness a owl:Class . miao:MiscellaneousMentalIllness rdfs:subClassOf miao:MentalIllness . miao:MiscellaneousMentalIllness rdfs:comment "Miscellaneous mental illnesses" .;-
+P22;miao:mental_illness_detection a owl:Class . miao:mental_illness_detection rdfs:subClassOf miao:MentalIllnessesDetection .;+
+P24;miao:hasSubIllness a owl:ObjectProperty . miao:hasSubIllness rdfs:domain miao:MentalIllness . miao:hasSubIllness rdfs:range miao:MentalIllness . miao:ComplexMentalIllness a owl:Class . miao:ComplexMentalIllnessRestriction a owl:Restriction . miao:ComplexMentalIllnessRestriction owl:onProperty miao:hasSubIllness . miao:ComplexMentalIllnessRestriction owl:someValuesFrom miao:ComplexMentalIllness . miao:ComplexMentalIllness rdfs:subClassOf miao:ComplexMentalIllnessRestriction .;-
+P25;miao:hasMentalIllness owl:inverseOf miao:hasMentalIllness .;-
+P26;miao:isRelatedTo a owl:SymmetricProperty . miao:isRelatedTo owl:inverseOf miao:isConnectedTo . miao:isConnectedTo a owl:ObjectProperty .;-
+P27;miao:hasInputData owl:equivalentProperty miao:usedMentalIllnessesSchema .;-
+P28;miao:hasMentalIllness a owl:SymmetricProperty .;-
+P29;miao:hasInputData a owl:TransitiveProperty .;-
+P31;miao:MentalIllnessesDetection owl:equivalentClass miao:MentalIllnessesSchema .;-
+P34;-miao:MentalIllnessCategory a owl:Class .;-

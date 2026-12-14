@@ -1,0 +1,18 @@
+:Procedure a owl:Class ., :Procedure owl:equivalentClass :Plan .
+:is a owl:ObjectProperty ., :Plan :is :Topic .
+:UnconnectedClass a owl:Class .
+:startsWith owl:inverseOf :endsWith .
+<https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> rdfs:subClassOf <http://purl.org/net/p-plan#Plan> .
+:ActionTool a owl:Class ., <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Action> rdfs:subClassOf :ActionTool ., <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Tool> rdfs:subClassOf :ActionTool .
+:appliedToComponent rdfs:domain <http://purl.org/net/p-plan#Step> .
+dc:title a owl:Class .
+:Miscellaneous a owl:Class ., :Miscellaneous rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> ., <http://purl.org/net/p-plan#Plan> rdfs:subClassOf :Miscellaneous .
+:badNamingConvention a owl:Class .
+:Plan owl:equivalentClass _:b0 ., _:b0 a owl:Class ., _:b0 owl:unionOf ( :Plan :Action ) .
+:nextStep owl:inverseOf :nextStep .
+:nextStep a owl:SymmetricProperty ., :previousStep a owl:ObjectProperty ., :previousStep owl:inverseOf :nextStep .
+:startsWith owl:equivalentProperty :endsWith .
+:appliedToComponent a owl:SymmetricProperty .
+:appliedToComponent a owl:TransitiveProperty .
+<https://knowledge.c-innovationhub.com/k-hub/manufacturing#Action> owl:equivalentClass <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Tool> .
+:UntypedClass rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> .

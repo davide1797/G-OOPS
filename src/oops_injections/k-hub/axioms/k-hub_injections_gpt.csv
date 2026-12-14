@@ -1,0 +1,20 @@
+:Fastener a owl:Class ; rdfs:label 'Fastener' . , :Bolt a owl:Class ; rdfs:label 'Fastener' .
+:is a owl:ObjectProperty ; rdfs:label 'is' . ,  :MyPlan a :Plan . ,  :MyComponent a :Component . ,  :MyPlan :is :MyComponent .
+:UnconnectedClass a owl:Class .
+:appliesTo a owl:ObjectProperty ; rdfs:label 'applies to' . ,  :appliesTo owl:inverseOf :appliedToComponent .
+:CycleA a owl:Class ; rdfs:subClassOf :CycleB . ,  :CycleB a owl:Class ; rdfs:subClassOf :CycleA .
+:MixedAction a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Action> , <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> .
+:EnginePart a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> . ,  :EngineControl a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> .
+:hasUnspecifiedDomain a owl:ObjectProperty ; rdfs:label 'has unspecified domain' .
+:multiDomain a owl:ObjectProperty ; rdfs:domain <http://purl.org/net/p-plan#Plan> ; rdfs:domain <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> . ,  :multiRange a owl:ObjectProperty ; rdfs:range <http://purl.org/net/p-plan#Step> ; rdfs:range <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Tool> .
+dc:title a owl:ObjectProperty .
+:Miscellaneous a owl:Class .
+:is_decomposed_as_plan a owl:ObjectProperty .
+:RecursiveClass a owl:Class ; rdfs:subClassOf :RecursiveClass .
+:inverseSelf a owl:ObjectProperty ; owl:inverseOf :inverseSelf .
+:symmetricProp a owl:ObjectProperty ; a owl:SymmetricProperty ; owl:inverseOf :symmetricProp .
+:isDecomposedAsPlan owl:equivalentProperty :appliesTo .
+:hasUnnecessarySymmetric a owl:ObjectProperty ; a owl:SymmetricProperty .
+:appliesTo a owl:TransitiveProperty .
+<https://knowledge.c-innovationhub.com/k-hub/manufacturing#Action> owl:equivalentClass <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> .
+:Untyped a :SomeThing .

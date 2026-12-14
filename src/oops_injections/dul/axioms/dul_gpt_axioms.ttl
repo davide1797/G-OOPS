@@ -1,0 +1,16 @@
+:Car a owl:Class . , :Automobile a owl:Class .
+:John a owl:NamedIndividual . , :Mary a owl:NamedIndividual . , :John :is :Mary .
+:UnconnectedClass a owl:Class .
+:hasParent a owl:ObjectProperty . , :hasChild a owl:ObjectProperty . , :hasParent owl:inverseOf :hasChild .
+:CycleA a owl:Class . , :CycleB a owl:Class . , :CycleC a owl:Class . , :CycleA rdfs:subClassOf :CycleB . , :CycleB rdfs:subClassOf :CycleC . , :CycleC rdfs:subClassOf :CycleA .
+:Fruit a owl:Class . , :Animal a owl:Class . , :FruitAnimal a owl:Class . , :FruitAnimal rdfs:subClassOf :Fruit . , :FruitAnimal rdfs:subClassOf :Animal .
+:hasColor a owl:ObjectProperty .
+:Person a owl:Class . , :hasFriend a owl:ObjectProperty . , :hasFriend rdfs:domain :Person .
+:Place a owl:Class . , :connectedTo a owl:ObjectProperty . , :connectedTo rdfs:domain :Person . , :connectedTo rdfs:domain :Place .
+:Misc a owl:Class .
+:car_model a owl:Class . , :CarModel a owl:Class .
+:hasSibling a owl:ObjectProperty . , :hasBrother a owl:ObjectProperty . , :hasSibling owl:equivalentProperty :hasBrother .
+:knows a owl:SymmetricProperty .
+:hasDescendant a owl:TransitiveProperty .
+:Human a owl:Class . , :Animal a owl:Class . , :Human owl:equivalentClass :Animal .
+:UntypedClass a owl:Class .

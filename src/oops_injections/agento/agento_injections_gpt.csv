@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:GoalSynonym a owl:Class . :GoalSynonym owl:equivalentClass :Goal .;+
+P03;:is a owl:ObjectProperty . :Agent :is :LLMAgent .;+
+P05;:requiresCapability owl:inverseOf :hasCapability .;+
+P06;:Capability rdfs:subClassOf :Tool .;-
+P07;:AgentConcept a owl:Class . :AgentConcept rdfs:subClassOf :LLMAgent . :AgentConcept rdfs:subClassOf :HumanAgent .;-
+P12;:hasColor a owl:ObjectProperty .;-
+P19;:hasCapability rdfs:domain :LLMAgent .;+
+P20;:Goal dc:description :SomeDescriptionResource .;-
+P21;:Misc a owl:Class .;+
+P22;:has_capability a owl:ObjectProperty .;+
+P24;:WorkflowPattern rdfs:subClassOf :WorkflowPattern .;+
+P25;:nextStep owl:inverseOf :nextStep .;+
+P26;:interactsWith owl:inverseOf :hasCapability .;+
+P27;:hasCapability owl:equivalentProperty :requiresCapability .;+
+P28;:hasCapability owl:symmetricProperty :hasCapability .;+
+P29;:requiresResource owl:transitiveProperty :requiresResource .;+
+P31;:Agent owl:equivalentClass :LLMAgent .;-
+P34;:UntypedThing rdfs:label "Untyped Thing" .;-

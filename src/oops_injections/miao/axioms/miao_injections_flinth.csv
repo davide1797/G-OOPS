@@ -1,0 +1,18 @@
+<https://w3id.org/miao#MentalIllness> owl:equivalentClass <https://w3id.org/miao#MentalIllnessesSet>
+<https://w3id.org/miao#is> a owl:ObjectProperty
+<https://w3id.org/miao#hasMentalIllness> owl:inverseOf <https://w3id.org/miao#MentalIllnessesDetection>
+<https://w3id.org/miao#MentalIllness> rdfs:subClassOf <https://w3id.org/miao#MentalIllnessesSet>, + <https://w3id.org/miao#MentalIllnessesSet> rdfs:subClassOf <https://w3id.org/miao#MentalIllness>"
+<https://w3id.org/miao#MentalIllness> owl:equivalentClass <https://w3id.org/miao#MentalIllnessesDetection>
+<https://w3id.org/miao#hasMentalIllnessRelatedTo> a owl:ObjectProperty
+<https://w3id.org/miao#hasMentalIllnessRelatedTo> a owl:ObjectProperty
+<https://w3id.org/miao#> dcterms:creator 'InvalidCreator'
+<https://w3id.org/miao#Miscellaneous> a owl:Class
+<https://w3id.org/miao#mentalIllness> a owl:Class
+<https://w3id.org/miao#MentalIllness> rdfs:subClassOf <https://w3id.org/miao#MentalIllness>
+<https://w3id.org/miao#hasMentalIllness> owl:inverseOf <https://w3id.org/miao#hasMentalIllness>
+<https://w3id.org/miao#hasMentalIllness> a owl:SymmetricProperty
+<https://w3id.org/miao#hasMentalIllness> owl:equivalentProperty <https://w3id.org/miao#hasMentalIllnessScore>
+<https://w3id.org/miao#hasMentalIllness> a owl:SymmetricProperty
+<https://w3id.org/miao#hasMentalIllness> a owl:TransitiveProperty
+<https://w3id.org/miao#MentalIllness> owl:equivalentClass <https://w3id.org/miao#MentalIllnessesDetection>
+<https://w3id.org/miao#SomeConcept> rdfs:subClassOf <https://w3id.org/miao#MentalIllness>

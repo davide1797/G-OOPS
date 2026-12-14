@@ -1,0 +1,21 @@
+<http://example.com/Random_Junk_Entity> a resourceODP:Resource ; resourceODP:description "This entity has no purpose in the ontology." .
+:UnspecifiedGroup a owl:Class .
+<http://example.com/Placeholder_Device> a :ceon:UnspecifiedGroup .
+:isSelfRelatedTo a owl:ObjectProperty ;owl:inverseOf :ceon:isSelfRelatedTo .
+:hasRelationship a owl:ObjectProperty ;owl:inverseOf :ceon:hasRelationshipInverse .
+:isResponsibleFor a owl:ObjectProperty ;owl:SymmetricProperty .
+:isAComponentOf a owl:ObjectProperty ;owl:TransitiveProperty .
+:isParentOf a owl:ObjectProperty ;owl:inverseOf :ceon:isChildOfInverse .:ceon:hasPredecessor a owl:ObjectProperty ;owl:inverseOf :ceon:hasSuccessor .
+:isCostRelatedTo a owl:ObjectProperty .:ceon:hasFinancialValue a owl:ObjectProperty .:ceon:isCostRelatedTo owl:equivalentProperty :ceon:hasFinancialValue .
+:EconomicActor a owl:Class .:ceon:BusinessEntity a owl:Class .<http://example.com/Synonym_1> a :ceon:EconomicActor .<http://example.com/Synonym_1> a :ceon:BusinessEntity .
+:ceon:ResourceAndAgent a owl:Class .<http://example.com/OutsoleManufacturer123> a :ceon:ResourceAndAgent . <http://example.com/tile_in_B1S3R2> a :ceon:ResourceAndAgent .
+:isOfType a owl:ObjectProperty .<http://example.com/C002_batch> :ceon:isOfType :ceon:Product .
+:ceon:hasUnrestrictedCondition a owl:ObjectProperty .
+:isRelatedToConceptA a owl:ObjectProperty .:ceon:isRelatedToConceptB a owl:ObjectProperty .
+:hasArbitraryProperty a owl:ObjectProperty .
+:isRelatedToResource a owl:ObjectProperty . :ceon:isInputOf a owl:ObjectProperty . <http://example.com/dismantle_24_XXX_projectName_1> :ceon:isInputOf <http://example.com/C002_batch> .
+<http://example.com/Random_Junk_Entity> dcterms:description "This entity has no purpose in the ontology." .
+:EconomicRole a owl:Class .:ceon:ProductionRole a owl:Class .<http://example.com/Buyer_Role> a :ceon:EconomicRole .<http://example.com/Buyer_Role> a :ceon:ProductionRole .
+<http://example.com/BadNaming_id_456> a actorODP:Actor .
+:ceon:CycleA a owl:Class . :ceon:CycleB a owl:Class . :ceon:CycleA rdfs:subClassOf :ceon:CycleB . :ceon:CycleB rdfs:subClassOf :ceon:CycleA .
+:GhostProperty a owl:ObjectProperty .

@@ -1,0 +1,33 @@
+:LLMAgentAlternative a owl:Class ; rdfs:subClassOf :LLMAgent .
+:LLMAgentEquivalent a owl:Class ; owl:equivalentClass :LLMAgent .
+:specificAgent a :LLMAgent ; rdfs:subClassOf :Tool .
+:usesProperty a owl:ObjectProperty ; rdfs:label "uses" ; rdfs:domain :Tool ; rdfs:range :LLMAgent .
+:isUsedBy a owl:ObjectProperty ; rdfs:label "is used by" ; rdfs:domain :LLMAgent ; rdfs:range :Tool .
+:CyclicA a owl:Class ; rdfs:subClassOf :CyclicB .
+:CyclicB a owl:Class ; rdfs:subClassOf :CyclicA .
+:MixedAgentToolClass a owl:Class ; rdfs:label "Mixed Class" ; rdfs:subClassOf [ a owl:Class ; owl:unionOf ( :LLMAgent :Environment ) ] .
+:missingDomainProperty a owl:ObjectProperty ; rdfs:label "missing domain prop" .
+:missingRangeProperty a owl:ObjectProperty ; rdfs:label "missing range prop" ; rdfs:domain :LLMAgent .
+:multipleDomainProp a owl:ObjectProperty ; rdfs:label "multi domain" ; rdfs:domain [ a owl:Class ] ; rdfs:range xsd:string .
+:conflictingRangeProp a owl:ObjectProperty ; rdfs:label "conflict range" ; rdfs:domain :LLMAgent ; rdfs:range xsd:integer ; rdfs:subPropertyOf :missingDomainProperty .
+:misusedAnnot a owl:DatatypeProperty ; rdfs:label "annotation misuse" ; rdfs:range xsd:string .
+# manca il soggetto: <soggetto> dc:title "This should not be used as regular property"@en .
+:AncientClass a owl:Class ; rdfs:label "Miscellaneous Class" ; rdfs:comment "Contains everything" ; rdfs:subClassOf [ a owl:Class ; owl:oneOf ( :LLMAgent :Tool :Task :Environment ) ] .
+:capslockClass1 a owl:Class ; rdfs:label "CapsLock First" .
+:lowercase_class a owl:Class ; rdfs:label "Lower case class" .
+:MixedCaseClass123 a owl:Class ; rdfs:label "Mixed Case 123" .
+:recursiveProperty a owl:ObjectProperty ; rdfs:label "recursive" ; rdfs:domain :LLMAgent ; rdfs:range [ a owl:Class ; rdfs:subClassOf :AncientClass ] .
+:selfInverseProp a owl:ObjectProperty ; rdfs:label "self inverse" ; rdfs:domain :LLMAgent ; rdfs:range :Tool ; owl:inverseOf :selfInverseProp .
+:symmetricProp a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:label "symmetric prop" ; rdfs:domain :LLMAgent ; rdfs:range :LLMAgent ; owl:inverseOf :otherSymmetricProp .
+:wrongEquivalent1 a owl:ObjectProperty ; rdfs:label "wrong eq 1" ; rdfs:domain :LLMAgent ; rdfs:range :Tool .
+:wrongEquivalent2 a owl:ObjectProperty ; rdfs:label "wrong eq 2" ; rdfs:domain :Task ; rdfs:range :LLMAgent ; owl:equivalentProperty :wrongEquivalent1 .
+:asymmetricProp a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:label "asymmetric prop" ; rdfs:domain :LLMAgent ; rdfs:range :Task .
+:nonTransitiveProp a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:label "non transitive prop" ; rdfs:domain :LLMAgent ; rdfs:range :LLMAgent .
+:wrongEquivalentClass1 a owl:Class ; rdfs:label "wrong eq class 1" ; rdfs:subClassOf :LLMAgent .
+:wrongEquivalentClass2 a owl:Class ; rdfs:label "wrong eq class 2" ; rdfs:subClassOf :Tool ; owl:equivalentClass :wrongEquivalentClass1 .
+:UntypedClass a owl:Class ; rdfs:label "Untyped Class" ; rdfs:comment "This has no proper type or annotation" .
+:LLMAgent a owl:Class ; rdfs:subClassOf :Tool .
+:ConceptMerged a owl:Class ; rdfs:label "Merged Concept" ; rdfs:comment "Contains Goal, Task, and Capability merged" ; rdfs:subClassOf [ a owl:Class ; owl:unionOf ( :Goal :Task :Capability ) ] .
+:missingBothProperty a owl:ObjectProperty ; rdfs:label "missing both" .
+:multiRangeProp a owl:ObjectProperty ; rdfs:label "multiple range" ; rdfs:domain [ a owl:Class ] ; rdfs:range xsd:string ; rdfs:subPropertyOf :missingDomainProperty .
+:recursiveClass a owl:Class ; rdfs:label "Recursive" ; rdfs:subClassOf :UntypedClass .

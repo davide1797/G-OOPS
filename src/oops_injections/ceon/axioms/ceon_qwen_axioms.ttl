@@ -1,0 +1,23 @@
+<http://w3id.org/CEON/ontology/full/synonymClass> a owl:Class ; rdfs:label "Manufacturer" .
+<http://w3id.org/CEON/ontology/full/is> a owl:ObjectProperty . <http://example.com/A> <http://w3id.org/CEON/ontology/full/is> <http://example.com/B> .
+<http://w3id.org/CEON/ontology/full/UnconnClass> a owl:Class .
+<http://w3id.org/CEON/ontology/full/propA> owl:inverseOf <http://w3id.org/CEON/ontology/full/propB> .
+<http://w3id.org/CEON/ontology/full/cycleA> rdfs:subClassOf <http://w3id.org/CEON/ontology/full/cycleB> . <http://w3id.org/CEON/ontology/full/cycleB> rdfs:subClassOf <http://w3id.org/CEON/ontology/full/cycleA> .
+<http://w3id.org/CEON/ontology/full/class1> owl:equivalentClass <http://w3id.org/CEON/ontology/full/class2> .
+<http://w3id.org/CEON/ontology/full/NoLabelClass> a owl:Class .
+<http://w3id.org/CEON/ontology/full/missingDomainProp> a owl:ObjectProperty . <http://example.com/A> <http://w3id.org/CEON/ontology/full/missingDomainProp> <http://example.com/B> .
+<http://w3id.org/CEON/ontology/full/subClassA> rdfs:subClassOf <http://w3id.org/CEON/ontology/full/ParentClass> . <http://w3id.org/CEON/ontology/full/subClassB> rdfs:subClassOf <http://w3id.org/CEON/ontology/full/ParentClass> .
+<http://w3id.org/CEON/ontology/full/noRangeProp> a owl:ObjectProperty ; owl:domain <http://www.w3.org/2002/07/owl#Thing> . <http://example.com/A> <http://w3id.org/CEON/ontology/full/noRangeProp> <http://example.com/B> .
+<http://w3id.org/CEON/ontology/full/eqProp1> a owl:DatatypeProperty ; owl:domain xsd:string . <http://w3id.org/CEON/ontology/full/eqProp2> a owl:ObjectProperty ; owl:range <http://www.w3.org/2002/07/owl#Thing> .
+<http://w3id.org/CEON/ontology/full/multiDomainProp> owl:domain <http://example.com/A> ; owl:domain <http://example.com/B> .
+<http://w3id.org/CEON/ontology/full/myAnno> owl:AnnotationProperty . <http://example.com/A> <http://w3id.org/CEON/ontology/full/myAnno> <http://example.com/B> .
+<http://w3id.org/CEON/ontology/full/misclass> a owl:Class ; rdfs:label "Anything" .
+<http://w3id.org/CEON/ontology/full/classCapitalized> a owl:Class ; rdfs:label "Participant" . <http://example.com/A> a <http://w3id.org/CEON/ontology/full/classCapitalized> .
+<http://w3id.org/CEON/ontology/full/recursive> rdfs:subClassOf <http://w3id.org/CEON/ontology/full/recursive> .
+<http://w3id.org/CEON/ontology/full/selfInvProp> owl:inverseOf <http://w3id.org/CEON/ontology/full/selfInvProp> .
+<http://w3id.org/CEON/ontology/full/symProp> owl:symmetric ; owl:inverseOf <http://w3id.org/CEON/ontology/full/symProp> .
+<http://w3id.org/CEON/ontology/full/wrongEqProp1> owl:equivalentProperty <http://w3id.org/CEON/ontology/full/wrongEqProp2> .
+<http://w3id.org/CEON/ontology/full/asymProp> owl:symmetric .
+<http://w3id.org/CEON/ontology/full/detProp> owl:transitive .
+<http://w3id.org/CEON/ontology/full/wrongEqClass1> owl:equivalentClass <http://w3id.org/CEON/ontology/full/wrongEqClass2> .
+<http://example.com/A> .

@@ -1,0 +1,22 @@
+<http://example.com/TileSynonym> a owl:Class .
+actor:manufacturer :is <http://example.com/LacesManufacturer123> .
+<http://example.com/UnconnectedThing> a owl:Class .
+quantity:hasPrice owl:inverseOf quantity:hasCost .
+actor:ManufacturingResource rdfs:subClassOf actor:OwningResource ., actor:OwningResource rdfs:subClassOf actor:ManufacturingResource .
+actor:ManufacturingResource rdfs:subClassOf actor:OwningResource .
+quantity:hasPrice a owl:ObjectProperty .
+actor:BuyingResource owl:disjointWith actor:SellingResource .
+quantity:hasPrice owl:domain actor:BuyingResource .
+quantity:hasPrice owl:equivalentProperty quantity:hasCost .
+quantity:hasPrice owl:domain actor:BuyingResource ., quantity:hasPrice owl:domain actor:SellingResource .
+<http://example.com/Floortile_1234> rdfs:label 123 .
+<http://example.com/MiscellaneousThing> a owl:Class .
+<http://example.com/someThing> a owl:Class .
+actorODP:participatingResource rdfs:subPropertyOf actorODP:participatingResource .
+quantity:hasPrice owl:inverseOf quantity:hasPrice .
+quantity:hasPrice owl:symmetric true .
+quantity:hasPrice owl:equivalentProperty quantity:hasCost .
+quantity:hasPrice owl:symmetric true .
+quantity:hasPrice owl:transitive true .
+actor:BuyingResource owl:equivalentClass actor:SellingResource .
+<http://example.com/SomeClass> rdfs:subClassOf owl:Thing .

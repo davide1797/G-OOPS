@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correction
+P02;:Fastener a owl:Class . :Fastener rdfs:label 'Fastener' . :Bolt a owl:Class . :Bolt rdfs:label 'Fastener' .;+
+P03;:is a owl:ObjectProperty . :is rdfs:label 'is' . :MyPlan a :Plan . :MyComponent a :Component . :MyPlan :is :MyComponent .;-
+P04;:UnconnectedClass a owl:Class .;+
+P05;:appliesTo a owl:ObjectProperty . :appliesTo rdfs:label 'applies to' . :appliesTo owl:inverseOf :appliedToComponent .;-
+P06;:CycleA a owl:Class . :CycleA rdfs:subClassOf :CycleB . :CycleB a owl:Class . :CycleB rdfs:subClassOf :CycleA .;+
+P07;:MixedAction a owl:Class . :MixedAction rdfs:subClassOf khmanufacturing:Action . :MixedAction rdfs:subClassOf khmanufacturing:Component .;-
+P11;:EnginePart a owl:Class . :EnginePart rdfs:subClassOf khmanufacturing:Component . :EngineControl a owl:Class . :EngineControl rdfs:subClassOf khmanufacturing:Component .;+
+P12;:hasUnspecifiedDomain a owl:ObjectProperty . :hasUnspecifiedDomain rdfs:label 'has unspecified domain' .;-
+P19;:multiDomain a owl:ObjectProperty . :multiDomain rdfs:domain p-plan:Plan . :multiDomain rdfs:domain khmanufacturing:Component . :multiRange a owl:ObjectProperty . :multiRange rdfs:range p-plan:Step . :multiRange rdfs:range khmanufacturing:Tool .;+
+P20;dc:title a owl:ObjectProperty .;-
+P21;:Miscellaneous a owl:Class .;+
+P22;:is_decomposed_as_plan a owl:ObjectProperty .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass rdfs:subClassOf :RecursiveClass .;+
+P25;:inverseSelf a owl:ObjectProperty . :inverseSelf owl:inverseOf :inverseSelf .;+
+P26;:symmetricProp a owl:ObjectProperty . :symmetricProp a owl:SymmetricProperty . :symmetricProp owl:inverseOf :symmetricProp .;+
+P27;:isDecomposedAsPlan owl:equivalentProperty :appliesTo .;-
+P28;:hasUnnecessarySymmetric a owl:ObjectProperty . :hasUnnecessarySymmetric a owl:SymmetricProperty .;-
+P29;:appliesTo a owl:TransitiveProperty .;-
+P31;khmanufacturing:Action owl:equivalentClass khmanufacturing:Component .;+
+P34;:Untyped a :SomeThing .;+

@@ -1,0 +1,18 @@
+﻿Pitfall;Axioms;Correct
+P02;rdfs:seeAlso ido:Effect .;rdfs:seeAlso ido:Cause .;-
+P03;rdfs:is a owl:ObjectProperty . ido:Effect rdfs:domain :Cause .;+
+P05;:factor owl:inverseOf :model .;+
+P06;ido:Factor rdfs:subClassOf oa:SpecificResource . oa:SpecificResource rdfs:subClassOf ido:Factor .;+
+P07;ido:Effect rdfs:subClassOf oa:Annotation .;-
+P19;ma:locator rdfs:domain prov:Entity . ma:locator rdfs:range xsd:string .;+
+P20;ido:Effect opla-sd:entityPositionX 1 . ido:Effect foaf:name "Test Entity"@en .;-
+P21;ido:Miscellaneous a owl:Class . ido:Miscellaneous rdfs:comment "A catch-all concept for everything"@en .;+
+P22;oa:annotation a owl:ObjectProperty .;-
+P24;ido:CauseEffect rdfs:subClassOf ido:CauseEffect .;-
+P25;oa:hasTarget owl:inverseOf oa:hasTarget .;+
+P26;oa:highlighting rdfs:symmetric . oa:highlighting owl:inverseOf oa:highlighting .;+
+P27;:caused owl:equivalentProperty :effect .;+
+P28;oa:hasSource rdfs:domain oa:Annotation . oa:hasSource rdfs:range oa:ResourceSelection . oa:hasSource owl:inverseOf oa:hasSelector .;-
+P29;prov:influencedBy owl:transitive . prov:influencedBy rdfs:subPropertyOf prov:wasInfluencedBy .;-
+P31;ido:RootCause rdfs:equivalentClass ido:Problem .;-
+P34;ido:UndefinedEntity a owl:Class . ido:UndefinedEntity rdfs:comment "No type or superclass defined"@en .;-

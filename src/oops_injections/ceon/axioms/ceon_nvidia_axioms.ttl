@@ -1,0 +1,22 @@
+:Tile rdfs:subClassOf product:Product .,:FloorTile a owl:Class .,:FloorTile rdfs:subClassOf product:Product .
+<http://example.com/Floortile_1234> :is product:Product .
+:UnconnectedClass a owl:Class .
+actorODP:participatingActor owl:inverseOf actorODP:participatingResource .
+:ClassA a owl:Class .,:ClassA rdfs:subClassOf :ClassB .,:ClassB a owl:Class .,:ClassB rdfs:subClassOf :ClassA .
+:ActorAndProduct a owl:Class .,:ActorAndProduct rdfs:subClassOf actorODP:Actor .,:ActorAndProduct rdfs:subClassOf product:Product .
+:hasSomething a owl:ObjectProperty .
+:RecyclableProduct a owl:Class .,:RecyclableProduct rdfs:subClassOf product:Product .,:NonRecyclableProduct a owl:Class .,:NonRecyclableProduct rdfs:subClassOf product:Product .
+:relatedTo a owl:ObjectProperty .
+:supplies a owl:ObjectProperty .,:provides a owl:ObjectProperty .
+:hasActor a owl:ObjectProperty .,:hasActor rdfs:domain actorODP:Actor .,:hasActor rdfs:domain product:Product .
+<http://example.com/Floortile_1234> dcterms:creator "Huanyu Li" .
+:Miscellaneous a owl:Class .
+:floorTileProduct a owl:Class .
+:hasPart a owl:ObjectProperty .,:RecursiveClass a owl:Class .,:RecursiveClass owl:equivalentClass [ a owl:Restriction ; owl:onProperty :hasPart ; owl:someValuesFrom :RecursiveClass ] .
+:symProp a owl:ObjectProperty .,:symProp owl:inverseOf :symProp .
+:connectedTo a owl:ObjectProperty .,:connectedTo a owl:SymmetricProperty .,:connectedTo owl:inverseOf :connectedTo .
+actorODP:participatingActor owl:equivalentProperty actorODP:participatingResource .
+actorODP:participatingActor a owl:SymmetricProperty .
+actorODP:participatingActor a owl:TransitiveProperty .
+actorODP:Actor owl:equivalentClass product:Product .
+:SomeClass rdfs:subClassOf product:Product .

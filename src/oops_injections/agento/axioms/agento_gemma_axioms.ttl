@@ -1,0 +1,22 @@
+:AgentCrew a owl:Class ; rdfs:label "Agent Crew" ; rdfs:comment "Alternative name for a Team." .
+:isKind a owl:ObjectProperty ; rdfs:label "is a kind of" ; rdfs:comment "Indicates a type relationship, used instead of subClassOf." .
+:goalHasAgentRelation a owl:ObjectProperty ; rdfs:label "goal has agent relation" ; rdfs:comment "Inverse relation of hasAgentGoal, but used incorrectly." ; rdfs:domain :Goal ; rdfs:range :Config .
+:SuperLLMAgent a owl:Class .
+:LLMAgent rdfs:subClassOf :SuperLLMAgent .
+:ConfigTask a owl:Class ; rdfs:label "ConfigTask" ; rdfs:comment "A combination of a configuration and a task, merging disparate concepts." .
+:ConfigTask rdfs:subClassOf :Task .
+:misusedProp a owl:ObjectProperty ; rdfs:label "misused property" ; rdfs:comment "This property has no defined domain or range." .
+:Config rdfs:comment "Contains agent capabilities (Misleading annotation)." .
+:EphemeralEntity a owl:Class ; rdfs:label "Ephemeral Entity" ; rdfs:comment "A temporary conceptual node with no clear role in the overall system modeling." .
+:MiXedCaSeCoMpOnEnT a owl:Class .
+:selfInverseProp a owl:ObjectProperty ; rdfs:label "self inverse property" ; rdfs:comment "The property is defined as its own inverse." .
+:selfInverseProp owl:inverseOf :selfInverseProp .
+:isRelatedSymmetrically a owl:ObjectProperty ; rdfs:label "is related symmetrically" ; rdfs:comment "A symmetric relationship that should not have an explicit inverse defined." .
+:inverseIsRelated a owl:ObjectProperty ; rdfs:label "inverse is related" ; rdfs:comment "This is the inverse of isRelatedSymmetrically, creating redundancy." .
+:isRelatedSymmetrically owl:inverseOf :inverseIsRelated .
+:agentToolUsage owl:equivalentProperty :agentResourceUsage .
+:isAssociatedTo a owl:ObjectProperty ; rdfs:label "is associated to" ; rdfs:comment "This relationship should be symmetric but lacks the necessary axioms." .
+:isPrecursorTo a owl:ObjectProperty ; rdfs:label "is precursor to (incorrectly transitive)" ; rdfs:comment "A sequential dependence relation defined as transitive, when it should not be." .
+:isPrecursorTo a owl:TransitiveProperty .
+:Task owl:equivalentClass :Objective .
+:EphemeralEntity a owl:Class ; rdfs:label "Ephemeral Entity" ; rdfs:comment "A temporary conceptual node with no clear role in the overall system modeling." .

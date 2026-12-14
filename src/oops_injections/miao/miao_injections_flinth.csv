@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;miao:MentalIllness owl:equivalentClass miao:MentalIllnessesSet .;+
+P03;miao:is a owl:ObjectProperty .;+
+P05;miao:hasMentalIllness owl:inverseOf miao:MentalIllnessesDetection .;+
+P06;miao:MentalIllness rdfs:subClassOf miao:MentalIllnessesSet . miao:MentalIllnessesSet rdfs:subClassOf miao:MentalIllness .;+
+P07;miao:MentalIllness owl:equivalentClass miao:MentalIllnessesDetection .;-
+P10;miao:hasMentalIllnessRelatedTo a owl:ObjectProperty .;-
+P12;miao:hasMentalIllnessRelatedTo a owl:ObjectProperty .;-
+P20;miao# dcterms:creator 'InvalidCreator' .;-
+P21;miao:Miscellaneous a owl:Class .;+
+P22;miao:mentalIllness a owl:Class .;+
+P24;miao:MentalIllness rdfs:subClassOf miao:MentalIllness .;+
+P25;miao:hasMentalIllness owl:inverseOf miao:hasMentalIllness .;+
+P26;miao:hasMentalIllness a owl:SymmetricProperty .;+
+P27;miao:hasMentalIllness owl:equivalentProperty miao:hasMentalIllnessScore .;-
+P28;miao:hasMentalIllness a owl:SymmetricProperty .;-
+P29;miao:hasMentalIllness a owl:TransitiveProperty .;-
+P31;miao:MentalIllness owl:equivalentClass miao:MentalIllnessesDetection .;-
+P34;miao:SomeConcept rdfs:subClassOf miao:MentalIllness .;-

@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;ex:Car a owl:Class . ex:Automobile a owl:Class .;-
+P03;ex:is a owl:ObjectProperty . ex:John a owl:NamedIndividual . ex:Mary a owl:NamedIndividual . ex:John ex:is ex:Mary .;-
+P04;ex:UnconnectedClass a owl:Class .;+
+P05;ex:hasParent a owl:ObjectProperty . ex:hasChild a owl:ObjectProperty . ex:hasParent owl:inverseOf ex:hasChild .;-
+P06;ex:CycleA a owl:Class . ex:CycleB a owl:Class . ex:CycleC a owl:Class . ex:CycleA rdfs:subClassOf ex:CycleB . ex:CycleB rdfs:subClassOf ex:CycleC . ex:CycleC rdfs:subClassOf ex:CycleA .;+
+P07;ex:Fruit a owl:Class . ex:Animal a owl:Class . ex:FruitAnimal a owl:Class . ex:FruitAnimal rdfs:subClassOf ex:Fruit . ex:FruitAnimal rdfs:subClassOf ex:Animal .;-
+P10;ex:hasColor a owl:ObjectProperty .;+
+P12;ex:Person a owl:Class . ex:hasFriend a owl:ObjectProperty . ex:hasFriend rdfs:domain ex:Person .;-
+P19;ex:Place a owl:Class . ex:connectedTo a owl:ObjectProperty . ex:connectedTo rdfs:domain ex:Person . ex:connectedTo rdfs:domain ex:Place .;+
+P21;ex:Misc a owl:Class .;-
+P22;ex:car_model a owl:Class . ex:CarModel a owl:Class .;+
+P27;ex:hasSibling a owl:ObjectProperty . ex:hasBrother a owl:ObjectProperty . ex:hasSibling owl:equivalentProperty ex:hasBrother .;-
+P28;ex:knows a owl:SymmetricProperty .;-
+P29;ex:hasDescendant a owl:TransitiveProperty .;-
+P31;ex:Human a owl:Class . ex:Animal a owl:Class . ex:Human owl:equivalentClass ex:Animal .;-
+P34;ex:UntypedClass a owl:Class .;-

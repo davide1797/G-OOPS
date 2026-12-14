@@ -1,0 +1,19 @@
+﻿Pitfall;Axioms;Correct
+P02;:Crew a owl:Class . :Crew rdfs:label "Crew" . :Crew rdfs:comment "A coordinated group of agents organized to pursue a common objective or set of tasks (synonym: Team)" . :Crew rdfs:subClassOf :System .;+
+P03;:is a owl:ObjectProperty . :Team :is :System> .;+
+P05;:hasAgentMember owl:inverseOf :hasAgentGoal .;+
+P06;:ClassA a owl:Class . :ClassA rdfs:subClassOf :ClassB . :ClassB a owl:Class . :ClassB rdfs:subClassOf :ClassA .;+
+P07;:MergedConcept a owl:Class . :MergedConcept rdfs:subClassOf :Goal . :MergedConcept rdfs:subClassOf :Tool .;-
+P12;:missingDomainRange a owl:ObjectProperty .;-
+P19;:hasAgentMember rdfs:domain :LLMAgent .;+
+P20;:Team dc:title :Goal .;-
+P21;:Miscellaneous a owl:Class . :Miscellaneous rdfs:label "Miscellaneous" . :Config rdfs:subClassOf :Miscellaneous . :Prompt rdfs:subClassOf :Miscellaneous .;+
+P22;:workflow_pattern a owl:Class . :workflow_pattern rdfs:subClassOf :WorkflowPattern .;+
+P24;:RecursiveClass a owl:Class . :RecursiveClass owl:equivalentClass _:intersection1 . _:intersection1 a owl:Class . _:intersection1 owl:intersectionOf _:intersectionList1 . _:intersectionList1 rdf:first :RecursiveClass . _:intersectionList1 rdf:rest _:intersectionList2 . _:intersectionList2 rdf:first :Goal . _:intersectionList2 rdf:rest rdf:nil .;+
+P25;:selfInverse a owl:ObjectProperty . :selfInverse owl:inverseOf :selfInverse .;+
+P26;:interactsWith a owl:SymmetricProperty . :interactsWithInverse a owl:ObjectProperty . :interactsWithInverse owl:inverseOf :interactsWith .;+
+P27;:hasAgentMember owl:equivalentProperty :hasAgentGoal .;+
+P28;:hasAgentMember a owl:SymmetricProperty .;+
+P29;:hasAgentMember a owl:TransitiveProperty .;+
+P31;:Goal owl:equivalentClass :Objective .;+
+P34;:UntypedClass rdfs:subClassOf :Goal .;-

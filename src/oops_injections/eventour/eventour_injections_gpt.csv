@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;evt:BenchSynonym a owl:Class . evt:BenchSynonym rdfs:label "Bench"@en . evt:BenchSynonym rdfs:subClassOf evt:Bench .;+
+P03;evt:is a owl:ObjectProperty . evt:is rdfs:label "is"@en . evt:is rdfs:domain evt:Place . evt:is rdfs:range evt:Place . evt:Bench evt:is evt:StreetFurniture .;+
+P05;evt:hasCurationLabel owl:inverseOf evt:hasCurationLabel .;+
+P06;evt:StreetFurniture rdfs:subClassOf evt:Bench .;+
+P07;evt:MixedClass a owl:Class . evt:MixedClass rdfs:subClassOf evt:Facility . evt:MixedClass rdfs:subClassOf evt:TransportEntity .;-
+P11;evt:ClassA a owl:Class . evt:ClassA rdfs:label "ClassA"@en . evt:ClassB a owl:Class . evt:ClassB rdfs:label "ClassB"@en .;+
+P12;evt:hasSpecialFeature a owl:ObjectProperty . evt:hasSpecialFeature rdfs:label "has special feature"@en .;-
+P19;evt:hasFeature a owl:ObjectProperty . evt:hasFeature rdfs:label "has feature"@en . evt:hasFeature rdfs:domain evt:Place . evt:hasFeature rdfs:domain evt:Facility . evt:hasFeature rdfs:range evt:StreetFurniture . evt:hasFeature rdfs:range evt:PhysicalAsset .;+
+P20;evt:Bench dcterms:description evt:Bench .;-
+P21;evt:MiscellaneousThing a owl:Class . evt:MiscellaneousThing rdfs:label "Miscellaneous Thing"@en .;+
+P22;evt:bus_station a owl:Class . evt:bus_station rdfs:label "Bus Station"@en .;+
+P24;evt:RecursiveClass a owl:Class . evt:RecursiveClass rdfs:subClassOf evt:RecursiveClass .;+
+P25;evt:hasParent a owl:ObjectProperty . evt:hasParent rdfs:label "has parent"@en . evt:hasParent owl:inverseOf evt:hasParent .;+
+P26;evt:relatedTo a owl:ObjectProperty . evt:relatedTo rdfs:label "related to"@en . evt:relatedTo owl:inverseOf evt:relatedTo . evt:relatedTo a owl:SymmetricProperty .;+
+P27;evt:hasCurationLabel owl:equivalentProperty evt:hasEventourCategory .;-
+P28;evt:hasCurationLabel a owl:SymmetricProperty .;+
+P29;evt:hasParent a owl:TransitiveProperty .;-
+P31;evt:Bench owl:equivalentClass evt:StreetFurniture .;-
+P34;evt:UntypedClass rdfs:label "Untyped Class"@en .;-

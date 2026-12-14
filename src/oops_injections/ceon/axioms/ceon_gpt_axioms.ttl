@@ -1,0 +1,23 @@
+<http://example.com/LacesManufacturer123Synonym> a owl:Class . , <http://example.com/LacesManufacturer123Synonym> rdfs:label "LacesManufacturer123" . , <http://example.com/LacesManufacturer123Synonym> rdfs:subClassOf <http://example.com/LacesManufacturer123> .
+<http://example.com/is> a rdf:Property . , <http://example.com/is> rdfs:domain owl:Thing . , <http://example.com/is> rdfs:range owl:Thing . , <http://example.com/LacesManufacturer123> <http://example.com/is> <http://example.com/LacesManufacturer123Synonym> .
+<http://example.com/UnconnectedClass> a owl:Class .
+<http://example.com/hasProducer> a rdf:Property . , <http://example.com/consumes> a rdf:Property . , <http://example.com/hasProducer> owl:inverseOf <http://example.com/consumes> . , <http://example.com/consumes> owl:inverseOf <http://example.com/hasProducer> .
+<http://example.com/ClassA> a owl:Class . , <http://example.com/ClassB> a owl:Class . , <http://example.com/ClassA> rdfs:subClassOf <http://example.com/ClassB> . , <http://example.com/ClassB> rdfs:subClassOf <http://example.com/ClassA> .
+<http://example.com/MixedConcept> a owl:Class . , <http://example.com/MixedConcept> rdfs:subClassOf actorODP:Actor . , <http://example.com/MixedConcept> rdfs:subClassOf product:Product .
+<http://example.com/hasNoLabel> a rdf:Property .
+<http://example.com/hasSpecialFeature> a rdf:Property .
+<http://example.com/DisjointConceptA> a owl:Class . , <http://example.com/DisjointConceptB> a owl:Class .
+<http://example.com/hasSpecialFeature2> a rdf:Property . , <http://example.com/hasSpecialFeature2> rdfs:domain <http://example.com/DisjointConceptA> . , <http://example.com/hasSpecialFeature3> a rdf:Property . , <http://example.com/hasSpecialFeature3> rdfs:range xsd:string .
+<http://example.com/equivProp1> a rdf:Property . , <http://example.com/equivProp2> a rdf:Property .
+<http://example.com/hasComplexFeature> a rdf:Property . , <http://example.com/hasComplexFeature> rdfs:domain <http://example.com/DisjointConceptA> . , <http://example.com/hasComplexFeature> rdfs:domain <http://example.com/DisjointConceptB> . , <http://example.com/hasComplexFeature> rdfs:range xsd:string . , <http://example.com/hasComplexFeature> rdfs:range xsd:int .
+<http://example.com/hasSpecialFeature> dcterms:title "Has Special Feature" .
+<http://example.com/MiscClass> a owl:Class . , <http://example.com/miscInstance> a :MiscClass , actorODP:Actor , product:Product .
+<http://example.com/has_special_feature> a rdf:Property .
+<http://example.com/RecursiveClass> a owl:Class . , <http://example.com/RecursiveClass> rdfs:subClassOf <http://example.com/RecursiveClass> .
+<http://example.com/inverseSelf> a rdf:Property . , <http://example.com/inverseSelf> owl:inverseOf <http://example.com/inverseSelf> .
+<http://example.com/hasSibling> a rdf:Property . , <http://example.com/hasSibling> owl:symmetricProperty true . , <http://example.com/siblingOf> a rdf:Property . , <http://example.com/siblingOf> owl:inverseOf <http://example.com/hasSibling> .
+<http://example.com/hasPart> a rdf:Property . , <http://example.com/partOf> a rdf:Property . , <http://example.com/hasPart> owl:equivalentProperty <http://example.com/partOf> .
+<http://example.com/hasParent> a rdf:Property . , <http://example.com/hasParent> owl:symmetricProperty true .
+<http://example.com/hasAncestor> a rdf:Property . , <http://example.com/hasAncestor> owl:transitiveProperty true .
+<http://example.com/ClassX> a owl:Class . , <http://example.com/ClassY> a owl:Class . , <http://example.com/ClassX> owl:equivalentClass <http://example.com/ClassY> .
+<http://example.com/UntypedClass> a rdfs:Class .

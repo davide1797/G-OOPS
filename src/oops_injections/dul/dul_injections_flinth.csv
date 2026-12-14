@@ -1,0 +1,17 @@
+﻿Pitfall;Axioms;Correct
+P02;:Diagnosis owl:equivalentClass :Norm .;+
+P03;:is a owl:ObjectProperty .;+
+P04;-:ChemicalObject rdfs:subClassOf :PhysicalBody .;+
+P05;:hasInScope owl:inverseOf :hasQuality .;+
+P06;:Diagnosis rdfs:subClassOf :Norm . :Norm rdfs:subClassOf :Diagnosis .;+
+P07;:Diagnosis owl:equivalentClass :Norm .;-
+P10;-:hasQuality rdfs:domain :Entity .;+
+P12;-:hasQuality rdfs:range :Quality .;-
+P19;:hasQuality rdfs:domain :Entity . :hasQuality rdfs:domain :Region .;+
+P21;:SomeClass rdfs:subClassOf owl:Thing .;-
+P22;:someNewClass a owl:Class .;+
+P27;:hasQuality owl:equivalentProperty :hasRegion .;+
+P28;:hasQuality a owl:SymmetricProperty .;-
+P29;:hasQuality a owl:TransitiveProperty .;-
+P31;:Diagnosis owl:equivalentClass :Norm .;-
+P34;:SomeClass rdfs:subClassOf :Entity .;-

@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;ex:LacesManufacturer123Synonym a owl:Class . ex:LacesManufacturer123Synonym rdfs:label "LacesManufacturer123" . ex:LacesManufacturer123Synonym rdfs:subClassOf ex:LacesManufacturer123 .;+
+P03;ex:is a rdf:Property . ex:is rdfs:domain owl:Thing . ex:is rdfs:range owl:Thing . ex:LacesManufacturer123 ex:is ex:LacesManufacturer123Synonym .;-
+P04;ex:UnconnectedClass a owl:Class .;+
+P05;ex:hasProducer a rdf:Property . ex:consumes a rdf:Property . ex:hasProducer owl:inverseOf ex:consumes . ex:consumes owl:inverseOf ex:hasProducer .;-
+P06;ex:ClassA a owl:Class . ex:ClassB a owl:Class . ex:ClassA rdfs:subClassOf ex:ClassB . ex:ClassB rdfs:subClassOf ex:ClassA .;+
+P07;ex:MixedConcept a owl:Class . ex:MixedConcept rdfs:subClassOf actorODP:Actor . ex:MixedConcept rdfs:subClassOf product:Product .;-
+P08;ex:hasNoLabel a rdf:Property .;+
+P10;ex:hasSpecialFeature a rdf:Property .;+
+P11;ex:DisjointConceptA a owl:Class . ex:DisjointConceptB a owl:Class .;-
+P12;ex:hasSpecialFeature2 a rdf:Property . ex:hasSpecialFeature2 rdfs:domain ex:DisjointConceptA . ex:hasSpecialFeature3 a rdf:Property . ex:hasSpecialFeature3 rdfs:range xsd:string .;-
+P13;ex:equivProp1 a rdf:Property . ex:equivProp2 a rdf:Property .;-
+P19;ex:hasComplexFeature a rdf:Property . ex:hasComplexFeature rdfs:domain ex:DisjointConceptA . ex:hasComplexFeature rdfs:domain ex:DisjointConceptB . ex:hasComplexFeature rdfs:range xsd:string . ex:hasComplexFeature rdfs:range xsd:int .;-
+P20;ex:hasSpecialFeature dcterms:title "Has Special Feature" .;-
+P21;ex:MiscClass a owl:Class . ex:miscInstance a ex:MiscClass . ex:miscInstance a actorODP:Actor . ex:miscInstance a product:Product .;+
+P22;ex:has_special_feature a rdf:Property .;-
+P24;ex:RecursiveClass a owl:Class . ex:RecursiveClass rdfs:subClassOf ex:RecursiveClass .;-
+P25;ex:inverseSelf a rdf:Property . ex:inverseSelf owl:inverseOf ex:inverseSelf .;-
+P26;ex:hasSibling a rdf:Property . ex:hasSibling owl:symmetricProperty true . ex:siblingOf a rdf:Property . ex:siblingOf owl:inverseOf ex:hasSibling .;-
+P27;ex:hasPart a rdf:Property . ex:partOf a rdf:Property . ex:hasPart owl:equivalentProperty ex:partOf .;-
+P28;ex:hasParent a rdf:Property . ex:hasParent owl:symmetricProperty true .;-
+P29;ex:hasAncestor a rdf:Property . ex:hasAncestor owl:transitiveProperty true .;-
+P31;ex:ClassX a owl:Class . ex:ClassY a owl:Class . ex:ClassX owl:equivalentClass ex:ClassY .;-
+P34;ex:UntypedClass a rdfs:Class .;-

@@ -1,0 +1,20 @@
+﻿Pitfall;Axioms;Correct
+P02;evt:Seating a owl:Class . evt:Seating owl:equivalentClass evt:Bench .;+
+P03;evt:is a owl:ObjectProperty . evt:Bench evt:is evt:StreetFurniture .;+
+P05;evt:hasCurationLabel owl:inverseOf evt:hasEventourRole .;+
+P06;evt:UrbanThing rdfs:subClassOf evt:PhysicalAsset .;+
+P07;evt:Tree rdfs:subClassOf evt:Bench .;-
+P11;evt:Bench rdfs:comment "Disjointness with Tree is missing" .;-
+P12;evt:testProperty a owl:ObjectProperty .;-
+P19;evt:hasCurationLabel rdfs:domain evt:UrbanEntity .;+
+P20;evt:Bench owl:versionInfo "1" .;-
+P21;evt:Miscellaneous a owl:Class . evt:Miscellaneous rdfs:subClassOf evt:UrbanThing .;-
+P22;evt:bench_class a owl:Class . evt:bench_class rdfs:subClassOf evt:StreetFurniture .;+
+P24;evt:hasPart a owl:ObjectProperty . evt:RecursiveClass a owl:Class . evt:RecursiveClass owl:equivalentClass _:b0 . _:b0 a owl:Restriction . _:b0 owl:onProperty evt:hasPart . _:b0 owl:someValuesFrom evt:RecursiveClass .;+
+P25;evt:connectedTo a owl:ObjectProperty . evt:connectedTo owl:inverseOf evt:connectedTo .;+
+P26;evt:adjacentTo a owl:ObjectProperty . evt:adjacentTo a owl:SymmetricProperty . evt:adjacentTo owl:inverseOf evt:adjacentTo .;+
+P27;evt:hasCurationLabel owl:equivalentProperty evt:hasEventourRole .;+
+P28;evt:hasCurationLabel a owl:SymmetricProperty .;+
+P29;evt:hasCurationLabel a owl:TransitiveProperty .;+
+P31;evt:Bench owl:equivalentClass evt:Tree .;-
+P34;evt:UntypedClass rdfs:subClassOf evt:UrbanThing .;-

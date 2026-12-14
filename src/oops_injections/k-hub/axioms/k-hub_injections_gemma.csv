@@ -1,0 +1,20 @@
+:ToolIdentifier a owl:Class ; rdfs:label "Tool Name" ; rdfs:comment "Synonym for Tool" .
+<https://knowledge.c-innovationhub.com/k-hub/propertyspec#isSameAsType> a owl:ObjectProperty ; rdfs:label "is the same type as" .
+<https://knowledge.c-innovationhub.com/k-hub/unrelated#randomEvent> a owl:Class ; rdfs:label "Random Event" .
+:ToolLocation a owl:ObjectProperty ; rdfs:label "is located in" ; rdfs:domain <http://purl.org/net/p-plan#Plan> ; rdfs:range <https://knowledge.c-innovationhub.com/k-hub/location#Location> . <https://knowledge.c-innovationhub.com/k-hub/location#Location> owl:inverseOf :isToolLocation .
+<https://knowledge.c-innovationhub.com/k-hub/concepts#CycleConceptA> a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/concepts#CycleConceptB> . <https://knowledge.c-innovationhub.com/k-hub/concepts#CycleConceptB> rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/concepts#CycleConceptA> .
+:Tool owl:equivalentClass <https://knowledge.c-innovationhub.com/k-hub/annotation#Action> .
+<https://knowledge.c-innovationhub.com/k-hub/concepts#SafetyProcedure> a owl:Class ; rdfs:label "Safety Procedure" . <https://knowledge.c-innovationhub.com/k-hub/concepts#DangerousCondition> a owl:Class ; rdfs:label "Dangerous Condition" .
+:arbitraryRelation a owl:ObjectProperty ; rdfs:label "arbitrary relation" ; rdfs:comment "Property lacking domain or range constraints" .
+:isSubcomponentOf a owl:ObjectProperty ; rdfs:domain <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> ; rdfs:range <https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> .
+:nextStep rdfs:label "next step property" .
+<https://knowledge.c-innovationhub.com/k-hub/miscellaneous#Color> a owl:Class ; rdfs:label "Color" .
+<https://knowledge.c-innovationhub.com/k-hub/MixedCaseItem> a owl:Class ; rdfs:label "Mixed Case Item" .
+:isFollowedBy a owl:ObjectProperty ; rdfs:domain <http://purl.org/net/p-plan#Step> ; rdfs:range <http://purl.org/net/p-plan#Step> . <http://purl.org/net/p-plan#Step> :isFollowedBy <http://purl.org/net/p-plan#Step> .
+:isReversible a owl:ObjectProperty ; owl:inverseOf :isReversible .
+:isSiblingOf a owl:ObjectProperty ; owl:SymmetricProperty . :isSiblingOfInverse a owl:ObjectProperty ; owl:inverseOf :isSiblingOf .
+:implementsAction owl:equivalentProperty :isDecomposedAsPlan .
+:isDecomposedAsPlan owl:SymmetricProperty .
+:nextStep owl:TransitiveProperty .
+<http://purl.org/net/p-plan#Plan> owl:equivalentClass <https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> .
+<https://knowledge.c-innovationhub.com/k-hub/UntypedObject> a owl:Class .

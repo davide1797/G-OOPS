@@ -1,0 +1,24 @@
+﻿Pitfall;Axioms;Correct
+P02;ceon:synonymClass a owl:Class . ceon:synonymClass rdfs:label "Manufacturer" .;-
+P03;ceon:is a owl:ObjectProperty . ex:A ceon:is ex:B .;+
+P04;ceon:UnconnClass a owl:Class .;+
+P05;ceon:propA owl:inverseOf ceon:propB .;-
+P06;ceon:cycleA rdfs:subClassOf ceon:cycleB . ceon:cycleB rdfs:subClassOf ceon:cycleA .;-
+P07;ceon:class1 owl:equivalentClass ceon:class2 .;-
+P08;ceon:NoLabelClass a owl:Class .;+
+P10;ceon:missingDomainProp a owl:ObjectProperty . ex:A ceon:missingDomainProp ex:B .;+
+P11;ceon:subClassA rdfs:subClassOf ceon:ParentClass . ceon:subClassB rdfs:subClassOf ceon:ParentClass .;+
+P12;ceon:noRangeProp a owl:ObjectProperty . ceon:noRangeProp owl:domain owl:Thing . ex:A ceon:noRangeProp ex:B .;-
+P13;ceon:eqProp1 a owl:DatatypeProperty . ceon:eqProp1 rdfs:domain xsd:string . ceon:eqProp2 a owl:ObjectProperty . ceon:eqProp2 rdfs:range owl:Thing .;+
+P19;ceon:multiDomainProp owl:domain ex:A . ceon:multiDomainProp owl:domain ex:B .;-
+P20;ceon:myAnno a owl:AnnotationProperty . ex:A ceon:myAnno ex:B .;-
+P21;ceon:misclass a owl:Class . ceon:misclass rdfs:label "Anything" .;-
+P22;ceon:classCapitalized a owl:Class . ceon:classCapitalized rdfs:label "Participant" . ex:A a ceon:classCapitalized .;+
+P24;ceon:recursive rdfs:subClassOf ceon:recursive .;-
+P25;ceon:selfInvProp owl:inverseOf ceon:selfInvProp .;-
+P26;ceon:symProp a owl:SymmetricProperty . ceon:symProp owl:inverseOf ceon:symProp .;-
+P27;ceon:wrongEqProp1 owl:equivalentProperty ceon:wrongEqProp2 .;-
+P28;ceon:asymProp a owl:SymmetricProperty .;-
+P29;ceon:detProp a owl:TransitiveProperty .;-
+P31;ceon:wrongEqClass1 owl:equivalentClass ceon:wrongEqClass2 .;-
+P34;ex:A a owl:Class.;-

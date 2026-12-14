@@ -1,0 +1,19 @@
+evt:BenchSynonym a owl:Class ; rdfs:label ""Bench""@en ; rdfs:subClassOf evt:Bench .
+evt:is a owl:ObjectProperty ; rdfs:label ""is""@en ; rdfs:domain evt:Place ; rdfs:range evt:Place , evt:Bench evt:is evt:StreetFurniture .
+evt:hasCurationLabel owl:inverseOf evt:hasCurationLabel .
+evt:StreetFurniture rdfs:subClassOf evt:Bench .
+evt:MixedClass a owl:Class ; rdfs:subClassOf evt:Facility, evt:TransportEntity .
+evt:ClassA a owl:Class ; rdfs:label ""ClassA""@en . , evt:ClassB a owl:Class ; rdfs:label ""ClassB""@en .
+evt:hasSpecialFeature a owl:ObjectProperty ; rdfs:label ""has special feature""@en .
+evt:hasFeature a owl:ObjectProperty ; rdfs:label ""has feature""@en ; rdfs:domain evt:Place, evt:Facility ; rdfs:range evt:StreetFurniture, evt:PhysicalAsset .
+evt:Bench dcterms:description evt:Bench .
+evt:MiscellaneousThing a owl:Class ; rdfs:label ""Miscellaneous Thing""@en .
+evt:bus_station a owl:Class ; rdfs:label ""Bus Station""@en .
+evt:RecursiveClass a owl:Class ; rdfs:subClassOf evt:RecursiveClass .
+evt:hasParent a owl:ObjectProperty ; rdfs:label ""has parent""@en ; owl:inverseOf evt:hasParent .
+evt:relatedTo a owl:ObjectProperty ; rdfs:label ""related to""@en ; owl:inverseOf evt:relatedTo ; owl:SymmetricProperty .
+evt:hasCurationLabel owl:equivalentProperty evt:hasEventourCategory .
+evt:hasCurationLabel owl:SymmetricProperty .
+evt:hasParent owl:TransitiveProperty .
+evt:Bench owl:equivalentClass evt:StreetFurniture .
+evt:UntypedClass rdfs:label ""Untyped Class""@en .

@@ -1,0 +1,19 @@
+evt:areaCode a owl:Class .,evt:streetName a owl:Class .,evt:year a owl:Class ,evt:status rdfs:subClassOf evt:ServiceAccessPoint
+evt:Bench owl:sameAs evt:StreetFurniture
+evt:locatedOnStreet a owl:ObjectProperty ; rdfs:label "located on street"@en ; rdfs:domain evt:UrbanThing ; rdfs:range evt:Street ; evt:hasStopInRoute owl:inverseOf evt:servedByLine .
+evt:Bench rdfs:subClassOf evt:PhysicalAsset .,evt:PhysicalAsset rdfs:subClassOf evt:Bench
+evt:Tree rdfs:subClassOf evt:EventourOntology
+evt:HistoricShop a owl:Class ; rdfs:label "Historic shop"@en ; rdfs:subClassOf evt:Facility .,evt:PublicToilet a owl:Class ; rdfs:label "Public toilet"@en ; rdfs:subClassOf evt:Facility
+evt:locatedOnStreet rdfs:domain evt:UrbanThing .,evt:forRoutePattern rdfs:range evt:RoutePattern
+evt:hasGeometrySample a owl:ObjectProperty ; rdfs:label "has geometry sample"@en ; rdfs:domain evt:PhysicalAsset ; rdfs:range evt:StreetFurniture ; rdfs:domain evt:Bench
+dcterms:description a owl:AnnotationProperty .,skos:definition a owl:AnnotationProperty .,evt:hasGeometrySample rdfs:comment "Stores geometry sample"@en
+evt:additionalInfo a owl:Class ; rdfs:label "additional information"@en
+evt:namedPlace a owl:Class ; rdfs:label "Named Place"@en
+evt:hasEventourRole rdfs:domain evt:Place .,evt:hasEventourRole rdfs:range evt:UrbanEntity
+evt:inMunicipality owl:inverseOf evt:inMunicipality
+evt:locatedOnStreet owl:inverseOf evt:containsLocation .,evt:containsLocation rdfs:subClassOf evt:UrbanThing
+evt:hasTimetableSummary a owl:ObjectProperty ; rdfs:label "has timetable summary"@en ; rdfs:domain evt:RoutePattern ; rdfs:range evt:TimetableSummary ; evt:servedByLine owl:equivalentProperty evt:forTransitLine
+evt:locatedOnStreet a owl:ObjectProperty ; rdfs:label "located on street"@en ; rdfs:domain evt:UrbanThing ; rdfs:range evt:Street ; rdfs:subClassOf evt:Street .,evt:containsLocation a owl:ObjectProperty ; rdfs:label "contains location"@en ; rdfs:domain evt:Street ; rdfs:range evt:UrbanThing
+evt:rdfs:subClassOf a owl:TransitiveObjectProperty
+evt:BicycleParkingArea a owl:EquivalentClass evt:PublicToilet
+evt:additionalInfo a owl:Class ; rdfs:label "additional information"@en

@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correction
+P02;:ToolIdentifier a owl:Class . :ToolIdentifier rdfs:label "Tool Name" . :ToolIdentifier rdfs:comment "Synonym for Tool" .;-
+P03;khp:isSameAsType a owl:ObjectProperty . khp:isSameAsType rdfs:label "is the same type as" .;-
+P04;khunrelated:randomEvent a owl:Class . khunrelated:randomEvent rdfs:label "Random Event" .;+
+P05;:ToolLocation a owl:ObjectProperty . :ToolLocation rdfs:label "is located in" . :ToolLocation rdfs:domain p-plan:Plan . :ToolLocation rdfs:range khlocation:Location . khlocation:Location owl:inverseOf :isToolLocation .;-
+P06;khconcepts:CycleConceptA a owl:Class . khconcepts:CycleConceptA rdfs:subClassOf khconcepts:CycleConceptB . khconcepts:CycleConceptB rdfs:subClassOf khconcepts:CycleConceptA .;-
+P07;:Tool owl:equivalentClass khannotation:Action .;-
+P11;khconcepts:SafetyProcedure a owl:Class . khconcepts:SafetyProcedure rdfs:label "Safety Procedure" . khconcepts:DangerousCondition a owl:Class . khconcepts:DangerousCondition rdfs:label "Dangerous Condition" .;+
+P12;:arbitraryRelation a owl:ObjectProperty . :arbitraryRelation rdfs:label "arbitrary relation" . :arbitraryRelation rdfs:comment "Property lacking domain or range constraints" .;-
+P19;:isSubcomponentOf a owl:ObjectProperty . :isSubcomponentOf rdfs:domain khmanufacturing:Component . :isSubcomponentOf rdfs:range khannotation:Topic .;-
+P20;:nextStep rdfs:label "next step property" .;-
+P21;:Color a owl:Class . :Color rdfs:label "Color" .;-
+P22;kh:MixedCaseItem a owl:Class . kh:MixedCaseItem rdfs:label "Mixed Case Item" .;+
+P24;:isFollowedBy a owl:ObjectProperty . :isFollowedBy rdfs:domain p-plan:Step . :isFollowedBy rdfs:range p-plan:Step . p-plan:Step :isFollowedBy p-plan:Step .;+
+P25;:isReversible a owl:ObjectProperty . :isReversible owl:inverseOf :isReversible .;+
+P26;:isSiblingOf a owl:ObjectProperty . :isSiblingOf owl:SymmetricProperty . :isSiblingOfInverse a owl:ObjectProperty . :isSiblingOfInverse owl:inverseOf :isSiblingOf .;-
+P27;:implementsAction owl:equivalentProperty :isDecomposedAsPlan .;+
+P28;:isDecomposedAsPlan owl:SymmetricProperty .;-
+P29;:nextStep owl:TransitiveProperty .;-
+P31;p-plan:Plan owl:equivalentClass khannotation:Topic .;-
+P34;kh:UntypedObject a owl:Class .;+

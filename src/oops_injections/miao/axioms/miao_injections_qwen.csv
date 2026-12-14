@@ -1,0 +1,20 @@
+<https://w3id.org/miao#MentalIllness> owl:equivalentClass <https://w3id.org/miao#MalattiaMentale> .
+<https://w3id.org/miao#hasIsRelationship> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:range <https://w3id.org/miao#AutomaticMentalIllnessesDetection> .
+<https://w3id.org/miao#wrongInverseProperty> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/miao#correctProperty> .
+<https://w3id.org/miao#CycleClassA> a owl:Class ; rdfs:subClassOf <https://w3id.org/miao#CycleClassB> ; <https://w3id.org/miao#CycleClassB> a owl:Class ; rdfs:subClassOf <https://w3id.org/miao#CycleClassA> .
+<https://w3id.org/miao#MergedConcepts> a owl:Class ; rdfs:label "Detection Result"@en ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/miao#hasMentalIllness> ; owl:someValuesFrom <https://w3id.org/miao#MentalIllness> ] ; <https://w3id.org/miao#MergedConcepts2> a owl:Class ; rdfs:label "Sample Data"@en ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/miao#hasInputData> ; owl:someValuesFrom <http://www.w3.org/ns/mls#Data> ] .
+<https://w3id.org/miao#missingDomainProperty> a owl:ObjectProperty ; rdfs:range <https://w3id.org/miao#MentalIllnessesSet> .
+<https://w3id.org/miao#AutomaticDetection1> a owl:Class ; rdfs:subClassOf <https://w3id.org/miao#AutomaticMentalIllnessesDetection> ; <https://w3id.org/miao#AutomaticDetection2> a owl:Class ; rdfs:subClassOf <https://w3id.org/miao#ManualMentalIllnessesDetection> .
+<https://w3id.org/miao#propertyWithoutDomainRange> a owl:DatatypeProperty .
+<https://w3id.org/miao#hasMentalIllnessScoreDuplicate> a owl:DatatypeProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:range xsd:decimal .
+<https://w3id.org/miao#multiDomainProperty> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:domain <https://w3id.org/miao#AutomaticMentalIllnessesDetection> . dcterms:title "Creative Commons License"@en .
+<https://w3id.org/miao#EverythingClass> a owl:Class ; rdfs:label "Generic Everything Class"@en .
+<http://www.w3.org/ns/mls#Data> a owl:Class ; rdfs:label "Sample Data"@en .
+<https://w3id.org/miao#RecursiveClass> a owl:Class ; rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://w3id.org/miao#belongsToMentalIllnessesSet> ; owl:someValuesFrom <https://w3id.org/miao#RecursiveClass> ] .
+<https://w3id.org/miao#selfInverseProperty> a owl:ObjectProperty ; owl:inverseOf <https://w3id.org/miao#selfInverseProperty> .
+<https://w3id.org/miao#symmetricRelationship1> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:range <https://w3id.org/miao#MentalIllnessCategory> ; <https://w3id.org/miao#symmetricRelationship2> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllnessCategory> ; rdfs:range <https://w3id.org/miao#MentalIllness> ; owl:inverseOf <https://w3id.org/miao#symmetricRelationship1> .
+<https://w3id.org/miao#wrongEquivalentProperty1> a owl:DatatypeProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:range xsd:decimal ; <https://w3id.org/miao#wrongEquivalentProperty2> a owl:DatatypeProperty ; rdfs:domain <https://w3id.org/miao#AutomaticMentalIllnessesDetection> ; rdfs:range xsd:decimal .
+<https://w3id.org/miao#asymmetricRelationship> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllness> ; rdfs:range <https://w3id.org/miao#MentalIllnessCategory> .
+<https://w3id.org/miao#nonTransitiveProperty> a owl:ObjectProperty ; rdfs:domain <https://w3id.org/miao#MentalIllnessesSet> ; rdfs:range <https://w3id.org/miao#MentalIllness> .
+<https://w3id.org/miao#wrongEquivalentClass> a owl:Class ; rdfs:subClassOf <https://w3id.org/miao#MentalIllness> ; owl:equivalentClass <http://www.w3.org/ns/mls#Data> .
+<https://w3id.org/miao#UntypedClass1> a owl:Class ; rdfs:label "Unspecified Type"@en .

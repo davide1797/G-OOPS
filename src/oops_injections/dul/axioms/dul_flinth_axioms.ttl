@@ -1,0 +1,13 @@
+:Diagnosis owl:equivalentClass :Norm .
+:is a owl:ObjectProperty .
+:hasInScope owl:inverseOf :hasQuality .
+:Diagnosis rdfs:subClassOf :Norm . ,:Norm rdfs:subClassOf :Diagnosis .
+:Diagnosis owl:equivalentClass :Norm .
+:hasQuality rdfs:domain :Entity . ,:hasQuality rdfs:domain :Region .
+:SomeClass rdfs:subClassOf owl:Thing .
+:someNewClass a owl:Class .
+:hasQuality owl:equivalentProperty :hasRegion .
+:hasQuality owl:SymmetricProperty .
+:hasQuality owl:TransitiveProperty .
+:Diagnosis owl:equivalentClass :Norm .
+:SomeClass rdfs:subClassOf :Entity .

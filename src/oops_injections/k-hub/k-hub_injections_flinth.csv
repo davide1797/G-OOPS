@@ -1,0 +1,21 @@
+﻿Pitfall;Axioms;Correction
+P02;:MaintenanceAction owl:equivalentClass :Action .;-
+P03;:is a owl:ObjectProperty .;+
+P04;:CalibrationTool a owl:Class .;+
+P05;:nextStep owl:inverseOf :previousStep .;+
+P06;:Action rdfs:subClassOf :Tool . :Tool rdfs:subClassOf :Action .;-
+P07;:Action owl:equivalentClass :Tool .;-
+P11;:MaintenanceAction rdfs:subClassOf :Action . :MaintenanceAction rdfs:subClassOf :Tool .;+
+P12;:previousStep a owl:ObjectProperty .;-
+P19;:nextStep rdfs:domain :Plan .;-
+P20;:requiresTools dcterms:description :Tool .;-
+P21;:Miscellaneous a owl:Class .;-
+P22;:robotAction a owl:Class .;+
+P24;:nextStep rdfs:subPropertyOf :nextStep .;+
+P25;:nextStep owl:inverseOf :nextStep .;+
+P26;:nextStep owl:characteristic owl:Symmetric . :nextStep owl:inverseOf :previousStep .;+
+P27;:startsWith owl:equivalentProperty :endsWith .;-
+P28;:startsWith owl:characteristic owl:Symmetric .;-
+P29;:startsWith owl:transitive true .;-
+P31;:Step owl:equivalentClass :Plan .;+
+P34;:RobotAction rdfs:subClassOf :Action .;-

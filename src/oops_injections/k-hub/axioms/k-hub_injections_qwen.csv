@@ -1,0 +1,20 @@
+<https://knowledge.c-innovationhub.com/k-hub/procedure#ActionAlias> a owl:Class ; rdfs:label "Action" ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/annotation#Topic> .
+:isa a owl:ObjectProperty ; rdfs:label "is" ; rdfs:domain <http://purl.org/net/p-plan#Plan> ; rdfs:range <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Component> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#OrphanNode> a owl:Class ; rdfs:label "Isolated" .
+:implementsAction owl:inverseOf :appliedToComponent .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#HierarchyCycle1> a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/procedure#HierarchyCycle2> .,<https://knowledge.c-innovationhub.com/k-hub/procedure#HierarchyCycle2> a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/procedure#HierarchyCycle1> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#MergedConcept> a owl:Class ; rdfs:subClassOf <http://purl.org/net/p-plan#Plan> ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Tool> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#OverlappingConcept> a owl:Class ; rdfs:subClassOf <http://purl.org/net/p-plan#Plan> ; owl:equivalentClass <https://knowledge.c-innovationhub.com/k-hub/manufacturing#Tool> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#MissingDomainProp> a owl:ObjectProperty ; rdfs:label "No Domain" .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#MultiDomainProp> a owl:ObjectProperty ; rdfs:domain <http://purl.org/net/p-plan#Plan> ; rdfs:domain <http://purl.org/net/p-plan#Step> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#DataAnnotation> a owl:AnnotationProperty ; rdfs:domain <http://purl.org/net/p-plan#Plan> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#MiscClass> a owl:Class ; rdfs:label "Miscellaneous Concept" .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#CamelCaseProp> a owl:ObjectProperty ; rdfs:label "MyProperty" .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#RecursiveClass> a owl:Class ; rdfs:subClassOf <https://knowledge.c-innovationhub.com/k-hub/procedure#RecursiveClass> .
+:nextStep owl:inverseOf :nextStep .
+:appliedToComponent owl:symmetricProperty ; owl:inverseOf :requiresTools .
+:endsWith owl:equivalentProperty :startsWith .
+:requiresTools owl:symmetricProperty .
+:nextStep owl:transitiveProperty .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#WrongEqClass> a owl:Class ; owl:equivalentClass <http://purl.org/net/p-plan#Step> .
+<https://knowledge.c-innovationhub.com/k-hub/procedure#UntypedClass> a owl:Class ; rdfs:label "Untyped" .

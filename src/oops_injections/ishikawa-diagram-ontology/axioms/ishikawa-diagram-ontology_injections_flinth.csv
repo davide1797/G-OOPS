@@ -1,0 +1,18 @@
+:ProblemSynonym a owl:Class . , + :ProblemSynonym owl:equivalentClass :Problem .
+:Problem :is :Factor .
+:caused owl:inverseOf :wasCaused .
+:Cause rdfs:subClassOf :Effect . , + :Effect rdfs:subClassOf :Cause .
+:Problem owl:equivalentClass :RootCause .
+:hasRelatedFactor a owl:ObjectProperty .
+:hasEvidence rdfs:domain :Factor .
+:weight owl:deprecated true .
+:Miscellaneous a owl:Class .
+:major_cause a owl:Class .
+:hasEvidence rdfs:subPropertyOf :hasEvidence .
+:caused owl:inverseOf :caused .
+:hasEvidence a owl:SymmetricProperty . , + :hasEvidence owl:inverseOf :hasQuantitativeEvidence .
+:caused owl:equivalentProperty :effect .
+:caused a owl:SymmetricProperty .
+:caused a owl:TransitiveProperty .
+:Cause owl:equivalentClass :Effect .
+:SomeNewClass rdfs:subClassOf :Factor .
