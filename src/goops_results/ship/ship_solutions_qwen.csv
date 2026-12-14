@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+08;foaf:Person ; rdfs:label "Person"@en . foaf:Person ; rdfs:comment "An identifier for a person." .;+
+11;qudt:hasUnit ; rdfs:range qudt:UnitDefinition .;-
+13;sosa:madeObservation owl:inverseOf sosa:madeBySensor .;+

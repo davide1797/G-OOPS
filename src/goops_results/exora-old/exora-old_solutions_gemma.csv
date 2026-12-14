@@ -1,0 +1,3 @@
+﻿Pitfall;Axioms;Correct
+20;exora:conditionDueToRiskOf owl:inverseOf exora:increasesRiskOf.;
+30;exora:Climate owl:equivalentClass exora:Substance.;

@@ -1,0 +1,4 @@
+﻿Pitfall;Axioms;Correct (empty)
+08+ <http://semanticscience.org/resource/SIO_000062> rdfs:label "SIO_000062"@en .+
+11+ obo:IAO_0000136 rdfs:domain <http://www.w3.org/2002/07/owl#Thing> .+ obo:IAO_0000136 rdfs:range <http://www.w3.org/2000/01/rdf-schema#Resource> .
+13

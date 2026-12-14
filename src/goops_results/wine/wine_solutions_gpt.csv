@@ -1,0 +1,9 @@
+Pitfall;Axioms;Correct
+04;+ :NonConsumableThing rdfs:subClassOf owl:Thing .;-
+07;" + :CotesDOr rdfs:subClassOf :Region . + :CotesDOr rdfs:label ""Cotes D'Or Region""@en .";-
+08;" + :DessertWine rdfs:label ""Dessert Wine""@en .";+
+11;+ :hasFlavor rdfs:domain :Wine . + :hasBody rdfs:domain :Wine . + :hasSugar rdfs:domain :Wine . + :madeIntoWine rdfs:domain :WineGrape ; rdfs:range :Wine . + :producesWine rdfs:domain :Winery ; rdfs:range :Wine .;+
+13;+ :hasWineDescriptor owl:inverseOf :isWineDescriptorOf . + :isWineDescriptorOf owl:inverseOf :hasWineDescriptor .;-
+21;- :OtherTomatoBasedFoodCourse a owl:Class . - :OtherTomatoBasedFood a owl:Class .;
+24;- :WineColor rdfs:subClassOf :WineDescriptor . - :WineTaste rdfs:subClassOf :WineDescriptor .;+
+29;- :locatedIn owl:TransitiveProperty .;-

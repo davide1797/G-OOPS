@@ -1,0 +1,11 @@
+Pitfall;Axioms;Correct
+04;+ skos:Concept rdfs:subClassOf owl:Thing .;-
+08;+ skos:broader rdfs:label "broader"@en .;+
+11;+ skos:narrower rdfs:domain skos:Concept . + skos:narrower rdfs:range skos:Concept .;+
+13;+ vibe:hasRelatedWork owl:inverseOf vibe:hasRelatedWork .;+
+22;+ vibe:AlternateName a owl:DatatypeProperty .;-
+28;- vibe:relatedTo owl:SymmetricProperty .;-
+30;+ vibe:Activity owl:equivalentClass <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Action> .;+
+32;+ vibe:Activity rdfs:label "Activity"@en .;+
+34;+ vibe:Situation a owl:Class .;-
+35;+ vibe:isAbout a owl:ObjectProperty .;-

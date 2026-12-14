@@ -1,0 +1,10 @@
+﻿Pitfall;Axioms;Correct
+04;obo:BFO_0000003 rdfs:seeAlso <http://purl.obolibrary.org/obo/bfo.owl> .; 
+07;exora:TobaccoExposure a owl:Class ; rdfs:label "Tobacco exposure"@en ; rdfs:subClassOf obo:ExO_0000002 . exora:SubstanceExposure a owl:Class ; rdfs:label "Substance exposure"@en ; rdfs:subClassOf obo:ExO_0000002 . exora:TobaccoAndSubstanceExposure owl:equivalentClass [ a owl:Class ; owl:unionOf ( exora:TobaccoExposure exora:SubstanceExposure ) ] .; 
+08;<http://semanticscience.org/resource/SIO_000062> rdfs:label "SIO 000062"@en .; 
+11;obo:IAO_0000136 rdfs:domain owl:Thing ; rdfs:range owl:Thing .; 
+13;time:hasEnd owl:inverseOf exora:isEndOf . exora:isEndOf a owl:ObjectProperty ; rdfs:label "is end of"@en ; rdfs:domain <http://www.w3.org/2006/time#Instant> ; rdfs:range <http://www.w3.org/2006/time#Interval> .; 
+20;- :conditionDueToRiskOf rdfs:label "condition due to risk of" . + :conditionDueToRiskOf rdfs:label "is condition due to risk of"@en .; 
+21;exora:OtherAssay rdfs:comment "A catch-all class for assays not otherwise classified. Consider creating specific subclasses."@en .; 
+30;exora:Climate owl:equivalentClass <http://purl.obolibrary.org/obo/ENVO_01000000> .; 
+32;- exora:VisitW104 rdfs:label "Visit W104"@en . + exora:VisitW104 rdfs:label "Visit at week 104"@en .;

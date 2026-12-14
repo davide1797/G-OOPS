@@ -1,0 +1,5 @@
+Pitfall;Axioms;Correct
+04;<http://www.case.edu/MDO#Tremor> rdfs:subClassOf sosa:ObservableProperty ;+
+11;:consistsOf rdfs:domain :PersonalHealthRecord . :consistsOf rdfs:range :MedicalPrescription ;+
+13;:hasDosageTime owl:inverseOf :isDosageTimeOf ;+
+20;:DosageTime rdfs:label \"Dosage Time\"@en . :DosageTime rdfs:comment \"Time of dosage within a day.\" ;-

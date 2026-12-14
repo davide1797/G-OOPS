@@ -1,0 +1,7 @@
+04;+ skos:Concept rdfs:label "Concept"@en . + skos:Concept rdfs:comment "A SKOS concept used to classify aesthetics."@en .;+
+08;+ skos:broader rdfs:label "broader"@en . + skos:broader rdfs:comment "A property indicating a broader concept."@en .;+
+11;+ skos:narrower rdfs:domain skos:Concept . + skos:narrower rdfs:range skos:Concept .;+
+13;+ vibe:isRelatedWorkOf a owl:ObjectProperty . + vibe:isRelatedWorkOf rdfs:label "is related work of"@en . + vibe:hasRelatedWork owl:inverseOf vibe:isRelatedWorkOf .;+
+28;- vibe:relatedTo a owl:SymmetricProperty .;-
+30;- vibe:Activity rdfs:subClassOf <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Action> . + vibe:Activity owl:equivalentClass <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Action> .;+
+34;+ <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Situation> a owl:Class .;-

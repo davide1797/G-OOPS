@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;:hasSymptom a owl:ObjectProperty ; rdfs:domain :PD_Patient ; rdfs:range <http://www.case.edu/MDO#>.;+
+08;:recordBelongsToPatient rdfs:comment "A health record is associated with a specific patient.".;+
+10;:PDpatientMissingDoseEventObservation owl:disjointWith :PDpatientFalllingEventObservation .;+
+11;:bodyMassIndex rdfs:domain :PersonalHealthRecord .;-
+13;:hasDosageTime owl:inverseOf :hasInverseDosageTime .;+

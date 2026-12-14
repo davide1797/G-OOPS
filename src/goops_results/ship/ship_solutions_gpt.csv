@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;qudt:QuantityValue rdfs:subClassOf sosa:Observation .; +
+08;foaf:Person rdfs:label "Person" . foaf:Person rdfs:comment "An individual human being." .; +
+11;qudt:hasUnit rdfs:domain qudt:QuantityValue . qudt:hasUnit rdfs:range qudt:Unit .; +
+13;sosa:madeObservation owl:inverseOf sosa:madeBySensor .; +
+22;foaf:based_near rdfs:label "basedNear" .;-

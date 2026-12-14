@@ -1,0 +1,10 @@
+Pitfall;Axioms;Correct
+04;+ skos:Concept rdfs:subClassOf <http://www.ontologydesignpatterns.org/ont/d0.owl#Concept> .;+
+08;+ vibe:EventType rdfs:label "Event Type"@en . vibe:EventType rdfs:comment "An event type denotes the category of an event." .;+
+11;+ vibe:hasFocus a owl:ObjectProperty . vibe:hasFocus rdfs:domain vibe:Aesthetic . vibe:hasFocus rdfs:range vibe:Theme .;+
+13;+ vibe:hasRelatedWork owl:inverseOf vibe:isRelatedWorkOf ;+
+22;+ vibe:url a owl:DatatypeProperty . vibe:url owl:equivalentProperty vibe:URL .;-
+28;- vibe:relatedTo a owl:SymmetricProperty .;+
+30;+ vibe:Action owl:equivalentClass <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Action> .;-
+34;+ vibe:Situation a owl:Class .;-
+35;+ vibe:isAbout a owl:ObjectProperty .;-

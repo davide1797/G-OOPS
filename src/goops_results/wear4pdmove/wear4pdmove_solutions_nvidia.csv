@@ -1,0 +1,6 @@
+04;+ :PD_Symptom a owl:Class . + <http://www.case.edu/MDO#Tremor> rdfs:subClassOf :PD_Symptom .;+
+08;+ <http://www.case.edu/MDO#ActivitiesofDailyLiving> rdfs:label "Activities of Daily Living"@en . + <http://www.case.edu/MDO#ActivitiesofDailyLiving> rdfs:comment "Activities of daily living (ADLs) are routine activities that people tend to do everyday without needing assistance."@en .;+
+10;+ :Patient owl:disjointWith :SmartWatch .;+
+11;+ :HealthRecordComponent a owl:Class . + :MedicalPrescription rdfs:subClassOf :HealthRecordComponent . + :Diagnosis rdfs:subClassOf :HealthRecordComponent . + :consistsOf rdfs:range :HealthRecordComponent .;-
+13;+ :isDosageTimeOf a owl:ObjectProperty . + :hasDosageTime owl:inverseOf :isDosageTimeOf .;+
+20;- :DosageTime rdfs:label "Dosage Time (time in one day)"@en. - :DosageTime rdfs:comment "Dosage time on datetime" . + :DosageTime rdfs:label "Dosage time on datetime"@en . + :DosageTime rdfs:comment "Dosage Time (time in one day)"@en .;-

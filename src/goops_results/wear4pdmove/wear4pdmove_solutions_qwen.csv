@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;<http://www.case.edu/MDO#Tremor> rdfs:subClassOf owl:Thing .;-
+08;<http://www.case.edu/MDO#ActivitiesofDailyLiving> rdfs:label "Activities of Daily Living"@en ; rdfs:comment "Activity followed by the patient"@en .;+
+11;:consistsOf rdfs:domain :PersonalHealthRecord ; rdfs:range :DailyDosagePlan .;+
+13;:isPerformedBy owl:inverseOf :performs .;+
+20;:DosageTime rdfs:label "Dosage Time (time in one day)"@en ; rdfs:comment "Dosage time on datetime"@en .;-

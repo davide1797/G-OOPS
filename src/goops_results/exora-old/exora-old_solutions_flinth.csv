@@ -1,0 +1,4 @@
+Pitfall;Axioms;Correct
+07;-:TobaccoExposure a owl:Class;
+13;:isEndOf a owl:ObjectProperty . :hasEnd owl:inverseOf :isEndOf .;
+30;exora:Climate owl:equivalentClass <http://purl.obolibrary.org/obo/ENVO_01000000> .;

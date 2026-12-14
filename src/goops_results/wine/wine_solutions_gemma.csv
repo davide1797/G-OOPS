@@ -1,0 +1,5 @@
+04;:DryWhiteWine a owl:Class . :DryWhiteWine owl:intersectionOf ( :DryWine :WhiteWine ) .;+
+08;:DessertWine rdfs:comment "Wines characterized by high residual sugar content." .;+
+11;:madeIntoWine rdfs:domain :WineGrape . :madeIntoWine rdfs:range :Wine .;+
+13;:isWineDescriptorOf a owl:ObjectProperty . :isWineDescriptorOf owl:inverseOf :hasWineDescriptor .;+
+29;- :locatedIn owl:TransitiveProperty .;-

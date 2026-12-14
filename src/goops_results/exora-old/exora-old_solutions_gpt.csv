@@ -1,0 +1,9 @@
+﻿Pitfall 04;BFO_0000003 rdfs:subClassOf owl:Thing . BFO_0000002 rdfs:subClassOf owl:Thing . IAO_0000030 rdfs:domain owl:Thing . IAO_0000030 rdfs:range owl:Thing ;  
+Pitfall 07;exora:TobaccoExposure a owl:Class . exora:SubstanceExposure a owl:Class . exora:TobaccoAndSubstanceExposure owl:disjointUnionOf ( exora:TobaccoExposure exora:SubstanceExposure ) ;  
+Pitfall 08;SIO:000062 rdfs:label "has beginning"@en . SIO:000062 rdfs:comment "Specifies the beginning of an entity." . SIO:000355 rdfs:label "has config"@en . SIO:000355 rdfs:comment "Specifies the configuration of an entity." . IAO:0000004 rdfs:label "has name"@en . IAO:0000004 rdfs:comment "Describes the name of an entity." . wgs84_pos#lat rdfs:label "latitude"@en . wgs84_pos#lat rdfs:comment "Latitude coordinate in degrees." . wgs84_pos#long rdfs:label "longitude"@en . wgs84_pos#long rdfs:comment "Longitude coordinate in degrees." ;  
+Pitfall 11;exora:hasSubPattern rdfs:domain owl:Thing . exora:hasSubPattern rdfs:range owl:Thing ;  
+Pitfall 13;exora:hasEnd owl:inverseOf exora:hasBeginning ;  
+Pitfall 20;exora:conditionDueToRiskOf rdfs:label "condition due to risk of"@en . exora:conditionDueToRiskOf rdfs:comment "A condition caused by a risk factor." ;  
+Pitfall 21;exora:OtherAssay owl:disjointWith exora:Assay ;  
+Pitfall 30;exora:Climate owl:equivalentClass exora:WeatherClimate . exora:WeatherClimate a owl:Class ;  
+Pitfall 32;VisitW104 rdfs:label "Visit W104"@en . VisitW52 rdfs:label "Visit W52"@en . VisitW26 rdfs:label "Visit W26"@en ;

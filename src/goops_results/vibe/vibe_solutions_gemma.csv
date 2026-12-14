@@ -1,0 +1,8 @@
+Pitfall;Axioms;Correct
+04;vibe:isAnAestheticConcept a owl:ObjectProperty ; rdfs:domain skos:Concept ; rdfs:range owl:Thing .;+
+11;skos:altLabel rdfs:range xsd:string .;-
+13;vibe:isRelatedWorkOf a owl:ObjectProperty ; owl:inverseOf vibe:hasRelatedWork .;
+22;- vibe:URL a owl:DatatypeProperty ;-
+28;- vibe:relatedTo a owl:ObjectProperty;-
+30;vibe:Theme owl:equivalentClass <http://www.ontologydesignpatterns.org/ont/d0.owl#Subject> .;+
+32;vibe:Location rdfs:comment "A specific spatial entity, whether physical (city, region) or digital (online server), used to anchor an entity or process."@en .;-

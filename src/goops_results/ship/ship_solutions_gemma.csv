@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct (empty)
+04;qudt:QuantityValue rdfs:subClassOf ssn:Property .;+
+08;foaf:Person rdfs:comment "A human being."@en .;+
+11;qudt:lowerBound rdfs:domain ssn-systems:MeasurementRange . qudt:lowerBound rdfs:range ;+
+13;ssn:isProxyFor owl:inverseOf ssn:isProxiedBy .;+
+22;foaf:based_near rdfs:label "based near"@en .;-

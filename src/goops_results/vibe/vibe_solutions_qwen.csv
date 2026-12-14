@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+08;skos:broader rdfs:label "broader"@en .skos:narrower rdfs:label "narrower"@en .skos:closeMatch rdfs:label "close match"@en .skos:prefLabel rdfs:label "preferred label"@en .skos:altLabel rdfs:label "alternative label"@en .;+
+11;skos:broader rdfs:domain owl:Thing .skos:broader rdfs:range owl:Class .skos:narrower rdfs:domain owl:Thing .skos:narrower rdfs:range owl:Class .skos:closeMatch rdfs:domain owl:Thing .skos:closeMatch rdfs:range owl:Class .skos:prefLabel rdfs:domain owl:Thing .skos:prefLabel rdfs:range xsd:string .skos:altLabel rdfs:domain owl:Thing .skos:altLabel rdfs:range xsd:string .;-
+13;skos:narrower owl:inverseOf skos:broader .;+
+28;-vibe:relatedTo owl:SymmetricProperty .;+
+22;vibe:URL rdfs:label "url"@en .;-

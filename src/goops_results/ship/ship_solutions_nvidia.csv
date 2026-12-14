@@ -1,0 +1,6 @@
+Pitfall;Axioms;Correct
+04;+ qudt:QuantityValue rdfs:comment "Quantity value class used in SHIP for sensor observations." .;+
+08;+ foaf:Person rdfs:label "Person"@en . + foaf:Person rdfs:comment "A person" .;+
+11;+ qudt:hasUnit rdfs:domain qudt:QuantityValue . + qudt:hasUnit rdfs:range qudt:Unit .;+
+13;+ sosa:madeObservation owl:inverseOf sosa:madeBySensor .;+
+22;+ geo1:SpatialThing rdfs:comment "SpatialThing class following CamelCase naming convention." .;-

@@ -1,0 +1,6 @@
+04;<http://www.case.edu/MDO#Tremor> rdfs:subClassOf :PD_Patient .;+
+08;<http://www.case.edu/MDO#ActivitiesofDailyLiving> rdfs:label "Activities of Daily Living"@en .;+
+10;<http://www.case.edu/MDO#Tremor> owl:disjointWith <http://www.case.edu/PMDO#BradykinesiaofUpperLimb> .;+
+11;:consistsOf rdfs:range :PersonalHealthRecord .;-
+13;:consistsOf owl:inverseOf :hasPart .;+
+20;:DosageTime rdfs:label "Dosage Time (time in one day)"@en .;-

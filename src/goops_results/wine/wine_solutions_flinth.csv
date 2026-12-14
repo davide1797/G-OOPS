@@ -1,0 +1,9 @@
+04;+ :SauvignonBlanc rdfs:subClassOf :SemillonOrSauvignonBlanc .;+
+07;+ :CotesDOr rdfs:label "Cote d'Or"@en .;+
+08;+ :DessertWine rdfs:label "Dessert Wine"@en .;
+11;+ :madeIntoWine rdfs:domain :Wine . + :madeIntoWine rdfs:range :WineGrape .;+
+13;+ :hasWineDescriptor owl:inverseOf :hasWineDescriptorInverse .;+
+21;- :OtherTomatoBasedFoodCourse a owl:Class .;+
+24;- :WineColor rdfs:subClassOf :WineDescriptor .;-
+29;- :locatedIn a owl:TransitiveProperty .;-
+39;+ <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine> a owl:Ontology .;-

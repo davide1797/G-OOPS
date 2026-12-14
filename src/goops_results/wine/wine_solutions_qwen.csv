@@ -1,0 +1,5 @@
+04; + :SauvignonBlanc rdfs:subClassOf :Wine . ;+
+08; + :DessertWine rdfs:label "Dessert Wine"@en . ;+
+11; + :madeIntoWine rdfs:domain :WineGrape . + :madeIntoWine rdfs:range :Wine . ;+
+13; + :isHasBodyBy a owl:ObjectProperty ; + :isHasBodyBy rdfs:domain :WineBody ; + :isHasBodyBy rdfs:range :Wine . + :hasBody owl:inverseOf :isHasBodyBy . ;+
+29; -:locatedIn a owl:TransitiveProperty . ;-
